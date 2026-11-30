@@ -426,5 +426,210 @@ flowchart TD
 
 ---
 
+## 📘 13. Manual de Operaciones Semanal (SOP): Procedimiento Operativo Estándar a Prueba de Ausencias
+
+Este manual describe el **procedimiento paso a paso** que cualquier operador, técnico o analista debe seguir cada semana para mantener la plataforma al día, incluso si el administrador principal no está presente.
+
+---
+
+### 🗺️ Diagrama del Flujo Operativo Semanal
+
+```mermaid
+flowchart TD
+    A["🛰️ Paso 0: Abrir Radar de Nubes en Dashboard<br>(http://localhost:5055 o VPS)"] --> B{"¿Hay nueva fecha con<br>Nubes Finca < 20%?"}
+    B -- "Sí (🟢 APTA)" --> C["📅 Anotar fecha YYYY-MM-DD"]
+    B -- "Dudosa (🟡 PRECAUCIÓN 20-35%)" --> C
+    B -- "No (🔴 DESCARTAR >35%)" --> D["Esperar próxima pasada (cada 2-3 días)"]
+    
+    C --> E["📥 Paso 1: Colocar nuevo bq_sentinel.csv<br>en la carpeta raíz del proyecto"]
+    D --> E
+    
+    E --> F["⚡ Paso 2: Ejecutar Actualizador Maestro<br>python actualizar_semanal.py --fecha YYYY-MM-DD"]
+    
+    F --> G["1️⃣ Cruza 7,565 camas y detecta bloques estrella<br>2️⃣ Descarga bandas COG de Microsoft Planetary<br>3️⃣ Ejecuta IA Random Forest (Cobertura foliar y suelo)"]
+    
+    G --> H["🖥️ Paso 3: Validar Localmente en Navegador<br>(Revisar selector de fecha y popups)"]
+    
+    H --> I["🚀 Paso 4: Desplegar en Servidor VPS<br>git push local + git pull / restart en VPS"]
+    
+    I --> J["✅ Sistema 100% Actualizado en Producción"]
+```
+
+---
+
+### 🛰️ Paso 0: Consultar el Radar de Pasadas y Nubes (Toma de Decisiones)
+
+Antes de descargar cualquier dato satelital, verifique si la pasada del satélite sobre la finca fue limpia.
+
+1. Abra la plataforma en su navegador:
+   * Local: `http://localhost:5055`
+   * Producción: `https://satelital.velezrapp.cloud`
+2. En la barra superior, haga clic en el botón **"🛰️ Radar de Pasadas y Nubes"**.
+3. Se abrirá una tabla con las pasadas de Sentinel-2 sobre nuestro cuadrante (**Tile 17NQA**). Preste atención a estas dos columnas clave:
+
+| Columna en el Radar | ¿Qué significa? | ¿Cómo interpretarlo? |
+| :--- | :--- | :--- |
+| **🌍 Nubes Región (100x100 km)** | Porcentaje de nubes en toda la provincia/zona (Pichincha/Imbabura). | **Informativo.** A menudo marca 70% u 80% porque hay nubes en la cordillera, pero la finca puede estar despejada. |
+| **🌾 Nubes Finca (SCL 36.5 ha)** | Porcentaje real de nubes y sombras calculado pixel a pixel **únicamente sobre nuestros 250 bloques**. | **DECISIVO.** Esta es la métrica con la que se decide si procesar o no. |
+
+#### Criterio del Semáforo de Decisión:
+* 🟢 **APTA / DESCARGAR (Nubes Finca < 20%):** **Proceder sin dudar.** La finca tiene cielo despejado o sol pleno. Las mediciones de vigor (NDVI/SAVI/NDMI) serán exactas.
+* 🟡 **PRECAUCIÓN / SOMBRAS (Nubes Finca 20% - 35%):** **Evaluar.** Parte de la finca puede tener penumbra de nubes pasajeras que bajen artificialmente el NDVI. Si es la única fecha disponible en semanas, se puede descargar con cautela.
+* 🔴 **DESCARTAR (Nubes Finca > 35%):** **NO procesar.** Las nubes o sombras densas cubren gran parte de los bloques e introducirán valores distorsionados. Esperar a la siguiente pasada (Sentinel-2 pasa cada 2 a 3 días alternando satélites 2A, 2B y 2C).
+* ⚪ **YA PROCESADA:** La fecha ya fue descargada e integrada en el sistema previamente.
+
+---
+
+### 📥 Paso 1: Reemplazar el Archivo Agronómico Semanal (`bq_sentinel.csv`)
+
+Cada semana, el equipo de producción o planificación agrícola genera el archivo de estado de camas:
+
+1. Obtenga el nuevo archivo exportado (por ejemplo de BigQuery o ERP agrícola).
+2. Verifique que el archivo se llame exactamente:
+   ```text
+   bq_sentinel.csv
+   ```
+3. Cópielo o reemplácelo en la carpeta principal del proyecto:
+   * En WSL / Linux: `/home/rvelez/proyectos/pygan  ndvi/bq_sentinel.csv`
+   * En Windows Explorer: `\\wsl.localhost\Debian\home\rvelez\proyectos\pygan  ndvi\bq_sentinel.csv`
+
+---
+
+### ⚡ Paso 2: Ejecución del Pipeline Automatizado (Un Solo Comando)
+
+Hemos unificado todo el flujo de datos para que no tenga que recordar múltiples scripts ni ejecutar tareas por separado.
+
+1. Abra una terminal en el directorio del proyecto:
+   ```bash
+   cd "/home/rvelez/proyectos/pygan  ndvi"
+   source venv/bin/activate
+   ```
+2. Ejecute el comando según el caso:
+
+#### Caso A: Hay una nueva fecha satelital despejada que desea procesar (Recomendado)
+Ejemplo si la fecha aprobada en el radar es `2026-11-28`:
+```bash
+python actualizar_semanal.py --fecha 2026-11-28
+```
+
+#### Caso B: Solo se actualizó el CSV agronómico (sin nueva fecha satelital)
+Si esta semana estuvo totalmente nublado y no hay fecha satelital nueva, pero sí cambiaron camas (siembras, podas o tumbas):
+```bash
+python actualizar_semanal.py
+```
+
+#### Caso C: Búsqueda automática de la última fecha despejada
+Si desea que el sistema busque y descargue automáticamente la pasada satelital más reciente con $<35\%$ de nubes:
+```bash
+python actualizar_semanal.py --satelite
+```
+
+---
+
+### ⚙️ ¿Qué hace este único comando internamente?
+
+Cuando ejecuta `python actualizar_semanal.py --fecha YYYY-MM-DD`, el sistema realiza automáticamente 3 fases en cadena:
+
+1. **Fase 1: Cruce Agronómico (`procesar_cultivos.py`):**
+   * Lee las 7,565 camas de `bq_sentinel.csv`.
+   * Normaliza las variedades de *Hypericum*, *Gypsophila*, *Veronica* y *Solidago*.
+   * Actualiza los bloques estrella puros en `cultivos_por_bloque.json` y `cultivos_resumen_bloques.csv`.
+2. **Fase 2: Extracción Geoespacial Cloud-Native (`descargar_satelite.py`):**
+   * Se conecta al API STAC de Microsoft Planetary Computer.
+   * Descarga únicamente las bandas $B04$ (Rojo), $B08$ (NIR), $B11$ (SWIR) y $SCL$ de la fecha solicitada para la caja delimitadora (BBOX) de Finca PyGan.
+   * Calcula los índices espectrales ($NDVI$, $SAVI$, $NDMI$, $NDVI\text{ }P_{90}$) y la variación temporal ($\Delta$) bloque por bloque.
+   * Registra la nueva fecha en `datos_procesados.json`.
+3. **Fase 3: Inteligencia Artificial Random Forest (`evaluar_cobertura_rf.py`):**
+   * Carga los modelos entrenados de Machine Learning (`modelos/modelo_rf_cobertura.joblib`).
+   * Evalúa píxel a píxel cada bloque y clasifica la superficie en:
+     * `% Cobertura Foliar Real (Dosel Vivo)`
+     * `% Suelo Desnudo / Pasillos Expuestos`
+   * Inyecta estos porcentajes directamente en `datos_procesados.json` para que aparezcan en los popups del frontend.
+
+---
+
+### 🖥️ Paso 3: Validación Local en Navegador
+
+1. Verifique que el servidor local de desarrollo esté en ejecución (si no lo está, inícielo):
+   ```bash
+   python app.py
+   ```
+2. Abra en su navegador web: `http://localhost:5055`
+3. Compruebe los siguientes 3 puntos:
+   * **Selector de Fechas:** La nueva fecha procesada (ej. `2026-11-28`) debe aparecer disponible en la lista desplegable del mapa y de los gráficos.
+   * **Popups de Bloques:** Al hacer clic sobre cualquier bloque en el mapa, debe mostrarse la sección:  
+     `🤖 Cobertura Foliar (IA): XX% Dosel (YY% suelo)`
+   * **Tabla de Priorización:** La tabla inferior debe reflejar el estado actualizado de vigor y alertas.
+
+---
+
+### 🚀 Paso 4: Despliegue en el Servidor de Producción (VPS)
+
+Una vez validados los cambios en local, traslade las actualizaciones al servidor en la nube:
+
+#### 1. En su máquina local (enviar cambios a GitHub):
+```bash
+git add .
+git commit -m "feat: actualizacion semanal datos y fecha satelital YYYY-MM-DD"
+git push origin main
+```
+
+#### 2. En el servidor VPS (descargar y aplicar cambios):
+Conéctese vía SSH al servidor VPS y ejecute:
+```bash
+# 1. Navegar al repositorio del proyecto
+cd ~/Florsani_NDVI/Florsani_NDVI
+
+# 2. Descargar los cambios desde GitHub
+git pull origin main
+
+# 3. Reiniciar el contenedor de la aplicación web
+docker compose restart
+```
+
+> [!NOTE]
+> Dado que los archivos de datos (`datos_procesados.json`, `bq_sentinel.csv`, `modelos/`) están montados como volúmenes directos en Docker, el comando `docker compose restart` toma apenas **2 segundos** y aplica la nueva fecha inmediatamente sin tiempo de inactividad para los usuarios.
+
+#### 3. Verificar en producción:
+Abra [https://satelital.velezrapp.cloud](https://satelital.velezrapp.cloud) y recargue con `Ctrl + F5` para validar que la nueva fecha ya esté visible para toda la empresa.
+
+---
+
+### 🛠️ Guía de Solución de Problemas (Troubleshooting)
+
+#### 1. "El puerto 5055 ya está ocupado al iniciar `python app.py`"
+* En Linux/WSL, verifique qué proceso tiene tomado el puerto y libérelo:
+  ```bash
+  lsof -i :5055
+  # O forzar liberación:
+  fuser -k 5055/tcp
+  ```
+
+#### 2. "Una fecha descargada tenía demasiadas nubes (ej. sombras) y quiero retirarla"
+* Si procesó una fecha que resultó muy ruidosa y desea eliminarla de la lista temporal:
+  1. Abra `datos_procesados.json`.
+  2. En el bloque de propiedades de cualquier polígono, busque la clave `"fechas"` y elimine la fecha no deseada de las listas de valores.
+  3. O ejecute un script rápido de limpieza para volver a la fecha anterior.
+
+#### 3. "El VPS no refleja los cambios tras hacer `git pull`"
+* Si modificó código de plantillas o librerías de Python en `requirements.txt`:
+  ```bash
+  docker compose down
+  docker compose up -d --build
+  ```
+* Revise los registros de ejecución en vivo en el VPS:
+  ```bash
+  docker compose logs -f web
+  ```
+
+#### 4. "Cambió drásticamente la distribución de camas y quiero reentrenar el modelo de IA"
+* Si se rediseñaron los bloques estrella y desea re-entrenar los clasificadores Random Forest con nuevos datos puros de suelo y cultivo:
+  ```bash
+  python entrenar_random_forest.py
+  ```
+  Esto generará nuevos archivos en `modelos/` con las métricas de precisión y matrices de confusión actualizadas.
+
+---
+
 *Documentación técnica actualizada y validada para PyGan AgroSat (Finca PyGan / Florsani NDVI).*
 

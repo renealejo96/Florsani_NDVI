@@ -557,9 +557,13 @@
             Consulta en vivo del catálogo satelital de la ESA sobre la finca PyGan (Tile MGRS: <code>17NQA</code>). 
             Recuerda que si el valor regional es alto, pero la finca está en un claro de sol, la imagen puede ser 100% útil.
           </p>
+          <div class="alert alert-info py-2 px-3 small mb-3">
+            <i class="fa-solid fa-circle-info me-1"></i> <strong>Guía del Radar:</strong> 
+            Revisa la columna <strong>🌾 Nubes Finca</strong> y la <strong>💡 Recomendación</strong> antes de correr el backend. Si la finca tiene &lt; 20% de nubes, es una fecha óptima para descargar aunque la región esté nublada.
+          </div>
           <div id="radar-loading" class="text-center py-4">
             <div class="spinner-border text-info" role="status"></div>
-            <div class="small text-muted mt-2">Consultando catálogo satelital europeo...</div>
+            <div class="small text-muted mt-2">Consultando catálogo satelital europeo y evaluando nubes locales...</div>
           </div>
           <div id="radar-content" class="table-responsive d-none">
             <table class="table table-dark table-hover table-sm align-middle">
@@ -567,8 +571,10 @@
                 <tr>
                   <th>Fecha y Hora</th>
                   <th>Satélite</th>
-                  <th>% Nubes Región</th>
-                  <th>Condición General</th>
+                  <th>🌾 Nubes Finca (SCL)</th>
+                  <th>🗺️ Nubes Región</th>
+                  <th>💡 Recomendación Backend</th>
+                  <th>📌 En Sistema</th>
                 </tr>
               </thead>
               <tbody id="radar-table-body" class="small">
@@ -2353,21 +2359,31 @@
         if (json.status === "success") {
           json.pasadas.forEach(p => {
             const tr = document.createElement("tr");
+            const estadoBadge = p.ya_procesada 
+              ? `<span class="badge bg-success"><i class="fa-solid fa-check me-1"></i>Ya Integrada</span>` 
+              : `<span class="badge bg-secondary"><i class="fa-solid fa-clock me-1"></i>Disponible</span>`;
+
             tr.innerHTML = `
               <td>
                 <span class="fw-bold">${p.fecha}</span>
                 <span class="text-muted d-block small">${p.hora}</span>
               </td>
               <td><span class="badge bg-secondary">${p.satelite}</span></td>
-              <td style="min-width: 140px;">
+              <td style="min-width: 130px;">
                 <div class="d-flex align-items-center gap-2">
-                  <div class="progress flex-grow-1" style="height: 6px;">
-                    <div class="progress-bar bg-${p.color_alerta}" style="width: ${p.nubes_pct}%"></div>
+                  <div class="progress flex-grow-1" style="height: 7px; background: rgba(255,255,255,0.1);">
+                    <div class="progress-bar bg-${p.color_rec}" style="width: ${p.nubes_finca}%"></div>
                   </div>
-                  <span class="fw-bold text-${p.color_alerta}">${p.nubes_pct}%</span>
+                  <span class="fw-bold text-${p.color_rec}">${p.nubes_finca}%</span>
                 </div>
               </td>
-              <td><span class="badge bg-${p.color_alerta}">${p.estado_calidad}</span></td>
+              <td><span class="text-muted">${p.nubes_region}%</span></td>
+              <td>
+                <span class="badge bg-${p.color_rec}">
+                  <i class="fa-solid ${p.icono_rec} me-1"></i>${p.recomendacion}
+                </span>
+              </td>
+              <td>${estadoBadge}</td>
             `;
             tbody.appendChild(tr);
           });

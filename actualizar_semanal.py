@@ -114,7 +114,14 @@ def actualizar_semana(csv_path="bq_sentinel.csv", json_path="datos_procesados.js
         auto_detectar_y_descargar(json_path=json_path)
     elif satelite_target:
         print(f"\n🛰️ [OPCIONAL] Descargando pasada satelital específica: {satelite_target}...")
-        procesar_fecha_satelital(satelite_target, json_path=json_path)
+        ok = procesar_fecha_satelital(satelite_target, json_path=json_path)
+        if ok:
+            print(f"\n🌲 [IA] Ejecutando inferencia automática de Cobertura Foliar (Random Forest) para {satelite_target}...")
+            try:
+                from evaluar_cobertura_rf import evaluar_cobertura
+                evaluar_cobertura(satelite_target)
+            except Exception as e_rf:
+                print(f"⚠️ Advertencia al evaluar Random Forest: {e_rf}")
 
     # Recargar datos para mostrar reporte final
     with open(json_file, "r", encoding="utf-8") as f:
