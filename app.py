@@ -9,7 +9,7 @@ from datetime import datetime, timedelta
 import json
 import os
 from pathlib import Path
-from flask import Flask, jsonify, render_template, abort, make_response
+from flask import Flask, jsonify, render_template, abort, make_response, request
 import geopandas as gpd
 from shapely.ops import unary_union
 import numpy as np
@@ -196,6 +196,51 @@ def pasadas_recientes():
             "total_pasadas": len(pasadas),
             "rango_fechas": date_range,
             "pasadas": pasadas
+        })
+
+    except Exception as e:
+        return jsonify({"status": "error", "message": str(e)}), 500
+
+@app.route("/api/satelite/procesar-fecha", methods=["POST"])
+def procesar_fecha_api():
+    """
+    Endpoint para procesar una fecha satelital seleccionada desde el frontend en 1 clic.
+    Descarga bandas desde Microsoft Planetary Computer y ejecuta la inferencia de Random Forest.
+    """
+    try:
+        payload = request.get_json(silent=True) or {}
+        fecha = payload.get("fecha")
+        if not fecha:
+            return jsonify({"status": "error", "message": "Parámetro 'fecha' requerido (formato YYYY-MM-DD)"}), 400
+
+        try:
+            datetime.strptime(fecha, "%Y-%m-%d")
+        except ValueError:
+            return jsonify({"status": "error", "message": "Formato de fecha inválido. Debe ser YYYY-MM-DD"}), 400
+
+        from descargar_satelite import procesar_fecha_satelital
+        from evaluar_cobertura_rf import evaluar_cobertura
+
+        # 1. Descarga satelital y estadísticas zonales
+        ok = procesar_fecha_satelital(fecha, json_path=DATA_FILE)
+        if not ok:
+            return jsonify({
+                "status": "error", 
+                "message": f"No se encontró una pasada válida de Sentinel-2 para la fecha {fecha} en Microsoft Planetary Computer."
+            }), 404
+
+        # 2. Inferencia de Random Forest (Cobertura foliar vs Suelo)
+        rf_msg = "Inferencia Random Forest completada exitosamente."
+        try:
+            evaluar_cobertura(fecha)
+        except Exception as e_rf:
+            rf_msg = f"Aviso Random Forest: {e_rf}"
+
+        return jsonify({
+            "status": "success",
+            "message": f"¡Pasada satelital del {fecha} procesada e integrada exitosamente!",
+            "fecha": fecha,
+            "rf_info": rf_msg
         })
 
     except Exception as e:

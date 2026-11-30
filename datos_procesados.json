@@ -27,6 +27,7 @@
       "2026-10-19",
       "2026-10-22",
       "2026-11-16",
+      "2026-11-26",
       "2026-11-28"
     ],
     "indicadores": [
@@ -38,8 +39,8 @@
       "cv_pct",
       "area_critica_pct"
     ],
-    "generado_en": "2026-11-30T13:27:43.896322",
-    "actualizado_semana_en": "2026-11-30T13:27:32.560006",
+    "generado_en": "2026-11-30T14:10:25.801337",
+    "actualizado_semana_en": "2026-11-30T14:10:14.825327",
     "archivo_cultivos_fuente": "bq_sentinel.csv"
   },
   "fechas_info": [
@@ -125,6 +126,13 @@
       "scene_id": "S2C_MSIL2A_20261116T153621_R068_T17NQA_20261116T195204",
       "cloud_cover_region": 48.1,
       "cloud_cover_finca": 0.0,
+      "tile": "17NQA"
+    },
+    {
+      "fecha": "2026-11-26",
+      "scene_id": "S2C_MSIL2A_20261126T153621_R068_T17NQA_20261126T201103",
+      "cloud_cover_region": 77.6,
+      "cloud_cover_finca": 25.9,
       "tile": "17NQA"
     },
     {
@@ -303,6 +311,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1913,
+          "ndvi_p10": 0.1736,
+          "ndvi_p90": 0.2135,
+          "savi_med": 0.1638,
+          "ndmi_med": 0.0139,
+          "cv_pct": 11.44,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -473,6 +492,17 @@
           "savi_med": 0.0843,
           "ndmi_med": -0.0459,
           "cv_pct": 7.87,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2305,
+          "ndvi_p10": 0.2219,
+          "ndvi_p90": 0.2423,
+          "savi_med": 0.1949,
+          "ndmi_med": 0.0316,
+          "cv_pct": 3.84,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -657,6 +687,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2599,
+          "ndvi_p10": 0.2567,
+          "ndvi_p90": 0.2631,
+          "savi_med": 0.2405,
+          "ndmi_med": 0.1466,
+          "cv_pct": 1.55,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -834,6 +875,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2869,
+          "ndvi_p10": 0.2675,
+          "ndvi_p90": 0.314,
+          "savi_med": 0.245,
+          "ndmi_med": 0.0532,
+          "cv_pct": 9.52,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -1005,6 +1057,17 @@
           "ndmi_med": 0.1118,
           "cv_pct": 3.66,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.4207,
+          "ndvi_p10": 0.3794,
+          "ndvi_p90": 0.4489,
+          "savi_med": 0.3486,
+          "ndmi_med": 0.0904,
+          "cv_pct": 6.97,
+          "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -1186,6 +1249,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2917,
+          "ndvi_p10": 0.228,
+          "ndvi_p90": 0.3495,
+          "savi_med": 0.2566,
+          "ndmi_med": 0.1135,
+          "cv_pct": 18.64,
+          "area_critica_pct": 83.33,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -1363,6 +1437,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2765,
+          "ndvi_p10": 0.2573,
+          "ndvi_p90": 0.2975,
+          "savi_med": 0.2504,
+          "ndmi_med": 0.1477,
+          "cv_pct": 7.5,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -1540,6 +1625,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3395,
+          "ndvi_p10": 0.2976,
+          "ndvi_p90": 0.3817,
+          "savi_med": 0.3042,
+          "ndmi_med": 0.1786,
+          "cv_pct": 11.5,
+          "area_critica_pct": 60.0,
+          "cobertura_rf_pct": 80.0,
+          "suelo_rf_pct": 20.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -1725,6 +1821,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1608,
+          "ndvi_p10": 0.1361,
+          "ndvi_p90": 0.1802,
+          "savi_med": 0.131,
+          "ndmi_med": -0.0483,
+          "cv_pct": 12.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -1902,6 +2009,17 @@
           "area_critica_pct": 22.22,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1985,
+          "ndvi_p10": 0.184,
+          "ndvi_p90": 0.2113,
+          "savi_med": 0.1807,
+          "ndmi_med": 0.102,
+          "cv_pct": 7.19,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -2077,6 +2195,17 @@
           "ndmi_med": 0.2307,
           "cv_pct": 6.33,
           "area_critica_pct": 0.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3141,
+          "ndvi_p10": 0.2949,
+          "ndvi_p90": 0.3333,
+          "savi_med": 0.2809,
+          "ndmi_med": 0.1062,
+          "cv_pct": 7.65,
+          "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -2256,6 +2385,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2774,
+          "ndvi_p10": 0.2619,
+          "ndvi_p90": 0.2928,
+          "savi_med": 0.2503,
+          "ndmi_med": 0.1119,
+          "cv_pct": 6.96,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -2430,6 +2570,17 @@
           "savi_med": 0.0539,
           "ndmi_med": -0.0827,
           "cv_pct": 22.62,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1519,
+          "ndvi_p10": 0.1394,
+          "ndvi_p90": 0.1644,
+          "savi_med": 0.1364,
+          "ndmi_med": 0.0523,
+          "cv_pct": 7.16,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -2614,6 +2765,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2205,
+          "ndvi_p10": 0.1984,
+          "ndvi_p90": 0.2514,
+          "savi_med": 0.1859,
+          "ndmi_med": 0.015,
+          "cv_pct": 10.41,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -2791,6 +2953,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.279,
+          "ndvi_p10": 0.2574,
+          "ndvi_p90": 0.3035,
+          "savi_med": 0.2383,
+          "ndmi_med": 0.0706,
+          "cv_pct": 7.84,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 60.0,
+          "suelo_rf_pct": 40.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -2965,6 +3138,17 @@
           "savi_med": 0.0903,
           "ndmi_med": -0.0513,
           "cv_pct": 8.36,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2516,
+          "ndvi_p10": 0.2472,
+          "ndvi_p90": 0.2545,
+          "savi_med": 0.2099,
+          "ndmi_med": 0.0333,
+          "cv_pct": 1.61,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -3149,6 +3333,17 @@
           "area_critica_pct": 83.33,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1908,
+          "ndvi_p10": 0.1801,
+          "ndvi_p90": 0.2019,
+          "savi_med": 0.1709,
+          "ndmi_med": 0.0693,
+          "cv_pct": 5.26,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -3326,6 +3521,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2391,
+          "ndvi_p10": 0.2141,
+          "ndvi_p90": 0.2664,
+          "savi_med": 0.2069,
+          "ndmi_med": 0.0636,
+          "cv_pct": 9.06,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 6.2,
+          "suelo_rf_pct": 93.8
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -3503,6 +3709,17 @@
           "area_critica_pct": 25.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2306,
+          "ndvi_p10": 0.2059,
+          "ndvi_p90": 0.2514,
+          "savi_med": 0.2032,
+          "ndmi_med": 0.0784,
+          "cv_pct": 8.04,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -3680,6 +3897,17 @@
           "area_critica_pct": 34.78,
           "cobertura_rf_pct": 78.3,
           "suelo_rf_pct": 21.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2393,
+          "ndvi_p10": 0.2117,
+          "ndvi_p90": 0.266,
+          "savi_med": 0.2105,
+          "ndmi_med": 0.0888,
+          "cv_pct": 8.4,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -3857,6 +4085,17 @@
           "area_critica_pct": 11.11,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2593,
+          "ndvi_p10": 0.2458,
+          "ndvi_p90": 0.2737,
+          "savi_med": 0.2253,
+          "ndmi_med": 0.0946,
+          "cv_pct": 4.94,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -4031,6 +4270,17 @@
           "savi_med": 0.0455,
           "ndmi_med": -0.079,
           "cv_pct": 6.78,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2152,
+          "ndvi_p10": 0.1991,
+          "ndvi_p90": 0.2285,
+          "savi_med": 0.1795,
+          "ndmi_med": 0.0479,
+          "cv_pct": 6.02,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -4211,6 +4461,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1763,
+          "ndvi_p10": 0.1612,
+          "ndvi_p90": 0.1905,
+          "savi_med": 0.1475,
+          "ndmi_med": 0.0313,
+          "cv_pct": 8.79,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -4385,6 +4646,17 @@
           "savi_med": 0.0807,
           "ndmi_med": -0.0264,
           "cv_pct": 27.05,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2036,
+          "ndvi_p10": 0.1817,
+          "ndvi_p90": 0.2214,
+          "savi_med": 0.1794,
+          "ndmi_med": 0.0735,
+          "cv_pct": 7.57,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -4565,6 +4837,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 33.3,
           "suelo_rf_pct": 66.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2442,
+          "ndvi_p10": 0.2332,
+          "ndvi_p90": 0.2552,
+          "savi_med": 0.2128,
+          "ndmi_med": 0.0884,
+          "cv_pct": 4.36,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -4742,6 +5025,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2201,
+          "ndvi_p10": 0.2099,
+          "ndvi_p90": 0.2293,
+          "savi_med": 0.1945,
+          "ndmi_med": 0.1024,
+          "cv_pct": 4.08,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -4919,6 +5213,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2835,
+          "ndvi_p10": 0.2633,
+          "ndvi_p90": 0.298,
+          "savi_med": 0.2429,
+          "ndmi_med": 0.1062,
+          "cv_pct": 5.34,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 71.4,
+          "suelo_rf_pct": 28.6
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -5096,6 +5401,17 @@
           "area_critica_pct": 44.44,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.288,
+          "ndvi_p10": 0.2651,
+          "ndvi_p90": 0.3154,
+          "savi_med": 0.2488,
+          "ndmi_med": 0.1201,
+          "cv_pct": 7.85,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -5273,6 +5589,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2309,
+          "ndvi_p10": 0.2226,
+          "ndvi_p90": 0.2393,
+          "savi_med": 0.2027,
+          "ndmi_med": 0.1016,
+          "cv_pct": 3.6,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -5455,6 +5782,17 @@
           "savi_med": 0.1155,
           "ndmi_med": 0.0385,
           "cv_pct": 6.74,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1936,
+          "ndvi_p10": 0.1889,
+          "ndvi_p90": 0.1992,
+          "savi_med": 0.1676,
+          "ndmi_med": 0.0606,
+          "cv_pct": 2.85,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -5643,6 +5981,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1658,
+          "ndvi_p10": 0.1525,
+          "ndvi_p90": 0.1812,
+          "savi_med": 0.1385,
+          "ndmi_med": 0.0129,
+          "cv_pct": 7.67,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -5819,6 +6168,17 @@
           "savi_med": 0.0604,
           "ndmi_med": -0.0039,
           "cv_pct": 27.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2295,
+          "ndvi_p10": 0.1928,
+          "ndvi_p90": 0.2649,
+          "savi_med": 0.1918,
+          "ndmi_med": 0.0624,
+          "cv_pct": 13.55,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -5999,6 +6359,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.193,
+          "ndvi_p10": 0.1827,
+          "ndvi_p90": 0.2025,
+          "savi_med": 0.1624,
+          "ndmi_med": 0.0391,
+          "cv_pct": 4.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -6176,6 +6547,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 85.7,
           "suelo_rf_pct": 14.3
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2694,
+          "ndvi_p10": 0.2594,
+          "ndvi_p90": 0.2817,
+          "savi_med": 0.2279,
+          "ndmi_med": 0.0786,
+          "cv_pct": 3.95,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 28.6,
+          "suelo_rf_pct": 71.4
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -6350,6 +6732,17 @@
           "savi_med": 0.0983,
           "ndmi_med": 0.0029,
           "cv_pct": 6.76,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2247,
+          "ndvi_p10": 0.2118,
+          "ndvi_p90": 0.2333,
+          "savi_med": 0.196,
+          "ndmi_med": 0.0836,
+          "cv_pct": 4.21,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -6530,6 +6923,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2327,
+          "ndvi_p10": 0.2161,
+          "ndvi_p90": 0.2441,
+          "savi_med": 0.1902,
+          "ndmi_med": 0.0451,
+          "cv_pct": 4.61,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -6707,6 +7111,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 77.8,
           "suelo_rf_pct": 22.2
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2533,
+          "ndvi_p10": 0.246,
+          "ndvi_p90": 0.2624,
+          "savi_med": 0.2163,
+          "ndmi_med": 0.0862,
+          "cv_pct": 2.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -6881,6 +7296,17 @@
           "savi_med": 0.1058,
           "ndmi_med": 0.019,
           "cv_pct": 10.01,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2167,
+          "ndvi_p10": 0.2079,
+          "ndvi_p90": 0.2255,
+          "savi_med": 0.1896,
+          "ndmi_med": 0.0892,
+          "cv_pct": 3.36,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -7061,6 +7487,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2157,
+          "ndvi_p10": 0.2067,
+          "ndvi_p90": 0.2263,
+          "savi_med": 0.1882,
+          "ndmi_med": 0.08,
+          "cv_pct": 4.15,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -7238,6 +7675,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2615,
+          "ndvi_p10": 0.2455,
+          "ndvi_p90": 0.2793,
+          "savi_med": 0.2297,
+          "ndmi_med": 0.1024,
+          "cv_pct": 5.94,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -7415,6 +7863,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2239,
+          "ndvi_p10": 0.211,
+          "ndvi_p90": 0.2353,
+          "savi_med": 0.1965,
+          "ndmi_med": 0.0987,
+          "cv_pct": 4.44,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -7600,6 +8059,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2481,
+          "ndvi_p10": 0.2386,
+          "ndvi_p90": 0.2646,
+          "savi_med": 0.1984,
+          "ndmi_med": 0.0402,
+          "cv_pct": 6.29,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -7774,6 +8244,17 @@
           "savi_med": 0.0618,
           "ndmi_med": -0.0254,
           "cv_pct": 2.91,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2694,
+          "ndvi_p10": 0.2654,
+          "ndvi_p90": 0.273,
+          "savi_med": 0.217,
+          "ndmi_med": 0.0726,
+          "cv_pct": 1.36,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -7954,6 +8435,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2271,
+          "ndvi_p10": 0.2142,
+          "ndvi_p90": 0.2395,
+          "savi_med": 0.194,
+          "ndmi_med": 0.0739,
+          "cv_pct": 5.48,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -8131,6 +8623,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2428,
+          "ndvi_p10": 0.2297,
+          "ndvi_p90": 0.2553,
+          "savi_med": 0.2094,
+          "ndmi_med": 0.096,
+          "cv_pct": 4.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -8308,6 +8811,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2975,
+          "ndvi_p10": 0.2808,
+          "ndvi_p90": 0.3167,
+          "savi_med": 0.2524,
+          "ndmi_med": 0.1048,
+          "cv_pct": 5.19,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -8485,6 +8999,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2561,
+          "ndvi_p10": 0.2486,
+          "ndvi_p90": 0.2616,
+          "savi_med": 0.2192,
+          "ndmi_med": 0.0897,
+          "cv_pct": 2.97,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -8662,6 +9187,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 33.3,
           "suelo_rf_pct": 66.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2274,
+          "ndvi_p10": 0.2169,
+          "ndvi_p90": 0.2381,
+          "savi_med": 0.1971,
+          "ndmi_med": 0.0823,
+          "cv_pct": 4.76,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -8847,6 +9383,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2351,
+          "ndvi_p10": 0.2333,
+          "ndvi_p90": 0.2374,
+          "savi_med": 0.2087,
+          "ndmi_med": 0.1033,
+          "cv_pct": 0.78,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "GOLDEN GLORY YELLOW",
@@ -9024,6 +9571,17 @@
           "area_critica_pct": 83.33,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2726,
+          "ndvi_p10": 0.247,
+          "ndvi_p90": 0.2954,
+          "savi_med": 0.2402,
+          "ndmi_med": 0.0851,
+          "cv_pct": 7.89,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "SKYLER SPLASH BLUE",
@@ -9201,6 +9759,17 @@
           "area_critica_pct": 75.0,
           "cobertura_rf_pct": 66.7,
           "suelo_rf_pct": 33.3
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2413,
+          "ndvi_p10": 0.2149,
+          "ndvi_p90": 0.2617,
+          "savi_med": 0.2181,
+          "ndmi_med": 0.0995,
+          "cv_pct": 8.17,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 8.3,
+          "suelo_rf_pct": 91.7
         }
       },
       "variedad": "SKYLER SPLASH PINK",
@@ -9378,6 +9947,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.224,
+          "ndvi_p10": 0.2114,
+          "ndvi_p90": 0.239,
+          "savi_med": 0.2048,
+          "ndmi_med": 0.0746,
+          "cv_pct": 4.62,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER SPLASH BLUE",
@@ -9552,6 +10132,17 @@
           "savi_med": 0.0876,
           "ndmi_med": 0.0187,
           "cv_pct": 8.02,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2278,
+          "ndvi_p10": 0.22,
+          "ndvi_p90": 0.2348,
+          "savi_med": 0.2099,
+          "ndmi_med": 0.0795,
+          "cv_pct": 3.04,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -9736,6 +10327,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2911,
+          "ndvi_p10": 0.2653,
+          "ndvi_p90": 0.3175,
+          "savi_med": 0.2662,
+          "ndmi_med": 0.0994,
+          "cv_pct": 8.6,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -9913,6 +10515,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2782,
+          "ndvi_p10": 0.2305,
+          "ndvi_p90": 0.3221,
+          "savi_med": 0.2491,
+          "ndmi_med": 0.0697,
+          "cv_pct": 14.99,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 40.0,
+          "suelo_rf_pct": 60.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -10090,6 +10703,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2581,
+          "ndvi_p10": 0.2215,
+          "ndvi_p90": 0.2819,
+          "savi_med": 0.2364,
+          "ndmi_med": 0.0734,
+          "cv_pct": 10.13,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 14.3,
+          "suelo_rf_pct": 85.7
         }
       },
       "variedad": "SKYLER SPLASH BLUE",
@@ -10266,6 +10890,17 @@
           "savi_med": 0.1675,
           "ndmi_med": 0.1175,
           "cv_pct": 7.36,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2969,
+          "ndvi_p10": 0.2801,
+          "ndvi_p90": 0.3152,
+          "savi_med": 0.2676,
+          "ndmi_med": 0.0868,
+          "cv_pct": 5.45,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
@@ -10450,6 +11085,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 87.5,
           "suelo_rf_pct": 12.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3067,
+          "ndvi_p10": 0.2889,
+          "ndvi_p90": 0.3206,
+          "savi_med": 0.2635,
+          "ndmi_med": 0.0756,
+          "cv_pct": 4.26,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "SKYLER SPLASH BLUE",
@@ -10626,6 +11272,17 @@
           "savi_med": 0.1985,
           "ndmi_med": 0.1308,
           "cv_pct": 2.63,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2957,
+          "ndvi_p10": 0.2843,
+          "ndvi_p90": 0.3048,
+          "savi_med": 0.2569,
+          "ndmi_med": 0.1038,
+          "cv_pct": 3.83,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
@@ -10808,6 +11465,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 70.0,
           "suelo_rf_pct": 30.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2699,
+          "ndvi_p10": 0.2171,
+          "ndvi_p90": 0.2979,
+          "savi_med": 0.2419,
+          "ndmi_med": 0.1311,
+          "cv_pct": 11.65,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 60.0,
+          "suelo_rf_pct": 40.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -10991,37 +11659,48 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 40.0,
           "suelo_rf_pct": 60.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.196,
+          "ndvi_p10": 0.1863,
+          "ndvi_p90": 0.208,
+          "savi_med": 0.1646,
+          "ndmi_med": 0.0296,
+          "cv_pct": 4.99,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL CHERRY",
-      "variedad_resumen": "MAGICAL CHERRY (20), COD-S/N (8), ROYAL RED (8), 19089-11 (7), 18125-03 (6), 17091 (6), 20099-04 (6), 17079-11 (6), 17020-91 (5), 19088-03 (5), MAGICAL CREAM (5), 18039-12 (5)",
+      "variedad_resumen": "MAGICAL CHERRY (20), COD-S/N (8), ROYAL RED (8), 19089-11 (7), 18125-03 (6), 17091 (6), 17079-11 (6), 20099-04 (6), 17020-91 (5), 19088-03 (5), MAGICAL CREAM (5), 18039-12 (5)",
       "variedades": {
         "MAGICAL CHERRY": 20,
+        "18125-03": 6,
         "COD-S/N": 8,
         "17020-91": 5,
-        "18125-03": 6,
-        "19088-03": 5,
         "17091": 6,
-        "20099-04": 6,
-        "19089-11": 7,
+        "19088-03": 5,
         "17079-11": 6,
-        "ROYAL RED": 8,
+        "19089-11": 7,
         "MAGICAL CREAM": 5,
-        "18039-12": 5
+        "ROYAL RED": 8,
+        "18039-12": 5,
+        "20099-04": 6
       },
       "variedades_lista": [
         "MAGICAL CHERRY",
+        "18125-03",
         "COD-S/N",
         "17020-91",
-        "18125-03",
-        "19088-03",
         "17091",
-        "20099-04",
-        "19089-11",
+        "19088-03",
         "17079-11",
-        "ROYAL RED",
+        "19089-11",
         "MAGICAL CREAM",
-        "18039-12"
+        "ROYAL RED",
+        "18039-12",
+        "20099-04"
       ],
       "num_variedades": 12,
       "es_monovarietal": false,
@@ -11187,6 +11866,17 @@
           "savi_med": 0.0735,
           "ndmi_med": -0.0106,
           "cv_pct": 8.59,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1452,
+          "ndvi_p10": 0.1294,
+          "ndvi_p90": 0.1607,
+          "savi_med": 0.1107,
+          "ndmi_med": -0.0324,
+          "cv_pct": 10.65,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -11367,6 +12057,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1676,
+          "ndvi_p10": 0.1486,
+          "ndvi_p90": 0.187,
+          "savi_med": 0.1287,
+          "ndmi_med": -0.0397,
+          "cv_pct": 11.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -11544,20 +12245,31 @@
           "area_critica_pct": 50.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.289,
+          "ndvi_p10": 0.2705,
+          "ndvi_p90": 0.3062,
+          "savi_med": 0.2309,
+          "ndmi_med": 0.0551,
+          "cv_pct": 5.5,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
       "variedad_resumen": "MAGICAL MAJESTIC PINK (24), 150010-0016 (8), 150020-008 (8), 150010-003 (7)",
       "variedades": {
         "MAGICAL MAJESTIC PINK": 24,
-        "150010-0016": 8,
         "150010-003": 7,
+        "150010-0016": 8,
         "150020-008": 8
       },
       "variedades_lista": [
         "MAGICAL MAJESTIC PINK",
-        "150010-0016",
         "150010-003",
+        "150010-0016",
         "150020-008"
       ],
       "num_variedades": 4,
@@ -11724,6 +12436,17 @@
           "savi_med": 0.0494,
           "ndmi_med": -0.0419,
           "cv_pct": 30.64,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2135,
+          "ndvi_p10": 0.1925,
+          "ndvi_p90": 0.2283,
+          "savi_med": 0.1495,
+          "ndmi_med": -0.0037,
+          "cv_pct": 8.05,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -11904,6 +12627,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 14.3,
           "suelo_rf_pct": 85.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.27,
+          "ndvi_p10": 0.2403,
+          "ndvi_p90": 0.2908,
+          "savi_med": 0.1932,
+          "ndmi_med": 0.0322,
+          "cv_pct": 7.92,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 57.1,
+          "suelo_rf_pct": 42.9
         }
       },
       "variedad": "MAGICAL ROYAL PRINCESS",
@@ -12081,6 +12815,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 35.7,
           "suelo_rf_pct": 64.3
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1984,
+          "ndvi_p10": 0.154,
+          "ndvi_p90": 0.2361,
+          "savi_med": 0.1492,
+          "ndmi_med": 0.0061,
+          "cv_pct": 16.72,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 7.1,
+          "suelo_rf_pct": 92.9
         }
       },
       "variedad": "SKYLER SPLASH PINK",
@@ -12264,6 +13009,17 @@
           "area_critica_pct": 33.33,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2205,
+          "ndvi_p10": 0.2146,
+          "ndvi_p90": 0.2258,
+          "savi_med": 0.1854,
+          "ndmi_med": 0.0791,
+          "cv_pct": 2.64,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SIN DATO",
@@ -12437,6 +13193,17 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2447,
+          "ndvi_p10": 0.2447,
+          "ndvi_p90": 0.2447,
+          "savi_med": 0.1948,
+          "ndmi_med": 0.0504,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SIN DATO",
@@ -12610,45 +13377,56 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2637,
+          "ndvi_p10": 0.2471,
+          "ndvi_p90": 0.2768,
+          "savi_med": 0.2047,
+          "ndmi_med": 0.0712,
+          "cv_pct": 4.66,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL CHERRY",
-      "variedad_resumen": "MAGICAL CHERRY (16), MAGICAL RED WINE (10), 17091 (4), 19089-11 (4), 18125-03 (4), 17020-91 (3), MAGICAL CREAM (3), 18039-12 (3), COD-S/N (3), 20099-04 (3), 20105-03 (3), 17079-11 (3), 17088-52 (3), ROYAL RED (3), 19088-03 (3), 19114-01 (3)",
+      "variedad_resumen": "MAGICAL CHERRY (16), MAGICAL RED WINE (10), 17091 (4), 19089-11 (4), 18125-03 (4), MAGICAL CREAM (3), 17020-91 (3), 17079-11 (3), COD-S/N (3), ROYAL RED (3), 19114-01 (3), 20105-03 (3), 19088-03 (3), 17088-52 (3), 18039-12 (3), 20099-04 (3)",
       "variedades": {
         "MAGICAL CHERRY": 16,
         "MAGICAL RED WINE": 10,
-        "17020-91": 3,
-        "MAGICAL CREAM": 3,
         "17091": 4,
-        "18039-12": 3,
-        "COD-S/N": 3,
-        "20099-04": 3,
-        "19089-11": 4,
-        "20105-03": 3,
+        "MAGICAL CREAM": 3,
+        "17020-91": 3,
         "17079-11": 3,
-        "17088-52": 3,
-        "ROYAL RED": 3,
+        "19089-11": 4,
         "18125-03": 4,
+        "COD-S/N": 3,
+        "ROYAL RED": 3,
+        "19114-01": 3,
+        "20105-03": 3,
         "19088-03": 3,
-        "19114-01": 3
+        "17088-52": 3,
+        "18039-12": 3,
+        "20099-04": 3
       },
       "variedades_lista": [
         "MAGICAL CHERRY",
         "MAGICAL RED WINE",
-        "17020-91",
-        "MAGICAL CREAM",
         "17091",
-        "18039-12",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "20105-03",
+        "MAGICAL CREAM",
+        "17020-91",
         "17079-11",
-        "17088-52",
-        "ROYAL RED",
+        "19089-11",
         "18125-03",
+        "COD-S/N",
+        "ROYAL RED",
+        "19114-01",
+        "20105-03",
         "19088-03",
-        "19114-01"
+        "17088-52",
+        "18039-12",
+        "20099-04"
       ],
       "num_variedades": 16,
       "es_monovarietal": false,
@@ -12829,22 +13607,33 @@
           "area_critica_pct": 78.57,
           "cobertura_rf_pct": 50.0,
           "suelo_rf_pct": 50.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2106,
+          "ndvi_p10": 0.1713,
+          "ndvi_p90": 0.2422,
+          "savi_med": 0.1754,
+          "ndmi_med": 0.046,
+          "cv_pct": 13.68,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (35), SUNSET SEWET (11), 150010-003 (10), 150010-0016 (9), 150020-008 (9), RED SEWEL (9), 150020-026 (8), MAGICAL ROYAL PRINCESS (3), H21-68-7 (2), H21-67-3 (2), H21-117-1 (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (35), SUNSET SEWET (11), 150010-003 (10), 150010-0016 (9), RED SEWEL (9), 150020-008 (9), 150020-026 (8), MAGICAL ROYAL PRINCESS (3), H21-68-7 (2), H21-67-3 (2), H21-117-1 (1)",
       "variedades": {
         "MAGICAL MAJESTIC PINK": 35,
         "H21-68-7": 2,
         "H21-67-3": 2,
         "H21-117-1": 1,
         "MAGICAL ROYAL PRINCESS": 3,
-        "150010-0016": 9,
         "SUNSET SEWET": 11,
-        "150010-003": 10,
-        "150020-008": 9,
         "150020-026": 8,
-        "RED SEWEL": 9
+        "150010-0016": 9,
+        "RED SEWEL": 9,
+        "150010-003": 10,
+        "150020-008": 9
       },
       "variedades_lista": [
         "MAGICAL MAJESTIC PINK",
@@ -12852,12 +13641,12 @@
         "H21-67-3",
         "H21-117-1",
         "MAGICAL ROYAL PRINCESS",
-        "150010-0016",
         "SUNSET SEWET",
-        "150010-003",
-        "150020-008",
         "150020-026",
-        "RED SEWEL"
+        "150010-0016",
+        "RED SEWEL",
+        "150010-003",
+        "150020-008"
       ],
       "num_variedades": 11,
       "es_monovarietal": false,
@@ -13034,6 +13823,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2391,
+          "ndvi_p10": 0.2224,
+          "ndvi_p90": 0.2541,
+          "savi_med": 0.2003,
+          "ndmi_med": 0.0319,
+          "cv_pct": 6.24,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RED WINE",
@@ -13211,6 +14011,17 @@
           "area_critica_pct": 33.33,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2986,
+          "ndvi_p10": 0.2781,
+          "ndvi_p90": 0.3199,
+          "savi_med": 0.2473,
+          "ndmi_med": 0.0412,
+          "cv_pct": 6.28,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "H21-67-3",
@@ -13388,6 +14199,17 @@
           "area_critica_pct": 42.86,
           "cobertura_rf_pct": 85.7,
           "suelo_rf_pct": 14.3
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3073,
+          "ndvi_p10": 0.2905,
+          "ndvi_p90": 0.3222,
+          "savi_med": 0.2554,
+          "ndmi_med": 0.0742,
+          "cv_pct": 4.44,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
@@ -13563,6 +14385,17 @@
           "ndmi_med": 0.1574,
           "cv_pct": 5.15,
           "area_critica_pct": 20.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3809,
+          "ndvi_p10": 0.3619,
+          "ndvi_p90": 0.4072,
+          "savi_med": 0.292,
+          "ndmi_med": 0.1265,
+          "cv_pct": 5.6,
+          "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -13742,6 +14575,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 87.5,
           "suelo_rf_pct": 12.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.284,
+          "ndvi_p10": 0.2618,
+          "ndvi_p90": 0.3044,
+          "savi_med": 0.2292,
+          "ndmi_med": 0.09,
+          "cv_pct": 6.25,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 62.5,
+          "suelo_rf_pct": 37.5
         }
       },
       "variedad": "H21-117-1",
@@ -13917,6 +14761,17 @@
           "ndmi_med": 0.1277,
           "cv_pct": 8.79,
           "area_critica_pct": 87.5,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2982,
+          "ndvi_p10": 0.2896,
+          "ndvi_p90": 0.3057,
+          "savi_med": 0.2346,
+          "ndmi_med": 0.061,
+          "cv_pct": 2.34,
+          "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -14096,6 +14951,17 @@
           "area_critica_pct": 83.33,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3288,
+          "ndvi_p10": 0.2942,
+          "ndvi_p90": 0.3564,
+          "savi_med": 0.2412,
+          "ndmi_med": 0.0807,
+          "cv_pct": 8.1,
+          "area_critica_pct": 66.67,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "SKYLER DUO CRYSTAL",
@@ -14271,6 +15137,17 @@
           "ndmi_med": 0.082,
           "cv_pct": 4.52,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3343,
+          "ndvi_p10": 0.3041,
+          "ndvi_p90": 0.357,
+          "savi_med": 0.2347,
+          "ndmi_med": 0.043,
+          "cv_pct": 8.3,
+          "area_critica_pct": 60.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -14449,6 +15326,17 @@
           "savi_med": 0.1687,
           "ndmi_med": 0.1094,
           "cv_pct": 3.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3018,
+          "ndvi_p10": 0.2908,
+          "ndvi_p90": 0.3118,
+          "savi_med": 0.2355,
+          "ndmi_med": 0.156,
+          "cv_pct": 3.59,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
@@ -14631,6 +15519,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2489,
+          "ndvi_p10": 0.2428,
+          "ndvi_p90": 0.2561,
+          "savi_med": 0.2026,
+          "ndmi_med": 0.1291,
+          "cv_pct": 2.56,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
@@ -14808,6 +15707,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 55.6,
           "suelo_rf_pct": 44.4
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3424,
+          "ndvi_p10": 0.2916,
+          "ndvi_p90": 0.3845,
+          "savi_med": 0.2545,
+          "ndmi_med": 0.1114,
+          "cv_pct": 11.23,
+          "area_critica_pct": 44.44,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "MAGICAL SNOW PRINCE",
@@ -14993,6 +15903,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 40.0,
           "suelo_rf_pct": 60.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2252,
+          "ndvi_p10": 0.2131,
+          "ndvi_p90": 0.2381,
+          "savi_med": 0.19,
+          "ndmi_med": 0.1119,
+          "cv_pct": 4.98,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
@@ -15001,18 +15922,18 @@
         "MAGICAL MAJESTIC PINK": 19,
         "150010-003": 7,
         "SUNSET SEWET": 1,
-        "150020-008": 6,
         "150020-026": 1,
         "RED SEWEL": 1,
+        "150020-008": 6,
         "150010-0016": 5
       },
       "variedades_lista": [
         "MAGICAL MAJESTIC PINK",
         "150010-003",
         "SUNSET SEWET",
-        "150020-008",
         "150020-026",
         "RED SEWEL",
+        "150020-008",
         "150010-0016"
       ],
       "num_variedades": 7,
@@ -15182,6 +16103,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2186,
+          "ndvi_p10": 0.2038,
+          "ndvi_p90": 0.2338,
+          "savi_med": 0.1809,
+          "ndmi_med": 0.1003,
+          "cv_pct": 6.14,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER PINK",
@@ -15373,6 +16305,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 85.7,
           "suelo_rf_pct": 14.3
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2494,
+          "ndvi_p10": 0.2391,
+          "ndvi_p90": 0.2587,
+          "savi_med": 0.2052,
+          "ndmi_med": 0.0854,
+          "cv_pct": 3.35,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER PINK",
@@ -15554,6 +16497,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2899,
+          "ndvi_p10": 0.2786,
+          "ndvi_p90": 0.303,
+          "savi_med": 0.2262,
+          "ndmi_med": 0.1218,
+          "cv_pct": 3.88,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 80.0,
+          "suelo_rf_pct": 20.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -15728,6 +16682,17 @@
           "savi_med": 0.2017,
           "ndmi_med": 0.1327,
           "cv_pct": 12.57,
+          "area_critica_pct": 45.45,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3601,
+          "ndvi_p10": 0.3067,
+          "ndvi_p90": 0.405,
+          "savi_med": 0.2668,
+          "ndmi_med": 0.0838,
+          "cv_pct": 10.35,
           "area_critica_pct": 45.45,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
@@ -15915,6 +16880,17 @@
           "savi_med": 0.1299,
           "ndmi_med": 0.0491,
           "cv_pct": 9.29,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1908,
+          "ndvi_p10": 0.1875,
+          "ndvi_p90": 0.1945,
+          "savi_med": 0.1617,
+          "ndmi_med": 0.0424,
+          "cv_pct": 1.93,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -16107,6 +17083,17 @@
           "area_critica_pct": 42.86,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1966,
+          "ndvi_p10": 0.1831,
+          "ndvi_p90": 0.2097,
+          "savi_med": 0.1682,
+          "ndmi_med": 0.0439,
+          "cv_pct": 6.04,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
@@ -16288,6 +17275,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1838,
+          "ndvi_p10": 0.1714,
+          "ndvi_p90": 0.2029,
+          "savi_med": 0.15,
+          "ndmi_med": 0.0064,
+          "cv_pct": 6.82,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -16466,6 +17464,17 @@
           "savi_med": 0.0703,
           "ndmi_med": -0.0195,
           "cv_pct": 10.09,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.203,
+          "ndvi_p10": 0.1733,
+          "ndvi_p90": 0.2275,
+          "savi_med": 0.1656,
+          "ndmi_med": -0.0189,
+          "cv_pct": 12.13,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -16660,6 +17669,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 83.3,
           "suelo_rf_pct": 16.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3086,
+          "ndvi_p10": 0.2801,
+          "ndvi_p90": 0.3311,
+          "savi_med": 0.2568,
+          "ndmi_med": 0.0467,
+          "cv_pct": 7.01,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "MAGICAL TRIUMPH",
@@ -16834,6 +17854,17 @@
           "savi_med": 0.0867,
           "ndmi_med": 0.0004,
           "cv_pct": 10.04,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2355,
+          "ndvi_p10": 0.2258,
+          "ndvi_p90": 0.2463,
+          "savi_med": 0.1973,
+          "ndmi_med": 0.0447,
+          "cv_pct": 4.5,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -17018,6 +18049,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2527,
+          "ndvi_p10": 0.2483,
+          "ndvi_p90": 0.2585,
+          "savi_med": 0.2129,
+          "ndmi_med": 0.0479,
+          "cv_pct": 2.07,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
@@ -17195,6 +18237,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2799,
+          "ndvi_p10": 0.2734,
+          "ndvi_p90": 0.2851,
+          "savi_med": 0.2171,
+          "ndmi_med": 0.0593,
+          "cv_pct": 2.13,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 71.4,
+          "suelo_rf_pct": 28.6
         }
       },
       "variedad": "H21-68-7",
@@ -17369,6 +18422,17 @@
           "savi_med": 0.0948,
           "ndmi_med": 0.0003,
           "cv_pct": 24.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2494,
+          "ndvi_p10": 0.2225,
+          "ndvi_p90": 0.2669,
+          "savi_med": 0.2088,
+          "ndmi_med": 0.0711,
+          "cv_pct": 7.82,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -17553,6 +18617,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2708,
+          "ndvi_p10": 0.2608,
+          "ndvi_p90": 0.2791,
+          "savi_med": 0.2311,
+          "ndmi_med": 0.0604,
+          "cv_pct": 3.21,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 16.7,
+          "suelo_rf_pct": 83.3
         }
       },
       "variedad": "H21-67-3",
@@ -17738,6 +18813,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2696,
+          "ndvi_p10": 0.2444,
+          "ndvi_p90": 0.2965,
+          "savi_med": 0.2072,
+          "ndmi_med": 0.0576,
+          "cv_pct": 9.77,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 25.0,
+          "suelo_rf_pct": 75.0
         }
       },
       "variedad": "MAGICAL SNOW PRINCE",
@@ -17923,6 +19009,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 25.0,
           "suelo_rf_pct": 75.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2724,
+          "ndvi_p10": 0.2481,
+          "ndvi_p90": 0.2955,
+          "savi_med": 0.2194,
+          "ndmi_med": 0.0748,
+          "cv_pct": 8.25,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
@@ -18106,6 +19203,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2725,
+          "ndvi_p10": 0.2461,
+          "ndvi_p90": 0.3074,
+          "savi_med": 0.2368,
+          "ndmi_med": 0.088,
+          "cv_pct": 9.57,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 37.5,
+          "suelo_rf_pct": 62.5
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -18287,6 +19395,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2628,
+          "ndvi_p10": 0.2307,
+          "ndvi_p90": 0.2892,
+          "savi_med": 0.2381,
+          "ndmi_med": 0.1118,
+          "cv_pct": 9.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 37.5,
+          "suelo_rf_pct": 62.5
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -18461,6 +19580,17 @@
           "savi_med": 0.1321,
           "ndmi_med": 0.0584,
           "cv_pct": 29.89,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 36.4,
+          "suelo_rf_pct": 63.6
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2733,
+          "ndvi_p10": 0.2539,
+          "ndvi_p90": 0.2882,
+          "savi_med": 0.2528,
+          "ndmi_med": 0.1188,
+          "cv_pct": 5.22,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 36.4,
           "suelo_rf_pct": 63.6
@@ -18641,6 +19771,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 33.3,
           "suelo_rf_pct": 66.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2561,
+          "ndvi_p10": 0.2237,
+          "ndvi_p90": 0.3005,
+          "savi_med": 0.2382,
+          "ndmi_med": 0.1176,
+          "cv_pct": 13.39,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "SKYLER SPLASH PINK",
@@ -18818,6 +19959,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 83.3,
           "suelo_rf_pct": 16.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2591,
+          "ndvi_p10": 0.2409,
+          "ndvi_p90": 0.2805,
+          "savi_med": 0.2463,
+          "ndmi_med": 0.1328,
+          "cv_pct": 6.77,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 16.7,
+          "suelo_rf_pct": 83.3
         }
       },
       "variedad": "SKYLER BLUE",
@@ -19003,6 +20155,17 @@
           "area_critica_pct": 16.67,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2733,
+          "ndvi_p10": 0.2457,
+          "ndvi_p90": 0.302,
+          "savi_med": 0.26,
+          "ndmi_med": 0.1403,
+          "cv_pct": 8.55,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "SKYLER PINK",
@@ -19180,6 +20343,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2203,
+          "ndvi_p10": 0.2172,
+          "ndvi_p90": 0.2235,
+          "savi_med": 0.2203,
+          "ndmi_med": 0.1095,
+          "cv_pct": 1.8,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -19377,6 +20551,17 @@
           "area_critica_pct": 50.0,
           "cobertura_rf_pct": 87.5,
           "suelo_rf_pct": 12.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2401,
+          "ndvi_p10": 0.2222,
+          "ndvi_p90": 0.2639,
+          "savi_med": 0.2306,
+          "ndmi_med": 0.1125,
+          "cv_pct": 7.41,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -19558,6 +20743,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2433,
+          "ndvi_p10": 0.2378,
+          "ndvi_p90": 0.2488,
+          "savi_med": 0.2368,
+          "ndmi_med": 0.1181,
+          "cv_pct": 2.81,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -19739,6 +20935,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.237,
+          "ndvi_p10": 0.237,
+          "ndvi_p90": 0.237,
+          "savi_med": 0.2332,
+          "ndmi_med": 0.1047,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -19920,28 +21127,39 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.264,
+          "ndvi_p10": 0.2548,
+          "ndvi_p90": 0.2784,
+          "savi_med": 0.2183,
+          "ndmi_med": 0.096,
+          "cv_pct": 4.26,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 14.3,
+          "suelo_rf_pct": 85.7
         }
       },
       "variedad": "MAGICAL SNOW PRINCE",
-      "variedad_resumen": "MAGICAL SNOW PRINCE (27), MAGICAL RED WINE (16), MAGICAL CHERRY (15), 20105-03 (7), ROYAL RED (7), COD-S/N (6), 20099-04 (6), 18039-12 (6), 19089-11 (5), 17020-91 (5), 17079-11 (5), 17088-52 (5), 17091 (5), 18125-03 (5), 19088-03 (5), MAGICAL CREAM (5), 19114-01 (4), SANGUISORBE (2)",
+      "variedad_resumen": "MAGICAL SNOW PRINCE (27), MAGICAL RED WINE (16), MAGICAL CHERRY (15), ROYAL RED (7), 20105-03 (7), COD-S/N (6), 18039-12 (6), 20099-04 (6), 19089-11 (5), 17079-11 (5), 18125-03 (5), MAGICAL CREAM (5), 17020-91 (5), 17091 (5), 19088-03 (5), 17088-52 (5), 19114-01 (4), SANGUISORBE (2)",
       "variedades": {
         "MAGICAL SNOW PRINCE": 27,
         "SANGUISORBE": 2,
         "MAGICAL RED WINE": 16,
         "MAGICAL CHERRY": 15,
         "19089-11": 5,
+        "17079-11": 5,
+        "18125-03": 5,
+        "MAGICAL CREAM": 5,
         "COD-S/N": 6,
-        "20099-04": 6,
+        "ROYAL RED": 7,
         "17020-91": 5,
         "20105-03": 7,
-        "17079-11": 5,
-        "17088-52": 5,
         "17091": 5,
-        "ROYAL RED": 7,
-        "18125-03": 5,
         "19088-03": 5,
-        "MAGICAL CREAM": 5,
+        "17088-52": 5,
         "18039-12": 6,
+        "20099-04": 6,
         "19114-01": 4
       },
       "variedades_lista": [
@@ -19950,18 +21168,18 @@
         "MAGICAL RED WINE",
         "MAGICAL CHERRY",
         "19089-11",
+        "17079-11",
+        "18125-03",
+        "MAGICAL CREAM",
         "COD-S/N",
-        "20099-04",
+        "ROYAL RED",
         "17020-91",
         "20105-03",
-        "17079-11",
-        "17088-52",
         "17091",
-        "ROYAL RED",
-        "18125-03",
         "19088-03",
-        "MAGICAL CREAM",
+        "17088-52",
         "18039-12",
+        "20099-04",
         "19114-01"
       ],
       "num_variedades": 18,
@@ -20131,55 +21349,66 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2605,
+          "ndvi_p10": 0.2462,
+          "ndvi_p90": 0.2785,
+          "savi_med": 0.2223,
+          "ndmi_med": 0.1001,
+          "cv_pct": 5.52,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 16.7,
+          "suelo_rf_pct": 83.3
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
-      "variedad_resumen": "MAGICAL RENATA GREEN (20), MAGICAL CHERRY (19), H21-68-7 (8), MAGICAL CREAM (8), 18039-12 (7), COD-S/N (7), 20099-04 (6), 19089-11 (6), 17079-11 (6), H21-67-3 (5), H21-117-1 (5), ROYAL RED (5), 18125-03 (5), 17091 (5), 19088-03 (5), 150020-008 (3), SUNSET SEWET (2), 150010-0016 (2), 150010-003 (2), 150020-026 (2), RED SEWEL (2), 17020-91 (2)",
+      "variedad_resumen": "MAGICAL RENATA GREEN (20), MAGICAL CHERRY (19), H21-68-7 (8), MAGICAL CREAM (8), 18039-12 (7), COD-S/N (7), 20099-04 (6), 17079-11 (6), 19089-11 (6), H21-67-3 (5), H21-117-1 (5), 18125-03 (5), ROYAL RED (5), 17091 (5), 19088-03 (5), 150020-008 (3), SUNSET SEWET (2), 150020-026 (2), 150010-0016 (2), RED SEWEL (2), 150010-003 (2), 17020-91 (2)",
       "variedades": {
         "MAGICAL RENATA GREEN": 20,
         "SUNSET SEWET": 2,
+        "150020-026": 2,
         "150010-0016": 2,
+        "RED SEWEL": 2,
         "150010-003": 2,
         "150020-008": 3,
-        "150020-026": 2,
-        "RED SEWEL": 2,
-        "H21-68-7": 8,
         "H21-67-3": 5,
+        "H21-68-7": 8,
         "H21-117-1": 5,
         "MAGICAL CHERRY": 19,
-        "20099-04": 6,
         "18039-12": 7,
-        "COD-S/N": 7,
-        "19089-11": 6,
-        "17020-91": 2,
+        "20099-04": 6,
         "17079-11": 6,
-        "ROYAL RED": 5,
+        "19089-11": 6,
         "18125-03": 5,
+        "COD-S/N": 7,
         "MAGICAL CREAM": 8,
+        "ROYAL RED": 5,
+        "17020-91": 2,
         "17091": 5,
         "19088-03": 5
       },
       "variedades_lista": [
         "MAGICAL RENATA GREEN",
         "SUNSET SEWET",
+        "150020-026",
         "150010-0016",
+        "RED SEWEL",
         "150010-003",
         "150020-008",
-        "150020-026",
-        "RED SEWEL",
-        "H21-68-7",
         "H21-67-3",
+        "H21-68-7",
         "H21-117-1",
         "MAGICAL CHERRY",
-        "20099-04",
         "18039-12",
-        "COD-S/N",
-        "19089-11",
-        "17020-91",
+        "20099-04",
         "17079-11",
-        "ROYAL RED",
+        "19089-11",
         "18125-03",
+        "COD-S/N",
         "MAGICAL CREAM",
+        "ROYAL RED",
+        "17020-91",
         "17091",
         "19088-03"
       ],
@@ -20350,55 +21579,66 @@
           "area_critica_pct": 25.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.244,
+          "ndvi_p10": 0.2391,
+          "ndvi_p90": 0.2485,
+          "savi_med": 0.213,
+          "ndmi_med": 0.1025,
+          "cv_pct": 1.8,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
-      "variedad_resumen": "MAGICAL RENATA GREEN (20), MAGICAL CHERRY (19), H21-68-7 (8), MAGICAL CREAM (8), 18039-12 (7), COD-S/N (7), 20099-04 (6), 19089-11 (6), 17079-11 (6), H21-67-3 (5), H21-117-1 (5), ROYAL RED (5), 18125-03 (5), 17091 (5), 19088-03 (5), 150020-008 (3), SUNSET SEWET (2), 150010-0016 (2), 150010-003 (2), 150020-026 (2), RED SEWEL (2), 17020-91 (2)",
+      "variedad_resumen": "MAGICAL RENATA GREEN (20), MAGICAL CHERRY (19), H21-68-7 (8), MAGICAL CREAM (8), 18039-12 (7), COD-S/N (7), 20099-04 (6), 17079-11 (6), 19089-11 (6), H21-67-3 (5), H21-117-1 (5), 18125-03 (5), ROYAL RED (5), 17091 (5), 19088-03 (5), 150020-008 (3), SUNSET SEWET (2), 150020-026 (2), 150010-0016 (2), RED SEWEL (2), 150010-003 (2), 17020-91 (2)",
       "variedades": {
         "MAGICAL RENATA GREEN": 20,
         "SUNSET SEWET": 2,
+        "150020-026": 2,
         "150010-0016": 2,
+        "RED SEWEL": 2,
         "150010-003": 2,
         "150020-008": 3,
-        "150020-026": 2,
-        "RED SEWEL": 2,
-        "H21-68-7": 8,
         "H21-67-3": 5,
+        "H21-68-7": 8,
         "H21-117-1": 5,
         "MAGICAL CHERRY": 19,
-        "20099-04": 6,
         "18039-12": 7,
-        "COD-S/N": 7,
-        "19089-11": 6,
-        "17020-91": 2,
+        "20099-04": 6,
         "17079-11": 6,
-        "ROYAL RED": 5,
+        "19089-11": 6,
         "18125-03": 5,
+        "COD-S/N": 7,
         "MAGICAL CREAM": 8,
+        "ROYAL RED": 5,
+        "17020-91": 2,
         "17091": 5,
         "19088-03": 5
       },
       "variedades_lista": [
         "MAGICAL RENATA GREEN",
         "SUNSET SEWET",
+        "150020-026",
         "150010-0016",
+        "RED SEWEL",
         "150010-003",
         "150020-008",
-        "150020-026",
-        "RED SEWEL",
-        "H21-68-7",
         "H21-67-3",
+        "H21-68-7",
         "H21-117-1",
         "MAGICAL CHERRY",
-        "20099-04",
         "18039-12",
-        "COD-S/N",
-        "19089-11",
-        "17020-91",
+        "20099-04",
         "17079-11",
-        "ROYAL RED",
+        "19089-11",
         "18125-03",
+        "COD-S/N",
         "MAGICAL CREAM",
+        "ROYAL RED",
+        "17020-91",
         "17091",
         "19088-03"
       ],
@@ -20569,28 +21809,39 @@
           "area_critica_pct": 90.0,
           "cobertura_rf_pct": 70.0,
           "suelo_rf_pct": 30.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2746,
+          "ndvi_p10": 0.2685,
+          "ndvi_p90": 0.2841,
+          "savi_med": 0.2294,
+          "ndmi_med": 0.1078,
+          "cv_pct": 2.67,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 20.0,
+          "suelo_rf_pct": 80.0
         }
       },
       "variedad": "MAGICAL SNOW PRINCE",
-      "variedad_resumen": "MAGICAL SNOW PRINCE (27), MAGICAL RED WINE (16), MAGICAL CHERRY (15), 20105-03 (7), ROYAL RED (7), COD-S/N (6), 20099-04 (6), 18039-12 (6), 19089-11 (5), 17020-91 (5), 17079-11 (5), 17088-52 (5), 17091 (5), 18125-03 (5), 19088-03 (5), MAGICAL CREAM (5), 19114-01 (4), SANGUISORBE (2)",
+      "variedad_resumen": "MAGICAL SNOW PRINCE (27), MAGICAL RED WINE (16), MAGICAL CHERRY (15), ROYAL RED (7), 20105-03 (7), COD-S/N (6), 18039-12 (6), 20099-04 (6), 19089-11 (5), 17079-11 (5), 18125-03 (5), MAGICAL CREAM (5), 17020-91 (5), 17091 (5), 19088-03 (5), 17088-52 (5), 19114-01 (4), SANGUISORBE (2)",
       "variedades": {
         "MAGICAL SNOW PRINCE": 27,
         "SANGUISORBE": 2,
         "MAGICAL RED WINE": 16,
         "MAGICAL CHERRY": 15,
         "19089-11": 5,
+        "17079-11": 5,
+        "18125-03": 5,
+        "MAGICAL CREAM": 5,
         "COD-S/N": 6,
-        "20099-04": 6,
+        "ROYAL RED": 7,
         "17020-91": 5,
         "20105-03": 7,
-        "17079-11": 5,
-        "17088-52": 5,
         "17091": 5,
-        "ROYAL RED": 7,
-        "18125-03": 5,
         "19088-03": 5,
-        "MAGICAL CREAM": 5,
+        "17088-52": 5,
         "18039-12": 6,
+        "20099-04": 6,
         "19114-01": 4
       },
       "variedades_lista": [
@@ -20599,18 +21850,18 @@
         "MAGICAL RED WINE",
         "MAGICAL CHERRY",
         "19089-11",
+        "17079-11",
+        "18125-03",
+        "MAGICAL CREAM",
         "COD-S/N",
-        "20099-04",
+        "ROYAL RED",
         "17020-91",
         "20105-03",
-        "17079-11",
-        "17088-52",
         "17091",
-        "ROYAL RED",
-        "18125-03",
         "19088-03",
-        "MAGICAL CREAM",
+        "17088-52",
         "18039-12",
+        "20099-04",
         "19114-01"
       ],
       "num_variedades": 18,
@@ -20784,10 +22035,21 @@
           "area_critica_pct": 75.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2095,
+          "ndvi_p10": 0.2016,
+          "ndvi_p90": 0.2165,
+          "savi_med": 0.187,
+          "ndmi_med": 0.0942,
+          "cv_pct": 3.38,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RED WINE",
-      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 17088-52 (1), 18039-12 (1), 19114-01 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
+      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 19114-01 (1), 17088-52 (1), 18039-12 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
       "variedades": {
         "MAGICAL RED WINE": 25,
         "MAGICAL ROYAL PRINCESS": 13,
@@ -20796,12 +22058,12 @@
         "MAGICAL RENATA GREEN": 7,
         "MAGICAL CHERRY": 6,
         "17020-91": 2,
+        "19114-01": 1,
         "17088-52": 1,
         "18039-12": 1,
-        "19114-01": 1,
-        "COD-S/N": 2,
         "17079-11": 1,
         "18125-03": 1,
+        "COD-S/N": 2,
         "17091": 1
       },
       "variedades_lista": [
@@ -20812,12 +22074,12 @@
         "MAGICAL RENATA GREEN",
         "MAGICAL CHERRY",
         "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
-        "COD-S/N",
         "17079-11",
         "18125-03",
+        "COD-S/N",
         "17091"
       ],
       "num_variedades": 14,
@@ -20987,6 +22249,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 57.1,
           "suelo_rf_pct": 42.9
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2744,
+          "ndvi_p10": 0.2594,
+          "ndvi_p90": 0.2923,
+          "savi_med": 0.2293,
+          "ndmi_med": 0.1199,
+          "cv_pct": 4.76,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 28.6,
+          "suelo_rf_pct": 71.4
         }
       },
       "variedad": "MAGICAL TRIUMPH",
@@ -21166,6 +22439,17 @@
           "area_critica_pct": 75.0,
           "cobertura_rf_pct": 62.5,
           "suelo_rf_pct": 37.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2514,
+          "ndvi_p10": 0.2372,
+          "ndvi_p90": 0.2709,
+          "savi_med": 0.2174,
+          "ndmi_med": 0.1233,
+          "cv_pct": 5.79,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 12.5,
+          "suelo_rf_pct": 87.5
         }
       },
       "variedad": "MAGICAL TRIUMPH",
@@ -21345,10 +22629,21 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1913,
+          "ndvi_p10": 0.1913,
+          "ndvi_p90": 0.1913,
+          "savi_med": 0.1704,
+          "ndmi_med": 0.0806,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RED WINE",
-      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 17088-52 (1), 18039-12 (1), 19114-01 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
+      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 19114-01 (1), 17088-52 (1), 18039-12 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
       "variedades": {
         "MAGICAL RED WINE": 25,
         "MAGICAL ROYAL PRINCESS": 13,
@@ -21357,12 +22652,12 @@
         "MAGICAL RENATA GREEN": 7,
         "MAGICAL CHERRY": 6,
         "17020-91": 2,
+        "19114-01": 1,
         "17088-52": 1,
         "18039-12": 1,
-        "19114-01": 1,
-        "COD-S/N": 2,
         "17079-11": 1,
         "18125-03": 1,
+        "COD-S/N": 2,
         "17091": 1
       },
       "variedades_lista": [
@@ -21373,12 +22668,12 @@
         "MAGICAL RENATA GREEN",
         "MAGICAL CHERRY",
         "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
-        "COD-S/N",
         "17079-11",
         "18125-03",
+        "COD-S/N",
         "17091"
       ],
       "num_variedades": 14,
@@ -21556,10 +22851,21 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2048,
+          "ndvi_p10": 0.2011,
+          "ndvi_p90": 0.2085,
+          "savi_med": 0.1841,
+          "ndmi_med": 0.0655,
+          "cv_pct": 2.25,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RED WINE",
-      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 17088-52 (1), 18039-12 (1), 19114-01 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
+      "variedad_resumen": "MAGICAL RED WINE (25), MAGICAL ROYAL PRINCESS (13), MAGICAL TRIUMPH (10), MAGICAL RENATA GREEN (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (4), 17020-91 (2), COD-S/N (2), 19114-01 (1), 17088-52 (1), 18039-12 (1), 17079-11 (1), 18125-03 (1), 17091 (1)",
       "variedades": {
         "MAGICAL RED WINE": 25,
         "MAGICAL ROYAL PRINCESS": 13,
@@ -21568,12 +22874,12 @@
         "MAGICAL RENATA GREEN": 7,
         "MAGICAL CHERRY": 6,
         "17020-91": 2,
+        "19114-01": 1,
         "17088-52": 1,
         "18039-12": 1,
-        "19114-01": 1,
-        "COD-S/N": 2,
         "17079-11": 1,
         "18125-03": 1,
+        "COD-S/N": 2,
         "17091": 1
       },
       "variedades_lista": [
@@ -21584,12 +22890,12 @@
         "MAGICAL RENATA GREEN",
         "MAGICAL CHERRY",
         "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
-        "COD-S/N",
         "17079-11",
         "18125-03",
+        "COD-S/N",
         "17091"
       ],
       "num_variedades": 14,
@@ -21759,33 +23065,44 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3352,
+          "ndvi_p10": 0.3113,
+          "ndvi_p90": 0.3616,
+          "savi_med": 0.2699,
+          "ndmi_med": 0.1853,
+          "cv_pct": 6.12,
+          "area_critica_pct": 71.43,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "MAGICAL ROYAL PRINCESS",
-      "variedad_resumen": "MAGICAL ROYAL PRINCESS (26), H21-117-1 (23), MAGICAL TRIUMPH (18), MAGICAL MAJESTIC PINK (16), 150010-003 (6), 19098-04 (5), 20013-3 (5), 150020-008 (4), 150010-0016 (4), IE-114-21 (4)",
+      "variedad_resumen": "MAGICAL ROYAL PRINCESS (26), H21-117-1 (23), MAGICAL TRIUMPH (18), MAGICAL MAJESTIC PINK (16), 150010-003 (6), 20013-3 (5), 19098-04 (5), 150010-0016 (4), 150020-008 (4), IE-114-21 (4)",
       "variedades": {
         "MAGICAL ROYAL PRINCESS": 26,
-        "150020-008": 4,
         "150010-0016": 4,
         "150010-003": 6,
+        "150020-008": 4,
         "MAGICAL MAJESTIC PINK": 16,
         "H21-117-1": 23,
         "MAGICAL TRIUMPH": 18,
         "IE-114-21": 4,
-        "19098-04": 5,
-        "20013-3": 5
+        "20013-3": 5,
+        "19098-04": 5
       },
       "variedades_lista": [
         "MAGICAL ROYAL PRINCESS",
-        "150020-008",
         "150010-0016",
         "150010-003",
+        "150020-008",
         "MAGICAL MAJESTIC PINK",
         "H21-117-1",
         "MAGICAL TRIUMPH",
         "IE-114-21",
-        "19098-04",
-        "20013-3"
+        "20013-3",
+        "19098-04"
       ],
       "num_variedades": 10,
       "es_monovarietal": false,
@@ -21954,33 +23271,44 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 37.5,
           "suelo_rf_pct": 62.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2696,
+          "ndvi_p10": 0.2471,
+          "ndvi_p90": 0.2881,
+          "savi_med": 0.2315,
+          "ndmi_med": 0.1679,
+          "cv_pct": 6.06,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 37.5,
+          "suelo_rf_pct": 62.5
         }
       },
       "variedad": "MAGICAL ROYAL PRINCESS",
-      "variedad_resumen": "MAGICAL ROYAL PRINCESS (26), H21-117-1 (23), MAGICAL TRIUMPH (18), MAGICAL MAJESTIC PINK (16), 150010-003 (6), 19098-04 (5), 20013-3 (5), 150020-008 (4), 150010-0016 (4), IE-114-21 (4)",
+      "variedad_resumen": "MAGICAL ROYAL PRINCESS (26), H21-117-1 (23), MAGICAL TRIUMPH (18), MAGICAL MAJESTIC PINK (16), 150010-003 (6), 20013-3 (5), 19098-04 (5), 150010-0016 (4), 150020-008 (4), IE-114-21 (4)",
       "variedades": {
         "MAGICAL ROYAL PRINCESS": 26,
-        "150020-008": 4,
         "150010-0016": 4,
         "150010-003": 6,
+        "150020-008": 4,
         "MAGICAL MAJESTIC PINK": 16,
         "H21-117-1": 23,
         "MAGICAL TRIUMPH": 18,
         "IE-114-21": 4,
-        "19098-04": 5,
-        "20013-3": 5
+        "20013-3": 5,
+        "19098-04": 5
       },
       "variedades_lista": [
         "MAGICAL ROYAL PRINCESS",
-        "150020-008",
         "150010-0016",
         "150010-003",
+        "150020-008",
         "MAGICAL MAJESTIC PINK",
         "H21-117-1",
         "MAGICAL TRIUMPH",
         "IE-114-21",
-        "19098-04",
-        "20013-3"
+        "20013-3",
+        "19098-04"
       ],
       "num_variedades": 10,
       "es_monovarietal": false,
@@ -22149,39 +23477,50 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2003,
+          "ndvi_p10": 0.1905,
+          "ndvi_p90": 0.2138,
+          "savi_med": 0.1789,
+          "ndmi_med": 0.1112,
+          "cv_pct": 4.88,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (24), MAGICAL RENATA GREEN (23), MAGICAL ROYAL PRINCESS (17), 150010-003 (7), 150010-0016 (5), 150020-008 (5), 20099-04 (1), 19089-11 (1), 18125-03 (1), 19088-03 (1), MAGICAL CREAM (1), COD-S/N (1), ROYAL RED (1), 17091 (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (24), MAGICAL RENATA GREEN (23), MAGICAL ROYAL PRINCESS (17), 150010-003 (7), 150010-0016 (5), 150020-008 (5), 18125-03 (1), 19089-11 (1), MAGICAL CREAM (1), 19088-03 (1), 20099-04 (1), COD-S/N (1), ROYAL RED (1), 17091 (1)",
       "variedades": {
-        "MAGICAL MAJESTIC PINK": 24,
         "MAGICAL ROYAL PRINCESS": 17,
-        "20099-04": 1,
-        "19089-11": 1,
+        "MAGICAL MAJESTIC PINK": 24,
         "18125-03": 1,
-        "19088-03": 1,
+        "19089-11": 1,
         "MAGICAL CREAM": 1,
+        "19088-03": 1,
+        "20099-04": 1,
         "COD-S/N": 1,
         "ROYAL RED": 1,
         "17091": 1,
-        "150010-0016": 5,
         "150010-003": 7,
+        "150010-0016": 5,
         "150020-008": 5,
         "MAGICAL RENATA GREEN": 23
       },
       "variedades_lista": [
-        "MAGICAL MAJESTIC PINK",
         "MAGICAL ROYAL PRINCESS",
-        "20099-04",
-        "19089-11",
+        "MAGICAL MAJESTIC PINK",
         "18125-03",
-        "19088-03",
+        "19089-11",
         "MAGICAL CREAM",
+        "19088-03",
+        "20099-04",
         "COD-S/N",
         "ROYAL RED",
         "17091",
-        "150010-0016",
         "150010-003",
+        "150010-0016",
         "150020-008",
         "MAGICAL RENATA GREEN"
       ],
@@ -22352,39 +23691,50 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1711,
+          "ndvi_p10": 0.167,
+          "ndvi_p90": 0.1753,
+          "savi_med": 0.1545,
+          "ndmi_med": 0.0754,
+          "cv_pct": 3.04,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (24), MAGICAL RENATA GREEN (23), MAGICAL ROYAL PRINCESS (17), 150010-003 (7), 150010-0016 (5), 150020-008 (5), 20099-04 (1), 19089-11 (1), 18125-03 (1), 19088-03 (1), MAGICAL CREAM (1), COD-S/N (1), ROYAL RED (1), 17091 (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (24), MAGICAL RENATA GREEN (23), MAGICAL ROYAL PRINCESS (17), 150010-003 (7), 150010-0016 (5), 150020-008 (5), 18125-03 (1), 19089-11 (1), MAGICAL CREAM (1), 19088-03 (1), 20099-04 (1), COD-S/N (1), ROYAL RED (1), 17091 (1)",
       "variedades": {
-        "MAGICAL MAJESTIC PINK": 24,
         "MAGICAL ROYAL PRINCESS": 17,
-        "20099-04": 1,
-        "19089-11": 1,
+        "MAGICAL MAJESTIC PINK": 24,
         "18125-03": 1,
-        "19088-03": 1,
+        "19089-11": 1,
         "MAGICAL CREAM": 1,
+        "19088-03": 1,
+        "20099-04": 1,
         "COD-S/N": 1,
         "ROYAL RED": 1,
         "17091": 1,
-        "150010-0016": 5,
         "150010-003": 7,
+        "150010-0016": 5,
         "150020-008": 5,
         "MAGICAL RENATA GREEN": 23
       },
       "variedades_lista": [
-        "MAGICAL MAJESTIC PINK",
         "MAGICAL ROYAL PRINCESS",
-        "20099-04",
-        "19089-11",
+        "MAGICAL MAJESTIC PINK",
         "18125-03",
-        "19088-03",
+        "19089-11",
         "MAGICAL CREAM",
+        "19088-03",
+        "20099-04",
         "COD-S/N",
         "ROYAL RED",
         "17091",
-        "150010-0016",
         "150010-003",
+        "150010-0016",
         "150020-008",
         "MAGICAL RENATA GREEN"
       ],
@@ -22559,23 +23909,34 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3298,
+          "ndvi_p10": 0.3038,
+          "ndvi_p90": 0.3583,
+          "savi_med": 0.2694,
+          "ndmi_med": 0.1832,
+          "cv_pct": 6.57,
+          "area_critica_pct": 75.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "H21-67-3",
-      "variedad_resumen": "H21-67-3 (16), MAGICAL CHERRY (15), MAGICAL SNOW PRINCE (14), H21-68-7 (14), MAGICAL RED WINE (10), 17079-11 (6), 18125-03 (6), COD-S/N (6), 19088-03 (6), MAGICAL CREAM (6), 20099-04 (5), ROYAL RED (5), 18039-12 (3), 17020-91 (3), 19089-11 (2), 17091 (2), 150010-0016 (1), 150010-003 (1), 150020-008 (1)",
+      "variedad_resumen": "H21-67-3 (16), MAGICAL CHERRY (15), MAGICAL SNOW PRINCE (14), H21-68-7 (14), MAGICAL RED WINE (10), 17079-11 (6), 18125-03 (6), MAGICAL CREAM (6), COD-S/N (6), 19088-03 (6), ROYAL RED (5), 20099-04 (5), 18039-12 (3), 17020-91 (3), 19089-11 (2), 17091 (2), 150010-0016 (1), 150010-003 (1), 150020-008 (1)",
       "variedades": {
         "MAGICAL CHERRY": 15,
-        "19089-11": 2,
         "17079-11": 6,
         "18125-03": 6,
+        "19089-11": 2,
         "18039-12": 3,
-        "COD-S/N": 6,
-        "20099-04": 5,
-        "17020-91": 3,
-        "ROYAL RED": 5,
-        "19088-03": 6,
         "MAGICAL CREAM": 6,
+        "COD-S/N": 6,
+        "ROYAL RED": 5,
+        "17020-91": 3,
         "17091": 2,
+        "19088-03": 6,
+        "20099-04": 5,
         "MAGICAL RED WINE": 10,
         "150010-0016": 1,
         "150010-003": 1,
@@ -22586,17 +23947,17 @@
       },
       "variedades_lista": [
         "MAGICAL CHERRY",
-        "19089-11",
         "17079-11",
         "18125-03",
+        "19089-11",
         "18039-12",
-        "COD-S/N",
-        "20099-04",
-        "17020-91",
-        "ROYAL RED",
-        "19088-03",
         "MAGICAL CREAM",
+        "COD-S/N",
+        "ROYAL RED",
+        "17020-91",
         "17091",
+        "19088-03",
+        "20099-04",
         "MAGICAL RED WINE",
         "150010-0016",
         "150010-003",
@@ -22776,23 +24137,34 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2647,
+          "ndvi_p10": 0.2391,
+          "ndvi_p90": 0.2834,
+          "savi_med": 0.2279,
+          "ndmi_med": 0.2,
+          "cv_pct": 8.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 40.0,
+          "suelo_rf_pct": 60.0
         }
       },
       "variedad": "H21-67-3",
-      "variedad_resumen": "H21-67-3 (16), MAGICAL CHERRY (15), MAGICAL SNOW PRINCE (14), H21-68-7 (14), MAGICAL RED WINE (10), 17079-11 (6), 18125-03 (6), COD-S/N (6), 19088-03 (6), MAGICAL CREAM (6), 20099-04 (5), ROYAL RED (5), 18039-12 (3), 17020-91 (3), 19089-11 (2), 17091 (2), 150010-0016 (1), 150010-003 (1), 150020-008 (1)",
+      "variedad_resumen": "H21-67-3 (16), MAGICAL CHERRY (15), MAGICAL SNOW PRINCE (14), H21-68-7 (14), MAGICAL RED WINE (10), 17079-11 (6), 18125-03 (6), MAGICAL CREAM (6), COD-S/N (6), 19088-03 (6), ROYAL RED (5), 20099-04 (5), 18039-12 (3), 17020-91 (3), 19089-11 (2), 17091 (2), 150010-0016 (1), 150010-003 (1), 150020-008 (1)",
       "variedades": {
         "MAGICAL CHERRY": 15,
-        "19089-11": 2,
         "17079-11": 6,
         "18125-03": 6,
+        "19089-11": 2,
         "18039-12": 3,
-        "COD-S/N": 6,
-        "20099-04": 5,
-        "17020-91": 3,
-        "ROYAL RED": 5,
-        "19088-03": 6,
         "MAGICAL CREAM": 6,
+        "COD-S/N": 6,
+        "ROYAL RED": 5,
+        "17020-91": 3,
         "17091": 2,
+        "19088-03": 6,
+        "20099-04": 5,
         "MAGICAL RED WINE": 10,
         "150010-0016": 1,
         "150010-003": 1,
@@ -22803,17 +24175,17 @@
       },
       "variedades_lista": [
         "MAGICAL CHERRY",
-        "19089-11",
         "17079-11",
         "18125-03",
+        "19089-11",
         "18039-12",
-        "COD-S/N",
-        "20099-04",
-        "17020-91",
-        "ROYAL RED",
-        "19088-03",
         "MAGICAL CREAM",
+        "COD-S/N",
+        "ROYAL RED",
+        "17020-91",
         "17091",
+        "19088-03",
+        "20099-04",
         "MAGICAL RED WINE",
         "150010-0016",
         "150010-003",
@@ -22989,10 +24361,21 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 83.3,
           "suelo_rf_pct": 16.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3015,
+          "ndvi_p10": 0.2501,
+          "ndvi_p90": 0.3516,
+          "savi_med": 0.2346,
+          "ndmi_med": 0.1051,
+          "cv_pct": 14.86,
+          "area_critica_pct": 83.33,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17020-91 (2), 17079-11 (2), 17088-52 (2), 18039-12 (2), 19114-01 (2), 18125-03 (2), COD-S/N (2), 17091 (2), 19089-11 (1), 20105-03 (1), 19088-03 (1), MAGICAL CREAM (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17079-11 (2), 17020-91 (2), 19114-01 (2), 17088-52 (2), 18039-12 (2), 18125-03 (2), 17091 (2), COD-S/N (2), 19089-11 (1), MAGICAL CREAM (1), 20105-03 (1), 19088-03 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 12,
         "MAGICAL RENATA GREEN": 15,
@@ -23000,19 +24383,19 @@
         "MAGICAL CHERRY": 13,
         "MAGICAL SNOW PRINCE": 6,
         "MAGICAL RED WINE": 5,
-        "17020-91": 2,
         "17079-11": 2,
+        "17020-91": 2,
+        "19114-01": 2,
         "17088-52": 2,
         "18039-12": 2,
-        "19114-01": 2,
         "18125-03": 2,
-        "COD-S/N": 2,
         "17091": 2,
+        "COD-S/N": 2,
         "MAGICAL MAJESTIC PINK": 38,
         "19089-11": 1,
+        "MAGICAL CREAM": 1,
         "20105-03": 1,
-        "19088-03": 1,
-        "MAGICAL CREAM": 1
+        "19088-03": 1
       },
       "variedades_lista": [
         "MAGICAL TRIUMPH",
@@ -23021,19 +24404,19 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
-        "17020-91",
         "17079-11",
+        "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
         "18125-03",
-        "COD-S/N",
         "17091",
+        "COD-S/N",
         "MAGICAL MAJESTIC PINK",
         "19089-11",
+        "MAGICAL CREAM",
         "20105-03",
-        "19088-03",
-        "MAGICAL CREAM"
+        "19088-03"
       ],
       "num_variedades": 19,
       "es_monovarietal": false,
@@ -23202,10 +24585,21 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1619,
+          "ndvi_p10": 0.129,
+          "ndvi_p90": 0.1899,
+          "savi_med": 0.138,
+          "ndmi_med": 0.0759,
+          "cv_pct": 17.02,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17020-91 (2), 17079-11 (2), 17088-52 (2), 18039-12 (2), 19114-01 (2), 18125-03 (2), COD-S/N (2), 17091 (2), 19089-11 (1), 20105-03 (1), 19088-03 (1), MAGICAL CREAM (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17079-11 (2), 17020-91 (2), 19114-01 (2), 17088-52 (2), 18039-12 (2), 18125-03 (2), 17091 (2), COD-S/N (2), 19089-11 (1), MAGICAL CREAM (1), 20105-03 (1), 19088-03 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 12,
         "MAGICAL RENATA GREEN": 15,
@@ -23213,19 +24607,19 @@
         "MAGICAL CHERRY": 13,
         "MAGICAL SNOW PRINCE": 6,
         "MAGICAL RED WINE": 5,
-        "17020-91": 2,
         "17079-11": 2,
+        "17020-91": 2,
+        "19114-01": 2,
         "17088-52": 2,
         "18039-12": 2,
-        "19114-01": 2,
         "18125-03": 2,
-        "COD-S/N": 2,
         "17091": 2,
+        "COD-S/N": 2,
         "MAGICAL MAJESTIC PINK": 38,
         "19089-11": 1,
+        "MAGICAL CREAM": 1,
         "20105-03": 1,
-        "19088-03": 1,
-        "MAGICAL CREAM": 1
+        "19088-03": 1
       },
       "variedades_lista": [
         "MAGICAL TRIUMPH",
@@ -23234,19 +24628,19 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
-        "17020-91",
         "17079-11",
+        "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
         "18125-03",
-        "COD-S/N",
         "17091",
+        "COD-S/N",
         "MAGICAL MAJESTIC PINK",
         "19089-11",
+        "MAGICAL CREAM",
         "20105-03",
-        "19088-03",
-        "MAGICAL CREAM"
+        "19088-03"
       ],
       "num_variedades": 19,
       "es_monovarietal": false,
@@ -23415,51 +24809,62 @@
           "area_critica_pct": 14.29,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1789,
+          "ndvi_p10": 0.1548,
+          "ndvi_p90": 0.1998,
+          "savi_med": 0.1567,
+          "ndmi_med": 0.053,
+          "cv_pct": 10.84,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (17), MAGICAL ROYAL PRINCESS (15), MAGICAL RENATA GREEN (12), MAGICAL CHERRY (11), MAGICAL SNOW PRINCE (9), MAGICAL MAJESTIC PINK (9), MAGICAL RED WINE (8), 17020-91 (4), 17091 (4), 18039-12 (3), COD-S/N (3), 17079-11 (3), 17088-52 (3), 19114-01 (3), 18125-03 (3), H21-117-1 (1), H21-68-7 (1), H21-13-2 (1), H21-67-3 (1)",
+      "variedad_resumen": "MAGICAL TRIUMPH (17), MAGICAL ROYAL PRINCESS (15), MAGICAL RENATA GREEN (12), MAGICAL CHERRY (11), MAGICAL SNOW PRINCE (9), MAGICAL MAJESTIC PINK (9), MAGICAL RED WINE (8), 17020-91 (4), 17091 (4), 17079-11 (3), COD-S/N (3), 19114-01 (3), 17088-52 (3), 18039-12 (3), 18125-03 (3), H21-68-7 (1), H21-13-2 (1), H21-67-3 (1), H21-117-1 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 17,
         "MAGICAL SNOW PRINCE": 9,
-        "18039-12": 3,
+        "17079-11": 3,
         "COD-S/N": 3,
         "17020-91": 4,
-        "17079-11": 3,
-        "17088-52": 3,
-        "17091": 4,
         "19114-01": 3,
+        "17091": 4,
+        "17088-52": 3,
+        "18039-12": 3,
         "18125-03": 3,
         "MAGICAL RENATA GREEN": 12,
         "MAGICAL CHERRY": 11,
         "MAGICAL ROYAL PRINCESS": 15,
         "MAGICAL RED WINE": 8,
         "MAGICAL MAJESTIC PINK": 9,
-        "H21-117-1": 1,
         "H21-68-7": 1,
         "H21-13-2": 1,
-        "H21-67-3": 1
+        "H21-67-3": 1,
+        "H21-117-1": 1
       },
       "variedades_lista": [
         "MAGICAL TRIUMPH",
         "MAGICAL SNOW PRINCE",
-        "18039-12",
+        "17079-11",
         "COD-S/N",
         "17020-91",
-        "17079-11",
-        "17088-52",
-        "17091",
         "19114-01",
+        "17091",
+        "17088-52",
+        "18039-12",
         "18125-03",
         "MAGICAL RENATA GREEN",
         "MAGICAL CHERRY",
         "MAGICAL ROYAL PRINCESS",
         "MAGICAL RED WINE",
         "MAGICAL MAJESTIC PINK",
-        "H21-117-1",
         "H21-68-7",
         "H21-13-2",
-        "H21-67-3"
+        "H21-67-3",
+        "H21-117-1"
       ],
       "num_variedades": 19,
       "es_monovarietal": false,
@@ -23628,51 +25033,62 @@
           "area_critica_pct": 25.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2619,
+          "ndvi_p10": 0.2519,
+          "ndvi_p90": 0.2708,
+          "savi_med": 0.2253,
+          "ndmi_med": 0.0619,
+          "cv_pct": 3.74,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 12.5,
+          "suelo_rf_pct": 87.5
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (17), MAGICAL ROYAL PRINCESS (15), MAGICAL RENATA GREEN (12), MAGICAL CHERRY (11), MAGICAL SNOW PRINCE (9), MAGICAL MAJESTIC PINK (9), MAGICAL RED WINE (8), 17020-91 (4), 17091 (4), 18039-12 (3), COD-S/N (3), 17079-11 (3), 17088-52 (3), 19114-01 (3), 18125-03 (3), H21-117-1 (1), H21-68-7 (1), H21-13-2 (1), H21-67-3 (1)",
+      "variedad_resumen": "MAGICAL TRIUMPH (17), MAGICAL ROYAL PRINCESS (15), MAGICAL RENATA GREEN (12), MAGICAL CHERRY (11), MAGICAL SNOW PRINCE (9), MAGICAL MAJESTIC PINK (9), MAGICAL RED WINE (8), 17020-91 (4), 17091 (4), 17079-11 (3), COD-S/N (3), 19114-01 (3), 17088-52 (3), 18039-12 (3), 18125-03 (3), H21-68-7 (1), H21-13-2 (1), H21-67-3 (1), H21-117-1 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 17,
         "MAGICAL SNOW PRINCE": 9,
-        "18039-12": 3,
+        "17079-11": 3,
         "COD-S/N": 3,
         "17020-91": 4,
-        "17079-11": 3,
-        "17088-52": 3,
-        "17091": 4,
         "19114-01": 3,
+        "17091": 4,
+        "17088-52": 3,
+        "18039-12": 3,
         "18125-03": 3,
         "MAGICAL RENATA GREEN": 12,
         "MAGICAL CHERRY": 11,
         "MAGICAL ROYAL PRINCESS": 15,
         "MAGICAL RED WINE": 8,
         "MAGICAL MAJESTIC PINK": 9,
-        "H21-117-1": 1,
         "H21-68-7": 1,
         "H21-13-2": 1,
-        "H21-67-3": 1
+        "H21-67-3": 1,
+        "H21-117-1": 1
       },
       "variedades_lista": [
         "MAGICAL TRIUMPH",
         "MAGICAL SNOW PRINCE",
-        "18039-12",
+        "17079-11",
         "COD-S/N",
         "17020-91",
-        "17079-11",
-        "17088-52",
-        "17091",
         "19114-01",
+        "17091",
+        "17088-52",
+        "18039-12",
         "18125-03",
         "MAGICAL RENATA GREEN",
         "MAGICAL CHERRY",
         "MAGICAL ROYAL PRINCESS",
         "MAGICAL RED WINE",
         "MAGICAL MAJESTIC PINK",
-        "H21-117-1",
         "H21-68-7",
         "H21-13-2",
-        "H21-67-3"
+        "H21-67-3",
+        "H21-117-1"
       ],
       "num_variedades": 19,
       "es_monovarietal": false,
@@ -23841,10 +25257,21 @@
           "area_critica_pct": 80.0,
           "cobertura_rf_pct": 70.0,
           "suelo_rf_pct": 30.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3,
+          "ndvi_p10": 0.2326,
+          "ndvi_p90": 0.3485,
+          "savi_med": 0.2447,
+          "ndmi_med": 0.1191,
+          "cv_pct": 16.3,
+          "area_critica_pct": 90.0,
+          "cobertura_rf_pct": 60.0,
+          "suelo_rf_pct": 40.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17020-91 (2), 17079-11 (2), 17088-52 (2), 18039-12 (2), 19114-01 (2), 18125-03 (2), COD-S/N (2), 17091 (2), 19089-11 (1), 20105-03 (1), 19088-03 (1), MAGICAL CREAM (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (38), MAGICAL RENATA GREEN (15), MAGICAL CHERRY (13), MAGICAL TRIUMPH (12), MAGICAL ROYAL PRINCESS (9), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 17079-11 (2), 17020-91 (2), 19114-01 (2), 17088-52 (2), 18039-12 (2), 18125-03 (2), 17091 (2), COD-S/N (2), 19089-11 (1), MAGICAL CREAM (1), 20105-03 (1), 19088-03 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 12,
         "MAGICAL RENATA GREEN": 15,
@@ -23852,19 +25279,19 @@
         "MAGICAL CHERRY": 13,
         "MAGICAL SNOW PRINCE": 6,
         "MAGICAL RED WINE": 5,
-        "17020-91": 2,
         "17079-11": 2,
+        "17020-91": 2,
+        "19114-01": 2,
         "17088-52": 2,
         "18039-12": 2,
-        "19114-01": 2,
         "18125-03": 2,
-        "COD-S/N": 2,
         "17091": 2,
+        "COD-S/N": 2,
         "MAGICAL MAJESTIC PINK": 38,
         "19089-11": 1,
+        "MAGICAL CREAM": 1,
         "20105-03": 1,
-        "19088-03": 1,
-        "MAGICAL CREAM": 1
+        "19088-03": 1
       },
       "variedades_lista": [
         "MAGICAL TRIUMPH",
@@ -23873,19 +25300,19 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
-        "17020-91",
         "17079-11",
+        "17020-91",
+        "19114-01",
         "17088-52",
         "18039-12",
-        "19114-01",
         "18125-03",
-        "COD-S/N",
         "17091",
+        "COD-S/N",
         "MAGICAL MAJESTIC PINK",
         "19089-11",
+        "MAGICAL CREAM",
         "20105-03",
-        "19088-03",
-        "MAGICAL CREAM"
+        "19088-03"
       ],
       "num_variedades": 19,
       "es_monovarietal": false,
@@ -24054,45 +25481,56 @@
           "area_critica_pct": 38.46,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2606,
+          "ndvi_p10": 0.2436,
+          "ndvi_p90": 0.2757,
+          "savi_med": 0.2289,
+          "ndmi_med": 0.1207,
+          "cv_pct": 5.3,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RED WINE",
       "variedad_resumen": "MAGICAL RED WINE (32), MAGICAL CHERRY (24), 19089-11 (10), COD-S/N (9), 18125-03 (8), 17020-91 (7), MAGICAL CREAM (7), 17091 (7), 18039-12 (7), 17079-11 (6), ROYAL RED (6), 20099-04 (6), 19088-03 (6), 17088-52 (5), 19114-01 (4), 20105-03 (4), RED SEWEL (1)",
       "variedades": {
         "MAGICAL RED WINE": 32,
-        "COD-S/N": 9,
-        "19089-11": 10,
-        "17020-91": 7,
         "17079-11": 6,
+        "19089-11": 10,
+        "COD-S/N": 9,
+        "17020-91": 7,
         "MAGICAL CREAM": 7,
         "17091": 7,
+        "18125-03": 8,
+        "ROYAL RED": 6,
+        "19114-01": 4,
         "MAGICAL CHERRY": 24,
         "17088-52": 5,
-        "ROYAL RED": 6,
-        "18125-03": 8,
         "18039-12": 7,
-        "19114-01": 4,
-        "20099-04": 6,
         "20105-03": 4,
+        "20099-04": 6,
         "19088-03": 6,
         "RED SEWEL": 1
       },
       "variedades_lista": [
         "MAGICAL RED WINE",
-        "COD-S/N",
-        "19089-11",
-        "17020-91",
         "17079-11",
+        "19089-11",
+        "COD-S/N",
+        "17020-91",
         "MAGICAL CREAM",
         "17091",
+        "18125-03",
+        "ROYAL RED",
+        "19114-01",
         "MAGICAL CHERRY",
         "17088-52",
-        "ROYAL RED",
-        "18125-03",
         "18039-12",
-        "19114-01",
-        "20099-04",
         "20105-03",
+        "20099-04",
         "19088-03",
         "RED SEWEL"
       ],
@@ -24263,19 +25701,30 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2232,
+          "ndvi_p10": 0.1979,
+          "ndvi_p90": 0.2467,
+          "savi_med": 0.2028,
+          "ndmi_med": 0.1163,
+          "cv_pct": 9.96,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
-      "variedad_resumen": "MAGICAL RENATA GREEN (18), MAGICAL CHERRY (17), MAGICAL RED WINE (16), MAGICAL ROYAL PRINCESS (15), MAGICAL SNOW PRINCE (13), MAGICAL TRIUMPH (13), MAGICAL MAJESTIC PINK (9), H20-13-7 (2), H21-117-1 (1), H20-9-21 (1), H20-14-7 (1), H21-12-4 (1)",
+      "variedad_resumen": "MAGICAL RENATA GREEN (18), MAGICAL CHERRY (17), MAGICAL RED WINE (16), MAGICAL ROYAL PRINCESS (15), MAGICAL SNOW PRINCE (13), MAGICAL TRIUMPH (13), MAGICAL MAJESTIC PINK (9), H20-13-7 (2), H20-14-7 (1), H20-9-21 (1), H21-117-1 (1), H21-12-4 (1)",
       "variedades": {
         "MAGICAL RENATA GREEN": 18,
         "MAGICAL CHERRY": 17,
         "MAGICAL RED WINE": 16,
         "MAGICAL SNOW PRINCE": 13,
-        "H21-117-1": 1,
         "H20-13-7": 2,
-        "H20-9-21": 1,
         "H20-14-7": 1,
+        "H20-9-21": 1,
+        "H21-117-1": 1,
         "H21-12-4": 1,
         "MAGICAL ROYAL PRINCESS": 15,
         "MAGICAL MAJESTIC PINK": 9,
@@ -24286,10 +25735,10 @@
         "MAGICAL CHERRY",
         "MAGICAL RED WINE",
         "MAGICAL SNOW PRINCE",
-        "H21-117-1",
         "H20-13-7",
-        "H20-9-21",
         "H20-14-7",
+        "H20-9-21",
+        "H21-117-1",
         "H21-12-4",
         "MAGICAL ROYAL PRINCESS",
         "MAGICAL MAJESTIC PINK",
@@ -24462,19 +25911,30 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.193,
+          "ndvi_p10": 0.1718,
+          "ndvi_p90": 0.2224,
+          "savi_med": 0.1801,
+          "ndmi_med": 0.1078,
+          "cv_pct": 9.49,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
-      "variedad_resumen": "MAGICAL RENATA GREEN (18), MAGICAL CHERRY (17), MAGICAL RED WINE (16), MAGICAL ROYAL PRINCESS (15), MAGICAL SNOW PRINCE (13), MAGICAL TRIUMPH (13), MAGICAL MAJESTIC PINK (9), H20-13-7 (2), H21-117-1 (1), H20-9-21 (1), H20-14-7 (1), H21-12-4 (1)",
+      "variedad_resumen": "MAGICAL RENATA GREEN (18), MAGICAL CHERRY (17), MAGICAL RED WINE (16), MAGICAL ROYAL PRINCESS (15), MAGICAL SNOW PRINCE (13), MAGICAL TRIUMPH (13), MAGICAL MAJESTIC PINK (9), H20-13-7 (2), H20-14-7 (1), H20-9-21 (1), H21-117-1 (1), H21-12-4 (1)",
       "variedades": {
         "MAGICAL RENATA GREEN": 18,
         "MAGICAL CHERRY": 17,
         "MAGICAL RED WINE": 16,
         "MAGICAL SNOW PRINCE": 13,
-        "H21-117-1": 1,
         "H20-13-7": 2,
-        "H20-9-21": 1,
         "H20-14-7": 1,
+        "H20-9-21": 1,
+        "H21-117-1": 1,
         "H21-12-4": 1,
         "MAGICAL ROYAL PRINCESS": 15,
         "MAGICAL MAJESTIC PINK": 9,
@@ -24485,10 +25945,10 @@
         "MAGICAL CHERRY",
         "MAGICAL RED WINE",
         "MAGICAL SNOW PRINCE",
-        "H21-117-1",
         "H20-13-7",
-        "H20-9-21",
         "H20-14-7",
+        "H20-9-21",
+        "H21-117-1",
         "H21-12-4",
         "MAGICAL ROYAL PRINCESS",
         "MAGICAL MAJESTIC PINK",
@@ -24658,6 +26118,17 @@
           "savi_med": 0.0704,
           "ndmi_med": -0.0277,
           "cv_pct": 15.07,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2051,
+          "ndvi_p10": 0.1863,
+          "ndvi_p90": 0.2297,
+          "savi_med": 0.1931,
+          "ndmi_med": 0.1128,
+          "cv_pct": 8.28,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -24844,6 +26315,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1978,
+          "ndvi_p10": 0.1814,
+          "ndvi_p90": 0.2125,
+          "savi_med": 0.1919,
+          "ndmi_med": 0.1237,
+          "cv_pct": 5.9,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -25027,6 +26509,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 18.2,
           "suelo_rf_pct": 81.8
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1867,
+          "ndvi_p10": 0.1696,
+          "ndvi_p90": 0.2018,
+          "savi_med": 0.1711,
+          "ndmi_med": 0.0461,
+          "cv_pct": 7.77,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -25210,6 +26703,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2059,
+          "ndvi_p10": 0.1901,
+          "ndvi_p90": 0.2236,
+          "savi_med": 0.1879,
+          "ndmi_med": 0.0489,
+          "cv_pct": 7.66,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SIN DATO",
@@ -25383,45 +26887,56 @@
           "area_critica_pct": 25.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2721,
+          "ndvi_p10": 0.2604,
+          "ndvi_p90": 0.2839,
+          "savi_med": 0.2454,
+          "ndmi_med": 0.0738,
+          "cv_pct": 4.2,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 25.0,
+          "suelo_rf_pct": 75.0
         }
       },
       "variedad": "MAGICAL RED WINE",
-      "variedad_resumen": "MAGICAL RED WINE (15), MAGICAL CHERRY (6), ROYAL RED (3), COD-S/N (2), 20099-04 (2), 19089-11 (2), 17020-91 (2), 20105-03 (2), 17079-11 (2), 17088-52 (2), 17091 (2), 18125-03 (2), 19088-03 (2), MAGICAL CREAM (2), 18039-12 (2), 19114-01 (2)",
+      "variedad_resumen": "MAGICAL RED WINE (15), MAGICAL CHERRY (6), ROYAL RED (3), 17079-11 (2), 19089-11 (2), 18125-03 (2), MAGICAL CREAM (2), 17020-91 (2), COD-S/N (2), 19114-01 (2), 20105-03 (2), 17091 (2), 19088-03 (2), 17088-52 (2), 18039-12 (2), 20099-04 (2)",
       "variedades": {
         "MAGICAL RED WINE": 15,
         "MAGICAL CHERRY": 6,
-        "COD-S/N": 2,
-        "20099-04": 2,
-        "19089-11": 2,
-        "17020-91": 2,
-        "20105-03": 2,
         "17079-11": 2,
-        "17088-52": 2,
-        "17091": 2,
-        "ROYAL RED": 3,
+        "19089-11": 2,
         "18125-03": 2,
-        "19088-03": 2,
         "MAGICAL CREAM": 2,
+        "17020-91": 2,
+        "ROYAL RED": 3,
+        "COD-S/N": 2,
+        "19114-01": 2,
+        "20105-03": 2,
+        "17091": 2,
+        "19088-03": 2,
+        "17088-52": 2,
         "18039-12": 2,
-        "19114-01": 2
+        "20099-04": 2
       },
       "variedades_lista": [
         "MAGICAL RED WINE",
         "MAGICAL CHERRY",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "17020-91",
-        "20105-03",
         "17079-11",
-        "17088-52",
-        "17091",
-        "ROYAL RED",
+        "19089-11",
         "18125-03",
-        "19088-03",
         "MAGICAL CREAM",
+        "17020-91",
+        "ROYAL RED",
+        "COD-S/N",
+        "19114-01",
+        "20105-03",
+        "17091",
+        "19088-03",
+        "17088-52",
         "18039-12",
-        "19114-01"
+        "20099-04"
       ],
       "num_variedades": 16,
       "es_monovarietal": false,
@@ -25590,6 +27105,17 @@
           "area_critica_pct": 14.29,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2598,
+          "ndvi_p10": 0.2374,
+          "ndvi_p90": 0.2861,
+          "savi_med": 0.2469,
+          "ndmi_med": 0.1046,
+          "cv_pct": 8.31,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 28.6,
+          "suelo_rf_pct": 71.4
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -25767,6 +27293,17 @@
           "area_critica_pct": 14.29,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2139,
+          "ndvi_p10": 0.2042,
+          "ndvi_p90": 0.2237,
+          "savi_med": 0.2081,
+          "ndmi_med": 0.0896,
+          "cv_pct": 4.08,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER SPLASH BLUE",
@@ -25946,6 +27483,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1974,
+          "ndvi_p10": 0.1915,
+          "ndvi_p90": 0.2038,
+          "savi_med": 0.197,
+          "ndmi_med": 0.0969,
+          "cv_pct": 3.09,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -26129,6 +27677,17 @@
           "area_critica_pct": 16.67,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2339,
+          "ndvi_p10": 0.2208,
+          "ndvi_p90": 0.2468,
+          "savi_med": 0.2302,
+          "ndmi_med": 0.1283,
+          "cv_pct": 5.3,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BABY BLUE",
@@ -26306,6 +27865,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2296,
+          "ndvi_p10": 0.2098,
+          "ndvi_p90": 0.2473,
+          "savi_med": 0.2297,
+          "ndmi_med": 0.1284,
+          "cv_pct": 7.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BABY BLUE",
@@ -26483,6 +28053,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1938,
+          "ndvi_p10": 0.1798,
+          "ndvi_p90": 0.2093,
+          "savi_med": 0.1945,
+          "ndmi_med": 0.1044,
+          "cv_pct": 6.86,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BABY BLUE",
@@ -26660,6 +28241,17 @@
           "area_critica_pct": 60.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1699,
+          "ndvi_p10": 0.1662,
+          "ndvi_p90": 0.1748,
+          "savi_med": 0.1714,
+          "ndmi_med": 0.0833,
+          "cv_pct": 2.4,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BABY BLUE",
@@ -26834,6 +28426,17 @@
           "savi_med": 0.068,
           "ndmi_med": -0.0228,
           "cv_pct": 6.82,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.169,
+          "ndvi_p10": 0.1644,
+          "ndvi_p90": 0.1735,
+          "savi_med": 0.1616,
+          "ndmi_med": 0.0678,
+          "cv_pct": 2.63,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -27014,6 +28617,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2044,
+          "ndvi_p10": 0.1848,
+          "ndvi_p90": 0.2262,
+          "savi_med": 0.1918,
+          "ndmi_med": 0.0726,
+          "cv_pct": 9.01,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -27188,6 +28802,17 @@
           "savi_med": 0.0814,
           "ndmi_med": -0.0212,
           "cv_pct": 5.02,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1648,
+          "ndvi_p10": 0.152,
+          "ndvi_p90": 0.1839,
+          "savi_med": 0.1589,
+          "ndmi_med": 0.069,
+          "cv_pct": 8.41,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -27368,6 +28993,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1923,
+          "ndvi_p10": 0.177,
+          "ndvi_p90": 0.2025,
+          "savi_med": 0.1868,
+          "ndmi_med": 0.0894,
+          "cv_pct": 5.41,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -27545,6 +29181,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1565,
+          "ndvi_p10": 0.1409,
+          "ndvi_p90": 0.1739,
+          "savi_med": 0.1542,
+          "ndmi_med": 0.0971,
+          "cv_pct": 9.62,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -27722,6 +29369,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1034,
+          "ndvi_p10": 0.1034,
+          "ndvi_p90": 0.1034,
+          "savi_med": 0.0998,
+          "ndmi_med": 0.0731,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -27903,6 +29561,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1002,
+          "ndvi_p10": 0.0848,
+          "ndvi_p90": 0.1195,
+          "savi_med": 0.0944,
+          "ndmi_med": 0.0449,
+          "cv_pct": 17.26,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -28080,6 +29749,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1258,
+          "ndvi_p10": 0.1084,
+          "ndvi_p90": 0.1406,
+          "savi_med": 0.1175,
+          "ndmi_med": 0.057,
+          "cv_pct": 10.55,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -28257,6 +29937,17 @@
           "area_critica_pct": 88.89,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1692,
+          "ndvi_p10": 0.1541,
+          "ndvi_p90": 0.1811,
+          "savi_med": 0.1583,
+          "ndmi_med": 0.089,
+          "cv_pct": 8.18,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -28444,6 +30135,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1745,
+          "ndvi_p10": 0.1566,
+          "ndvi_p90": 0.1972,
+          "savi_med": 0.167,
+          "ndmi_med": 0.1189,
+          "cv_pct": 11.35,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "G49",
@@ -28621,46 +30323,57 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 60.0,
           "suelo_rf_pct": 40.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.317,
+          "ndvi_p10": 0.2969,
+          "ndvi_p90": 0.333,
+          "savi_med": 0.2327,
+          "ndmi_med": 0.103,
+          "cv_pct": 4.51,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (27), MAGICAL CHERRY (21), MAGICAL RED WINE (14), 19088-03 (5), 17020-91 (5), 17091 (5), 17079-11 (4), ROYAL RED (4), 18039-12 (4), COD-S/N (4), 20099-04 (4), 20105-03 (4), MAGICAL CREAM (4), 19114-01 (4), 18125-03 (3), 19089-11 (3), 17088-52 (3)",
+      "variedad_resumen": "MAGICAL TRIUMPH (27), MAGICAL CHERRY (21), MAGICAL RED WINE (14), 19088-03 (5), 17020-91 (5), 17091 (5), 17079-11 (4), ROYAL RED (4), 18039-12 (4), MAGICAL CREAM (4), COD-S/N (4), 19114-01 (4), 20105-03 (4), 20099-04 (4), 18125-03 (3), 19089-11 (3), 17088-52 (3)",
       "variedades": {
         "MAGICAL RED WINE": 14,
         "MAGICAL CHERRY": 21,
         "17079-11": 4,
-        "ROYAL RED": 4,
         "18125-03": 3,
+        "ROYAL RED": 4,
         "19088-03": 5,
         "18039-12": 4,
-        "COD-S/N": 4,
-        "20099-04": 4,
         "19089-11": 3,
-        "17020-91": 5,
-        "20105-03": 4,
-        "17088-52": 3,
         "MAGICAL CREAM": 4,
-        "17091": 5,
+        "COD-S/N": 4,
+        "17020-91": 5,
         "19114-01": 4,
+        "20105-03": 4,
+        "17091": 5,
+        "17088-52": 3,
+        "20099-04": 4,
         "MAGICAL TRIUMPH": 27
       },
       "variedades_lista": [
         "MAGICAL RED WINE",
         "MAGICAL CHERRY",
         "17079-11",
-        "ROYAL RED",
         "18125-03",
+        "ROYAL RED",
         "19088-03",
         "18039-12",
-        "COD-S/N",
-        "20099-04",
         "19089-11",
-        "17020-91",
-        "20105-03",
-        "17088-52",
         "MAGICAL CREAM",
-        "17091",
+        "COD-S/N",
+        "17020-91",
         "19114-01",
+        "20105-03",
+        "17091",
+        "17088-52",
+        "20099-04",
         "MAGICAL TRIUMPH"
       ],
       "num_variedades": 17,
@@ -28830,46 +30543,57 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3079,
+          "ndvi_p10": 0.2401,
+          "ndvi_p90": 0.3641,
+          "savi_med": 0.222,
+          "ndmi_med": 0.0997,
+          "cv_pct": 17.45,
+          "area_critica_pct": 66.67,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (27), MAGICAL CHERRY (21), MAGICAL RED WINE (14), 19088-03 (5), 17020-91 (5), 17091 (5), 17079-11 (4), ROYAL RED (4), 18039-12 (4), COD-S/N (4), 20099-04 (4), 20105-03 (4), MAGICAL CREAM (4), 19114-01 (4), 18125-03 (3), 19089-11 (3), 17088-52 (3)",
+      "variedad_resumen": "MAGICAL TRIUMPH (27), MAGICAL CHERRY (21), MAGICAL RED WINE (14), 19088-03 (5), 17020-91 (5), 17091 (5), 17079-11 (4), ROYAL RED (4), 18039-12 (4), MAGICAL CREAM (4), COD-S/N (4), 19114-01 (4), 20105-03 (4), 20099-04 (4), 18125-03 (3), 19089-11 (3), 17088-52 (3)",
       "variedades": {
         "MAGICAL RED WINE": 14,
         "MAGICAL CHERRY": 21,
         "17079-11": 4,
-        "ROYAL RED": 4,
         "18125-03": 3,
+        "ROYAL RED": 4,
         "19088-03": 5,
         "18039-12": 4,
-        "COD-S/N": 4,
-        "20099-04": 4,
         "19089-11": 3,
-        "17020-91": 5,
-        "20105-03": 4,
-        "17088-52": 3,
         "MAGICAL CREAM": 4,
-        "17091": 5,
+        "COD-S/N": 4,
+        "17020-91": 5,
         "19114-01": 4,
+        "20105-03": 4,
+        "17091": 5,
+        "17088-52": 3,
+        "20099-04": 4,
         "MAGICAL TRIUMPH": 27
       },
       "variedades_lista": [
         "MAGICAL RED WINE",
         "MAGICAL CHERRY",
         "17079-11",
-        "ROYAL RED",
         "18125-03",
+        "ROYAL RED",
         "19088-03",
         "18039-12",
-        "COD-S/N",
-        "20099-04",
         "19089-11",
-        "17020-91",
-        "20105-03",
-        "17088-52",
         "MAGICAL CREAM",
-        "17091",
+        "COD-S/N",
+        "17020-91",
         "19114-01",
+        "20105-03",
+        "17091",
+        "17088-52",
+        "20099-04",
         "MAGICAL TRIUMPH"
       ],
       "num_variedades": 17,
@@ -29040,6 +30764,17 @@
           "savi_med": 0.1092,
           "ndmi_med": 0.0331,
           "cv_pct": 15.52,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2532,
+          "ndvi_p10": 0.2407,
+          "ndvi_p90": 0.2649,
+          "savi_med": 0.2022,
+          "ndmi_med": 0.1135,
+          "cv_pct": 3.79,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -29230,6 +30965,17 @@
           "area_critica_pct": 92.86,
           "cobertura_rf_pct": 64.3,
           "suelo_rf_pct": 35.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2773,
+          "ndvi_p10": 0.2574,
+          "ndvi_p90": 0.3007,
+          "savi_med": 0.2322,
+          "ndmi_med": 0.135,
+          "cv_pct": 6.72,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
@@ -29409,21 +31155,32 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2567,
+          "ndvi_p10": 0.2254,
+          "ndvi_p90": 0.2963,
+          "savi_med": 0.1907,
+          "ndmi_med": 0.0698,
+          "cv_pct": 11.18,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 37.5,
+          "suelo_rf_pct": 62.5
         }
       },
       "variedad": "MAGICAL CHERRY",
-      "variedad_resumen": "MAGICAL CHERRY (7), MAGICAL RED WINE (6), H21-68-7 (5), 17079-11 (4), 18125-03 (4), MAGICAL SNOW PRINCE (4), COD-S/N (3), 20099-04 (3), ROYAL RED (3), MAGICAL CREAM (3), H21-67-3 (3), 19089-11 (2), 19088-03 (2), 20013-3 (1)",
+      "variedad_resumen": "MAGICAL CHERRY (7), MAGICAL RED WINE (6), H21-68-7 (5), 17079-11 (4), 18125-03 (4), MAGICAL SNOW PRINCE (4), COD-S/N (3), MAGICAL CREAM (3), ROYAL RED (3), 20099-04 (3), H21-67-3 (3), 19089-11 (2), 19088-03 (2), 20013-3 (1)",
       "variedades": {
         "MAGICAL CHERRY": 7,
         "MAGICAL RED WINE": 6,
         "17079-11": 4,
-        "COD-S/N": 3,
-        "20099-04": 3,
-        "19089-11": 2,
-        "ROYAL RED": 3,
         "18125-03": 4,
-        "19088-03": 2,
+        "19089-11": 2,
+        "COD-S/N": 3,
         "MAGICAL CREAM": 3,
+        "ROYAL RED": 3,
+        "19088-03": 2,
+        "20099-04": 3,
         "20013-3": 1,
         "H21-68-7": 5,
         "MAGICAL SNOW PRINCE": 4,
@@ -29433,13 +31190,13 @@
         "MAGICAL CHERRY",
         "MAGICAL RED WINE",
         "17079-11",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "ROYAL RED",
         "18125-03",
-        "19088-03",
+        "19089-11",
+        "COD-S/N",
         "MAGICAL CREAM",
+        "ROYAL RED",
+        "19088-03",
+        "20099-04",
         "20013-3",
         "H21-68-7",
         "MAGICAL SNOW PRINCE",
@@ -29612,6 +31369,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2811,
+          "ndvi_p10": 0.2529,
+          "ndvi_p90": 0.3075,
+          "savi_med": 0.2325,
+          "ndmi_med": 0.1674,
+          "cv_pct": 8.04,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "MAGICAL ROYAL PRINCESS",
@@ -29803,34 +31571,45 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2131,
+          "ndvi_p10": 0.1995,
+          "ndvi_p90": 0.2253,
+          "savi_med": 0.1901,
+          "ndmi_med": 0.1241,
+          "cv_pct": 4.66,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (8), MAGICAL ROYAL PRINCESS (4), MAGICAL RENATA GREEN (4), MAGICAL CHERRY (3), MAGICAL SNOW PRINCE (3), MAGICAL RED WINE (3), 19089-11 (2), 17088-52 (2), 150010-003 (2), SUNSET SEWET (1), COD-S/N (1), 20099-04 (1), 150020-026 (1), RED SEWEL (1), 19088-03 (1), 150010-0016 (1), 17020-91 (1), 20105-03 (1), H21-68-7 (1), 17091 (1), ROYAL RED (1), MAGICAL CREAM (1), 18039-12 (1), 19114-01 (1), 18125-03 (1), 150020-008 (1)",
+      "variedad_resumen": "MAGICAL TRIUMPH (8), MAGICAL ROYAL PRINCESS (4), MAGICAL RENATA GREEN (4), MAGICAL CHERRY (3), MAGICAL SNOW PRINCE (3), MAGICAL RED WINE (3), 19089-11 (2), 17088-52 (2), 150010-003 (2), SUNSET SEWET (1), COD-S/N (1), 150020-026 (1), 19088-03 (1), RED SEWEL (1), 20099-04 (1), MAGICAL CREAM (1), 17020-91 (1), ROYAL RED (1), 150010-0016 (1), 19114-01 (1), 20105-03 (1), H21-68-7 (1), 17091 (1), 18039-12 (1), 18125-03 (1), 150020-008 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 8,
         "MAGICAL ROYAL PRINCESS": 4,
         "MAGICAL CHERRY": 3,
         "MAGICAL SNOW PRINCE": 3,
         "MAGICAL RED WINE": 3,
+        "19089-11": 2,
         "SUNSET SEWET": 1,
         "COD-S/N": 1,
-        "20099-04": 1,
-        "19089-11": 2,
         "150020-026": 1,
+        "19088-03": 1,
         "17088-52": 2,
         "RED SEWEL": 1,
-        "19088-03": 1,
-        "150010-0016": 1,
+        "20099-04": 1,
+        "MAGICAL CREAM": 1,
         "17020-91": 1,
+        "ROYAL RED": 1,
+        "150010-0016": 1,
+        "19114-01": 1,
         "20105-03": 1,
-        "150010-003": 2,
         "H21-68-7": 1,
         "17091": 1,
-        "ROYAL RED": 1,
-        "MAGICAL CREAM": 1,
         "18039-12": 1,
-        "19114-01": 1,
+        "150010-003": 2,
         "18125-03": 1,
         "150020-008": 1,
         "MAGICAL RENATA GREEN": 4
@@ -29841,24 +31620,24 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
+        "19089-11",
         "SUNSET SEWET",
         "COD-S/N",
-        "20099-04",
-        "19089-11",
         "150020-026",
+        "19088-03",
         "17088-52",
         "RED SEWEL",
-        "19088-03",
-        "150010-0016",
+        "20099-04",
+        "MAGICAL CREAM",
         "17020-91",
+        "ROYAL RED",
+        "150010-0016",
+        "19114-01",
         "20105-03",
-        "150010-003",
         "H21-68-7",
         "17091",
-        "ROYAL RED",
-        "MAGICAL CREAM",
         "18039-12",
-        "19114-01",
+        "150010-003",
         "18125-03",
         "150020-008",
         "MAGICAL RENATA GREEN"
@@ -30030,21 +31809,32 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2806,
+          "ndvi_p10": 0.2725,
+          "ndvi_p90": 0.2879,
+          "savi_med": 0.2153,
+          "ndmi_med": 0.1096,
+          "cv_pct": 2.63,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 75.0,
+          "suelo_rf_pct": 25.0
         }
       },
       "variedad": "MAGICAL CHERRY",
-      "variedad_resumen": "MAGICAL CHERRY (7), MAGICAL RED WINE (6), H21-68-7 (5), 17079-11 (4), 18125-03 (4), MAGICAL SNOW PRINCE (4), COD-S/N (3), 20099-04 (3), ROYAL RED (3), MAGICAL CREAM (3), H21-67-3 (3), 19089-11 (2), 19088-03 (2), 20013-3 (1)",
+      "variedad_resumen": "MAGICAL CHERRY (7), MAGICAL RED WINE (6), H21-68-7 (5), 17079-11 (4), 18125-03 (4), MAGICAL SNOW PRINCE (4), COD-S/N (3), MAGICAL CREAM (3), ROYAL RED (3), 20099-04 (3), H21-67-3 (3), 19089-11 (2), 19088-03 (2), 20013-3 (1)",
       "variedades": {
         "MAGICAL CHERRY": 7,
         "MAGICAL RED WINE": 6,
         "17079-11": 4,
-        "COD-S/N": 3,
-        "20099-04": 3,
-        "19089-11": 2,
-        "ROYAL RED": 3,
         "18125-03": 4,
-        "19088-03": 2,
+        "19089-11": 2,
+        "COD-S/N": 3,
         "MAGICAL CREAM": 3,
+        "ROYAL RED": 3,
+        "19088-03": 2,
+        "20099-04": 3,
         "20013-3": 1,
         "H21-68-7": 5,
         "MAGICAL SNOW PRINCE": 4,
@@ -30054,13 +31844,13 @@
         "MAGICAL CHERRY",
         "MAGICAL RED WINE",
         "17079-11",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "ROYAL RED",
         "18125-03",
-        "19088-03",
+        "19089-11",
+        "COD-S/N",
         "MAGICAL CREAM",
+        "ROYAL RED",
+        "19088-03",
+        "20099-04",
         "20013-3",
         "H21-68-7",
         "MAGICAL SNOW PRINCE",
@@ -30233,10 +32023,21 @@
           "area_critica_pct": 50.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2867,
+          "ndvi_p10": 0.2517,
+          "ndvi_p90": 0.3144,
+          "savi_med": 0.2397,
+          "ndmi_med": 0.1711,
+          "cv_pct": 9.15,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (10), MAGICAL CHERRY (10), MAGICAL SNOW PRINCE (10), MAGICAL ROYAL PRINCESS (9), MAGICAL MAJESTIC PINK (9), MAGICAL RENATA GREEN (7), MAGICAL RED WINE (6), H21-68-7 (6), RED SEWEL (6), 150010-0016 (5), 150020-008 (5), 19114-01 (5), 19088-03 (5), H21-117-1 (4), 17020-91 (4), 150010-003 (4), 17079-11 (4), 150020-026 (4), 17088-52 (4), 17091 (4), SUNSET SEWET (4), 20099-04 (4), 19089-11 (4), 20105-03 (4), ROYAL RED (4), MAGICAL CREAM (4), 18125-03 (3), 18039-12 (3), COD-S/N (3), H21-67-3 (3), H21-13-2 (2), H21-12-4 (2)",
+      "variedad_resumen": "MAGICAL TRIUMPH (10), MAGICAL CHERRY (10), MAGICAL SNOW PRINCE (10), MAGICAL ROYAL PRINCESS (9), MAGICAL MAJESTIC PINK (9), MAGICAL RENATA GREEN (7), MAGICAL RED WINE (6), H21-68-7 (6), RED SEWEL (6), 150010-0016 (5), 19114-01 (5), 150020-008 (5), 19088-03 (5), H21-117-1 (4), 17079-11 (4), 17020-91 (4), 150020-026 (4), 17091 (4), 17088-52 (4), 150010-003 (4), 19089-11 (4), SUNSET SEWET (4), MAGICAL CREAM (4), ROYAL RED (4), 20105-03 (4), 20099-04 (4), 18125-03 (3), COD-S/N (3), 18039-12 (3), H21-67-3 (3), H21-13-2 (2), H21-12-4 (2)",
       "variedades": {
         "MAGICAL RENATA GREEN": 7,
         "MAGICAL TRIUMPH": 10,
@@ -30249,26 +32050,26 @@
         "H21-12-4": 2,
         "H21-68-7": 6,
         "H21-117-1": 4,
-        "150010-0016": 5,
-        "17020-91": 4,
-        "150010-003": 4,
         "17079-11": 4,
+        "17020-91": 4,
         "150020-026": 4,
-        "17088-52": 4,
-        "150020-008": 5,
-        "17091": 4,
+        "150010-0016": 5,
         "19114-01": 5,
-        "SUNSET SEWET": 4,
-        "20099-04": 4,
+        "17091": 4,
+        "17088-52": 4,
+        "150010-003": 4,
+        "150020-008": 5,
         "19089-11": 4,
-        "20105-03": 4,
+        "SUNSET SEWET": 4,
+        "MAGICAL CREAM": 4,
         "ROYAL RED": 4,
+        "20105-03": 4,
         "RED SEWEL": 6,
         "19088-03": 5,
-        "MAGICAL CREAM": 4,
+        "20099-04": 4,
         "18125-03": 3,
-        "18039-12": 3,
         "COD-S/N": 3,
+        "18039-12": 3,
         "H21-67-3": 3
       },
       "variedades_lista": [
@@ -30283,26 +32084,26 @@
         "H21-12-4",
         "H21-68-7",
         "H21-117-1",
-        "150010-0016",
-        "17020-91",
-        "150010-003",
         "17079-11",
+        "17020-91",
         "150020-026",
-        "17088-52",
-        "150020-008",
-        "17091",
+        "150010-0016",
         "19114-01",
-        "SUNSET SEWET",
-        "20099-04",
+        "17091",
+        "17088-52",
+        "150010-003",
+        "150020-008",
         "19089-11",
-        "20105-03",
+        "SUNSET SEWET",
+        "MAGICAL CREAM",
         "ROYAL RED",
+        "20105-03",
         "RED SEWEL",
         "19088-03",
-        "MAGICAL CREAM",
+        "20099-04",
         "18125-03",
-        "18039-12",
         "COD-S/N",
+        "18039-12",
         "H21-67-3"
       ],
       "num_variedades": 32,
@@ -30472,34 +32273,45 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2112,
+          "ndvi_p10": 0.2033,
+          "ndvi_p90": 0.2193,
+          "savi_med": 0.1875,
+          "ndmi_med": 0.1273,
+          "cv_pct": 3.87,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL TRIUMPH",
-      "variedad_resumen": "MAGICAL TRIUMPH (8), MAGICAL ROYAL PRINCESS (4), MAGICAL RENATA GREEN (4), MAGICAL CHERRY (3), MAGICAL SNOW PRINCE (3), MAGICAL RED WINE (3), 19089-11 (2), 17088-52 (2), 150010-003 (2), SUNSET SEWET (1), COD-S/N (1), 20099-04 (1), 150020-026 (1), RED SEWEL (1), 19088-03 (1), 150010-0016 (1), 17020-91 (1), 20105-03 (1), H21-68-7 (1), 17091 (1), ROYAL RED (1), MAGICAL CREAM (1), 18039-12 (1), 19114-01 (1), 18125-03 (1), 150020-008 (1)",
+      "variedad_resumen": "MAGICAL TRIUMPH (8), MAGICAL ROYAL PRINCESS (4), MAGICAL RENATA GREEN (4), MAGICAL CHERRY (3), MAGICAL SNOW PRINCE (3), MAGICAL RED WINE (3), 19089-11 (2), 17088-52 (2), 150010-003 (2), SUNSET SEWET (1), COD-S/N (1), 150020-026 (1), 19088-03 (1), RED SEWEL (1), 20099-04 (1), MAGICAL CREAM (1), 17020-91 (1), ROYAL RED (1), 150010-0016 (1), 19114-01 (1), 20105-03 (1), H21-68-7 (1), 17091 (1), 18039-12 (1), 18125-03 (1), 150020-008 (1)",
       "variedades": {
         "MAGICAL TRIUMPH": 8,
         "MAGICAL ROYAL PRINCESS": 4,
         "MAGICAL CHERRY": 3,
         "MAGICAL SNOW PRINCE": 3,
         "MAGICAL RED WINE": 3,
+        "19089-11": 2,
         "SUNSET SEWET": 1,
         "COD-S/N": 1,
-        "20099-04": 1,
-        "19089-11": 2,
         "150020-026": 1,
+        "19088-03": 1,
         "17088-52": 2,
         "RED SEWEL": 1,
-        "19088-03": 1,
-        "150010-0016": 1,
+        "20099-04": 1,
+        "MAGICAL CREAM": 1,
         "17020-91": 1,
+        "ROYAL RED": 1,
+        "150010-0016": 1,
+        "19114-01": 1,
         "20105-03": 1,
-        "150010-003": 2,
         "H21-68-7": 1,
         "17091": 1,
-        "ROYAL RED": 1,
-        "MAGICAL CREAM": 1,
         "18039-12": 1,
-        "19114-01": 1,
+        "150010-003": 2,
         "18125-03": 1,
         "150020-008": 1,
         "MAGICAL RENATA GREEN": 4
@@ -30510,24 +32322,24 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
+        "19089-11",
         "SUNSET SEWET",
         "COD-S/N",
-        "20099-04",
-        "19089-11",
         "150020-026",
+        "19088-03",
         "17088-52",
         "RED SEWEL",
-        "19088-03",
-        "150010-0016",
+        "20099-04",
+        "MAGICAL CREAM",
         "17020-91",
+        "ROYAL RED",
+        "150010-0016",
+        "19114-01",
         "20105-03",
-        "150010-003",
         "H21-68-7",
         "17091",
-        "ROYAL RED",
-        "MAGICAL CREAM",
         "18039-12",
-        "19114-01",
+        "150010-003",
         "18125-03",
         "150020-008",
         "MAGICAL RENATA GREEN"
@@ -30696,6 +32508,17 @@
           "savi_med": 0.0374,
           "ndmi_med": -0.0495,
           "cv_pct": 9.53,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2454,
+          "ndvi_p10": 0.2198,
+          "ndvi_p90": 0.2705,
+          "savi_med": 0.2036,
+          "ndmi_med": 0.1406,
+          "cv_pct": 8.09,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -30876,6 +32699,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.239,
+          "ndvi_p10": 0.2364,
+          "ndvi_p90": 0.2419,
+          "savi_med": 0.2107,
+          "ndmi_med": 0.1374,
+          "cv_pct": 1.18,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
@@ -31050,6 +32884,17 @@
           "savi_med": 0.0367,
           "ndmi_med": -0.0595,
           "cv_pct": 13.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2407,
+          "ndvi_p10": 0.2356,
+          "ndvi_p90": 0.2457,
+          "savi_med": 0.1955,
+          "ndmi_med": 0.0949,
+          "cv_pct": 1.92,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -31230,37 +33075,48 @@
           "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2645,
+          "ndvi_p10": 0.249,
+          "ndvi_p90": 0.2786,
+          "savi_med": 0.216,
+          "ndmi_med": 0.0885,
+          "cv_pct": 5.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 16.7,
+          "suelo_rf_pct": 83.3
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (13), MAGICAL TRIUMPH (13), MAGICAL RENATA GREEN (9), MAGICAL ROYAL PRINCESS (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 19089-11 (3), MAGICAL CREAM (3), ROYAL RED (3), COD-S/N (2), 20099-04 (2), 17020-91 (2), 20105-03 (2), 17088-52 (2), 17091 (2), 18125-03 (2), 19088-03 (2), 18039-12 (2), 19114-01 (2), 150010-0016 (2), SUNSET SEWET (2), 150010-003 (2), 150020-008 (2), 150020-026 (2), 17079-11 (2), RED SEWEL (2), H21-13-2 (1), H21-68-7 (1), H21-67-3 (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (13), MAGICAL TRIUMPH (13), MAGICAL RENATA GREEN (9), MAGICAL ROYAL PRINCESS (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 19089-11 (3), MAGICAL CREAM (3), ROYAL RED (3), 18125-03 (2), COD-S/N (2), 17020-91 (2), 19114-01 (2), 20105-03 (2), 17091 (2), 19088-03 (2), 17088-52 (2), 18039-12 (2), 20099-04 (2), 17079-11 (2), SUNSET SEWET (2), 150020-026 (2), 150010-0016 (2), RED SEWEL (2), 150010-003 (2), 150020-008 (2), H21-13-2 (1), H21-68-7 (1), H21-67-3 (1)",
       "variedades": {
         "MAGICAL MAJESTIC PINK": 13,
         "MAGICAL ROYAL PRINCESS": 7,
         "MAGICAL CHERRY": 6,
         "MAGICAL SNOW PRINCE": 6,
         "MAGICAL RED WINE": 5,
-        "COD-S/N": 2,
-        "20099-04": 2,
-        "19089-11": 3,
-        "17020-91": 2,
-        "20105-03": 2,
-        "17088-52": 2,
-        "17091": 2,
         "18125-03": 2,
-        "19088-03": 2,
+        "19089-11": 3,
+        "COD-S/N": 2,
+        "17020-91": 2,
         "MAGICAL CREAM": 3,
-        "18039-12": 2,
         "19114-01": 2,
-        "150010-0016": 2,
-        "SUNSET SEWET": 2,
-        "150010-003": 2,
-        "150020-008": 2,
-        "150020-026": 2,
+        "20105-03": 2,
+        "17091": 2,
+        "19088-03": 2,
+        "17088-52": 2,
+        "18039-12": 2,
+        "20099-04": 2,
         "17079-11": 2,
+        "SUNSET SEWET": 2,
+        "150020-026": 2,
         "ROYAL RED": 3,
-        "MAGICAL TRIUMPH": 13,
+        "150010-0016": 2,
         "RED SEWEL": 2,
+        "150010-003": 2,
+        "MAGICAL TRIUMPH": 13,
+        "150020-008": 2,
         "MAGICAL RENATA GREEN": 9,
         "H21-13-2": 1,
         "H21-68-7": 1,
@@ -31272,27 +33128,27 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "17020-91",
-        "20105-03",
-        "17088-52",
-        "17091",
         "18125-03",
-        "19088-03",
+        "19089-11",
+        "COD-S/N",
+        "17020-91",
         "MAGICAL CREAM",
-        "18039-12",
         "19114-01",
-        "150010-0016",
-        "SUNSET SEWET",
-        "150010-003",
-        "150020-008",
-        "150020-026",
+        "20105-03",
+        "17091",
+        "19088-03",
+        "17088-52",
+        "18039-12",
+        "20099-04",
         "17079-11",
+        "SUNSET SEWET",
+        "150020-026",
         "ROYAL RED",
-        "MAGICAL TRIUMPH",
+        "150010-0016",
         "RED SEWEL",
+        "150010-003",
+        "MAGICAL TRIUMPH",
+        "150020-008",
         "MAGICAL RENATA GREEN",
         "H21-13-2",
         "H21-68-7",
@@ -31469,37 +33325,48 @@
           "area_critica_pct": 60.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2554,
+          "ndvi_p10": 0.242,
+          "ndvi_p90": 0.2726,
+          "savi_med": 0.2024,
+          "ndmi_med": 0.0714,
+          "cv_pct": 5.51,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 20.0,
+          "suelo_rf_pct": 80.0
         }
       },
       "variedad": "MAGICAL MAJESTIC PINK",
-      "variedad_resumen": "MAGICAL MAJESTIC PINK (13), MAGICAL TRIUMPH (13), MAGICAL RENATA GREEN (9), MAGICAL ROYAL PRINCESS (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 19089-11 (3), MAGICAL CREAM (3), ROYAL RED (3), COD-S/N (2), 20099-04 (2), 17020-91 (2), 20105-03 (2), 17088-52 (2), 17091 (2), 18125-03 (2), 19088-03 (2), 18039-12 (2), 19114-01 (2), 150010-0016 (2), SUNSET SEWET (2), 150010-003 (2), 150020-008 (2), 150020-026 (2), 17079-11 (2), RED SEWEL (2), H21-13-2 (1), H21-68-7 (1), H21-67-3 (1)",
+      "variedad_resumen": "MAGICAL MAJESTIC PINK (13), MAGICAL TRIUMPH (13), MAGICAL RENATA GREEN (9), MAGICAL ROYAL PRINCESS (7), MAGICAL CHERRY (6), MAGICAL SNOW PRINCE (6), MAGICAL RED WINE (5), 19089-11 (3), MAGICAL CREAM (3), ROYAL RED (3), 18125-03 (2), COD-S/N (2), 17020-91 (2), 19114-01 (2), 20105-03 (2), 17091 (2), 19088-03 (2), 17088-52 (2), 18039-12 (2), 20099-04 (2), 17079-11 (2), SUNSET SEWET (2), 150020-026 (2), 150010-0016 (2), RED SEWEL (2), 150010-003 (2), 150020-008 (2), H21-13-2 (1), H21-68-7 (1), H21-67-3 (1)",
       "variedades": {
         "MAGICAL MAJESTIC PINK": 13,
         "MAGICAL ROYAL PRINCESS": 7,
         "MAGICAL CHERRY": 6,
         "MAGICAL SNOW PRINCE": 6,
         "MAGICAL RED WINE": 5,
-        "COD-S/N": 2,
-        "20099-04": 2,
-        "19089-11": 3,
-        "17020-91": 2,
-        "20105-03": 2,
-        "17088-52": 2,
-        "17091": 2,
         "18125-03": 2,
-        "19088-03": 2,
+        "19089-11": 3,
+        "COD-S/N": 2,
+        "17020-91": 2,
         "MAGICAL CREAM": 3,
-        "18039-12": 2,
         "19114-01": 2,
-        "150010-0016": 2,
-        "SUNSET SEWET": 2,
-        "150010-003": 2,
-        "150020-008": 2,
-        "150020-026": 2,
+        "20105-03": 2,
+        "17091": 2,
+        "19088-03": 2,
+        "17088-52": 2,
+        "18039-12": 2,
+        "20099-04": 2,
         "17079-11": 2,
+        "SUNSET SEWET": 2,
+        "150020-026": 2,
         "ROYAL RED": 3,
-        "MAGICAL TRIUMPH": 13,
+        "150010-0016": 2,
         "RED SEWEL": 2,
+        "150010-003": 2,
+        "MAGICAL TRIUMPH": 13,
+        "150020-008": 2,
         "MAGICAL RENATA GREEN": 9,
         "H21-13-2": 1,
         "H21-68-7": 1,
@@ -31511,27 +33378,27 @@
         "MAGICAL CHERRY",
         "MAGICAL SNOW PRINCE",
         "MAGICAL RED WINE",
-        "COD-S/N",
-        "20099-04",
-        "19089-11",
-        "17020-91",
-        "20105-03",
-        "17088-52",
-        "17091",
         "18125-03",
-        "19088-03",
+        "19089-11",
+        "COD-S/N",
+        "17020-91",
         "MAGICAL CREAM",
-        "18039-12",
         "19114-01",
-        "150010-0016",
-        "SUNSET SEWET",
-        "150010-003",
-        "150020-008",
-        "150020-026",
+        "20105-03",
+        "17091",
+        "19088-03",
+        "17088-52",
+        "18039-12",
+        "20099-04",
         "17079-11",
+        "SUNSET SEWET",
+        "150020-026",
         "ROYAL RED",
-        "MAGICAL TRIUMPH",
+        "150010-0016",
         "RED SEWEL",
+        "150010-003",
+        "MAGICAL TRIUMPH",
+        "150020-008",
         "MAGICAL RENATA GREEN",
         "H21-13-2",
         "H21-68-7",
@@ -31716,6 +33583,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1764,
+          "ndvi_p10": 0.1735,
+          "ndvi_p90": 0.1792,
+          "savi_med": 0.1467,
+          "ndmi_med": 0.0338,
+          "cv_pct": 2.01,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -31897,6 +33775,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2403,
+          "ndvi_p10": 0.217,
+          "ndvi_p90": 0.2653,
+          "savi_med": 0.2017,
+          "ndmi_med": 0.0684,
+          "cv_pct": 10.16,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -32084,6 +33973,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3287,
+          "ndvi_p10": 0.2938,
+          "ndvi_p90": 0.3633,
+          "savi_med": 0.274,
+          "ndmi_med": 0.1074,
+          "cv_pct": 9.64,
+          "area_critica_pct": 66.67,
+          "cobertura_rf_pct": 88.9,
+          "suelo_rf_pct": 11.1
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -32263,6 +34163,17 @@
           "ndmi_med": 0.1533,
           "cv_pct": 8.53,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.4249,
+          "ndvi_p10": 0.3917,
+          "ndvi_p90": 0.4498,
+          "savi_med": 0.3482,
+          "ndmi_med": 0.1518,
+          "cv_pct": 6.49,
+          "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -32456,6 +34367,17 @@
           "area_critica_pct": 71.43,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.436,
+          "ndvi_p10": 0.419,
+          "ndvi_p90": 0.4515,
+          "savi_med": 0.3563,
+          "ndmi_med": 0.1706,
+          "cv_pct": 3.28,
+          "area_critica_pct": 0.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -32631,6 +34553,17 @@
           "ndmi_med": 0.1427,
           "cv_pct": 1.78,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.4445,
+          "ndvi_p10": 0.4357,
+          "ndvi_p90": 0.4534,
+          "savi_med": 0.3654,
+          "ndmi_med": 0.1331,
+          "cv_pct": 2.49,
+          "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -32826,6 +34759,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3448,
+          "ndvi_p10": 0.3275,
+          "ndvi_p90": 0.3586,
+          "savi_med": 0.2846,
+          "ndmi_med": 0.168,
+          "cv_pct": 4.36,
+          "area_critica_pct": 50.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -33017,6 +34961,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3211,
+          "ndvi_p10": 0.2901,
+          "ndvi_p90": 0.3459,
+          "savi_med": 0.2674,
+          "ndmi_med": 0.1588,
+          "cv_pct": 8.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "G49",
@@ -33202,6 +35157,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 80.0,
           "suelo_rf_pct": 20.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.396,
+          "ndvi_p10": 0.3833,
+          "ndvi_p90": 0.4075,
+          "savi_med": 0.3271,
+          "ndmi_med": 0.1391,
+          "cv_pct": 3.02,
+          "area_critica_pct": 0.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -33379,6 +35345,17 @@
           "ndmi_med": 0.1624,
           "cv_pct": 3.76,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3541,
+          "ndvi_p10": 0.3403,
+          "ndvi_p90": 0.3655,
+          "savi_med": 0.2918,
+          "ndmi_med": 0.1628,
+          "cv_pct": 2.81,
+          "area_critica_pct": 37.5,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -33562,6 +35539,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3304,
+          "ndvi_p10": 0.3238,
+          "ndvi_p90": 0.3368,
+          "savi_med": 0.2792,
+          "ndmi_med": 0.1542,
+          "cv_pct": 2.02,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -33737,6 +35725,17 @@
           "ndmi_med": 0.1565,
           "cv_pct": 2.59,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3559,
+          "ndvi_p10": 0.3313,
+          "ndvi_p90": 0.3794,
+          "savi_med": 0.2956,
+          "ndmi_med": 0.1722,
+          "cv_pct": 5.98,
+          "area_critica_pct": 40.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -33916,6 +35915,17 @@
           "area_critica_pct": 75.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3007,
+          "ndvi_p10": 0.2939,
+          "ndvi_p90": 0.305,
+          "savi_med": 0.2566,
+          "ndmi_med": 0.1491,
+          "cv_pct": 2.09,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -34090,6 +36100,17 @@
           "savi_med": 0.1845,
           "ndmi_med": 0.1699,
           "cv_pct": 7.95,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3216,
+          "ndvi_p10": 0.3095,
+          "ndvi_p90": 0.3341,
+          "savi_med": 0.2746,
+          "ndmi_med": 0.1578,
+          "cv_pct": 3.56,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
@@ -34270,6 +36291,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 33.3,
           "suelo_rf_pct": 66.7
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3151,
+          "ndvi_p10": 0.3102,
+          "ndvi_p90": 0.3213,
+          "savi_med": 0.2665,
+          "ndmi_med": 0.1612,
+          "cv_pct": 1.96,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -34447,6 +36479,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3224,
+          "ndvi_p10": 0.3224,
+          "ndvi_p90": 0.3224,
+          "savi_med": 0.269,
+          "ndmi_med": 0.1647,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -34622,6 +36665,17 @@
           "ndmi_med": 0.1297,
           "cv_pct": 0.0,
           "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3829,
+          "ndvi_p10": 0.3829,
+          "ndvi_p90": 0.3829,
+          "savi_med": 0.3138,
+          "ndmi_med": 0.1306,
+          "cv_pct": 0.0,
+          "area_critica_pct": 0.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -34817,6 +36871,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2789,
+          "ndvi_p10": 0.2707,
+          "ndvi_p90": 0.2869,
+          "savi_med": 0.2253,
+          "ndmi_med": 0.1025,
+          "cv_pct": 2.7,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 50.0,
+          "suelo_rf_pct": 50.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -34990,6 +37055,17 @@
           "ndvi_p90": 0.0883,
           "savi_med": 0.0468,
           "ndmi_med": -0.0338,
+          "cv_pct": 0.0,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2603,
+          "ndvi_p10": 0.2603,
+          "ndvi_p90": 0.2603,
+          "savi_med": 0.2074,
+          "ndmi_med": 0.0732,
           "cv_pct": 0.0,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
@@ -35227,6 +37303,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2376,
+          "ndvi_p10": 0.2186,
+          "ndvi_p90": 0.2555,
+          "savi_med": 0.177,
+          "ndmi_med": 0.0405,
+          "cv_pct": 7.97,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -35440,6 +37527,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2582,
+          "ndvi_p10": 0.2392,
+          "ndvi_p90": 0.2758,
+          "savi_med": 0.1913,
+          "ndmi_med": 0.0614,
+          "cv_pct": 6.32,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 20.0,
+          "suelo_rf_pct": 80.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -35614,6 +37712,17 @@
           "savi_med": 0.039,
           "ndmi_med": -0.0471,
           "cv_pct": 8.87,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1958,
+          "ndvi_p10": 0.1625,
+          "ndvi_p90": 0.2307,
+          "savi_med": 0.1449,
+          "ndmi_med": 0.0285,
+          "cv_pct": 14.23,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -35794,6 +37903,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2443,
+          "ndvi_p10": 0.2073,
+          "ndvi_p90": 0.2893,
+          "savi_med": 0.1774,
+          "ndmi_med": 0.0519,
+          "cv_pct": 14.42,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 40.0,
+          "suelo_rf_pct": 60.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -35971,6 +38091,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2672,
+          "ndvi_p10": 0.2457,
+          "ndvi_p90": 0.2846,
+          "savi_med": 0.2094,
+          "ndmi_med": 0.1004,
+          "cv_pct": 6.34,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 30.0,
+          "suelo_rf_pct": 70.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -36141,6 +38272,17 @@
           "savi_med": 0.0491,
           "ndmi_med": -0.0233,
           "cv_pct": 10.53,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2145,
+          "ndvi_p10": 0.1844,
+          "ndvi_p90": 0.2477,
+          "savi_med": 0.1751,
+          "ndmi_med": 0.0906,
+          "cv_pct": 12.12,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -36325,6 +38467,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3121,
+          "ndvi_p10": 0.2843,
+          "ndvi_p90": 0.3419,
+          "savi_med": 0.2432,
+          "ndmi_med": 0.0823,
+          "cv_pct": 8.34,
+          "area_critica_pct": 91.67,
+          "cobertura_rf_pct": 91.7,
+          "suelo_rf_pct": 8.3
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -36503,6 +38656,17 @@
           "savi_med": 0.0591,
           "ndmi_med": -0.0351,
           "cv_pct": 6.1,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1903,
+          "ndvi_p10": 0.1648,
+          "ndvi_p90": 0.2136,
+          "savi_med": 0.1397,
+          "ndmi_med": -0.0081,
+          "cv_pct": 9.98,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -36695,6 +38859,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 50.0,
           "suelo_rf_pct": 50.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2653,
+          "ndvi_p10": 0.2333,
+          "ndvi_p90": 0.3042,
+          "savi_med": 0.2166,
+          "ndmi_med": 0.0963,
+          "cv_pct": 13.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 25.0,
+          "suelo_rf_pct": 75.0
         }
       },
       "variedad": "MOSTAZA CALIENTE",
@@ -36872,6 +39047,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2735,
+          "ndvi_p10": 0.1758,
+          "ndvi_p90": 0.3574,
+          "savi_med": 0.1678,
+          "ndmi_med": 0.0185,
+          "cv_pct": 25.36,
+          "area_critica_pct": 84.62,
+          "cobertura_rf_pct": 61.5,
+          "suelo_rf_pct": 38.5
         }
       },
       "variedad": "SKYLER WHITE IMPROVED",
@@ -37051,6 +39237,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 88.9,
           "suelo_rf_pct": 11.1
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3828,
+          "ndvi_p10": 0.3185,
+          "ndvi_p90": 0.4303,
+          "savi_med": 0.2514,
+          "ndmi_med": 0.114,
+          "cv_pct": 12.04,
+          "area_critica_pct": 33.33,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
         }
       },
       "variedad": "SKYLER BLUE",
@@ -37238,6 +39435,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2076,
+          "ndvi_p10": 0.1711,
+          "ndvi_p90": 0.248,
+          "savi_med": 0.1228,
+          "ndmi_med": -0.0108,
+          "cv_pct": 19.06,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 12.5,
+          "suelo_rf_pct": 87.5
         }
       },
       "variedad": "SKYLER PINK",
@@ -37415,6 +39623,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2473,
+          "ndvi_p10": 0.2351,
+          "ndvi_p90": 0.2577,
+          "savi_med": 0.1592,
+          "ndmi_med": 0.0785,
+          "cv_pct": 4.83,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "SKYLER PINK",
@@ -37601,6 +39820,17 @@
           "savi_med": 0.054,
           "ndmi_med": -0.0344,
           "cv_pct": 0.46,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2146,
+          "ndvi_p10": 0.2117,
+          "ndvi_p90": 0.2175,
+          "savi_med": 0.1423,
+          "ndmi_med": 0.0325,
+          "cv_pct": 1.7,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -37825,6 +40055,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2021,
+          "ndvi_p10": 0.1706,
+          "ndvi_p90": 0.2384,
+          "savi_med": 0.15,
+          "ndmi_med": 0.0417,
+          "cv_pct": 17.22,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 14.3,
+          "suelo_rf_pct": 85.7
         }
       },
       "variedad": "SKYLER DUO CRYSTAL",
@@ -38010,6 +40251,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2182,
+          "ndvi_p10": 0.211,
+          "ndvi_p90": 0.2279,
+          "savi_med": 0.1811,
+          "ndmi_med": 0.066,
+          "cv_pct": 4.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "G49",
@@ -38188,6 +40440,17 @@
           "savi_med": 0.0895,
           "ndmi_med": 0.039,
           "cv_pct": 13.09,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2328,
+          "ndvi_p10": 0.211,
+          "ndvi_p90": 0.2584,
+          "savi_med": 0.1892,
+          "ndmi_med": 0.0522,
+          "cv_pct": 9.18,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -38376,6 +40639,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2138,
+          "ndvi_p10": 0.1889,
+          "ndvi_p90": 0.2258,
+          "savi_med": 0.1664,
+          "ndmi_med": -0.0006,
+          "cv_pct": 7.36,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -38553,6 +40827,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2626,
+          "ndvi_p10": 0.25,
+          "ndvi_p90": 0.2771,
+          "savi_med": 0.2166,
+          "ndmi_med": 0.0931,
+          "cv_pct": 4.28,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 10.0,
+          "suelo_rf_pct": 90.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -38732,6 +41017,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2294,
+          "ndvi_p10": 0.2152,
+          "ndvi_p90": 0.253,
+          "savi_med": 0.1901,
+          "ndmi_med": 0.0858,
+          "cv_pct": 7.14,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -38902,6 +41198,17 @@
           "savi_med": 0.0472,
           "ndmi_med": -0.0567,
           "cv_pct": 4.47,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2364,
+          "ndvi_p10": 0.2246,
+          "ndvi_p90": 0.2471,
+          "savi_med": 0.1987,
+          "ndmi_med": 0.0688,
+          "cv_pct": 4.93,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -39086,6 +41393,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1997,
+          "ndvi_p10": 0.177,
+          "ndvi_p90": 0.2298,
+          "savi_med": 0.164,
+          "ndmi_med": 0.0369,
+          "cv_pct": 10.81,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -39267,6 +41585,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2111,
+          "ndvi_p10": 0.1898,
+          "ndvi_p90": 0.2351,
+          "savi_med": 0.1753,
+          "ndmi_med": 0.0373,
+          "cv_pct": 8.29,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -39441,6 +41770,17 @@
           "savi_med": 0.1155,
           "ndmi_med": 0.0582,
           "cv_pct": 11.06,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2363,
+          "ndvi_p10": 0.2108,
+          "ndvi_p90": 0.2572,
+          "savi_med": 0.1963,
+          "ndmi_med": 0.0554,
+          "cv_pct": 7.92,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -39625,6 +41965,17 @@
           "area_critica_pct": 69.23,
           "cobertura_rf_pct": 76.9,
           "suelo_rf_pct": 23.1
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.232,
+          "ndvi_p10": 0.2104,
+          "ndvi_p90": 0.2438,
+          "savi_med": 0.2028,
+          "ndmi_med": 0.0972,
+          "cv_pct": 5.77,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -39802,6 +42153,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2303,
+          "ndvi_p10": 0.225,
+          "ndvi_p90": 0.2353,
+          "savi_med": 0.1873,
+          "ndmi_med": 0.0759,
+          "cv_pct": 1.95,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -39972,6 +42334,17 @@
           "savi_med": 0.046,
           "ndmi_med": -0.0501,
           "cv_pct": 9.63,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2575,
+          "ndvi_p10": 0.2477,
+          "ndvi_p90": 0.2679,
+          "savi_med": 0.2145,
+          "ndmi_med": 0.1048,
+          "cv_pct": 3.47,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -40160,6 +42533,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1717,
+          "ndvi_p10": 0.1354,
+          "ndvi_p90": 0.2102,
+          "savi_med": 0.1445,
+          "ndmi_med": 0.004,
+          "cv_pct": 16.4,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "BILLION LIGHTS",
@@ -40334,6 +42718,17 @@
           "savi_med": 0.0687,
           "ndmi_med": -0.0012,
           "cv_pct": 40.86,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2186,
+          "ndvi_p10": 0.1951,
+          "ndvi_p90": 0.249,
+          "savi_med": 0.1913,
+          "ndmi_med": 0.0929,
+          "cv_pct": 9.72,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -40518,6 +42913,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1852,
+          "ndvi_p10": 0.1637,
+          "ndvi_p90": 0.2071,
+          "savi_med": 0.1669,
+          "ndmi_med": 0.0601,
+          "cv_pct": 9.53,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -40699,6 +43105,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2118,
+          "ndvi_p10": 0.2034,
+          "ndvi_p90": 0.2239,
+          "savi_med": 0.1993,
+          "ndmi_med": 0.1066,
+          "cv_pct": 4.96,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -40869,6 +43286,17 @@
           "savi_med": 0.084,
           "ndmi_med": 0.0148,
           "cv_pct": 29.25,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2154,
+          "ndvi_p10": 0.2049,
+          "ndvi_p90": 0.2286,
+          "savi_med": 0.2025,
+          "ndmi_med": 0.1513,
+          "cv_pct": 5.15,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -41049,6 +43477,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.274,
+          "ndvi_p10": 0.2577,
+          "ndvi_p90": 0.2974,
+          "savi_med": 0.2281,
+          "ndmi_med": 0.1482,
+          "cv_pct": 6.59,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 36.4,
+          "suelo_rf_pct": 63.6
         }
       },
       "variedad": "VICIA-AVENA",
@@ -41226,6 +43665,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2653,
+          "ndvi_p10": 0.2298,
+          "ndvi_p90": 0.3129,
+          "savi_med": 0.2093,
+          "ndmi_med": 0.1247,
+          "cv_pct": 12.89,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 23.1,
+          "suelo_rf_pct": 76.9
         }
       },
       "variedad": "VICIA-AVENA",
@@ -41400,6 +43850,17 @@
           "savi_med": 0.0366,
           "ndmi_med": -0.0366,
           "cv_pct": 14.34,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1983,
+          "ndvi_p10": 0.1785,
+          "ndvi_p90": 0.2243,
+          "savi_med": 0.1509,
+          "ndmi_med": 0.0335,
+          "cv_pct": 9.26,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -41588,6 +44049,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2483,
+          "ndvi_p10": 0.2349,
+          "ndvi_p90": 0.265,
+          "savi_med": 0.2093,
+          "ndmi_med": 0.1418,
+          "cv_pct": 5.91,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VICIA-AVENA",
@@ -41765,6 +44237,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2506,
+          "ndvi_p10": 0.2191,
+          "ndvi_p90": 0.2819,
+          "savi_med": 0.2091,
+          "ndmi_med": 0.1294,
+          "cv_pct": 10.72,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 15.4,
+          "suelo_rf_pct": 84.6
         }
       },
       "variedad": "VICIA-AVENA",
@@ -41954,6 +44437,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1975,
+          "ndvi_p10": 0.1944,
+          "ndvi_p90": 0.2021,
+          "savi_med": 0.1691,
+          "ndmi_med": 0.0893,
+          "cv_pct": 2.14,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VICIA-AVENA",
@@ -42135,6 +44629,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2442,
+          "ndvi_p10": 0.2396,
+          "ndvi_p90": 0.2487,
+          "savi_med": 0.2059,
+          "ndmi_med": 0.1162,
+          "cv_pct": 2.33,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -42312,6 +44817,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2231,
+          "ndvi_p10": 0.2119,
+          "ndvi_p90": 0.2345,
+          "savi_med": 0.1842,
+          "ndmi_med": 0.0804,
+          "cv_pct": 4.44,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -42482,6 +44998,17 @@
           "savi_med": 0.0678,
           "ndmi_med": 0.0064,
           "cv_pct": 31.47,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2177,
+          "ndvi_p10": 0.207,
+          "ndvi_p90": 0.2339,
+          "savi_med": 0.1748,
+          "ndmi_med": 0.077,
+          "cv_pct": 6.92,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -42666,6 +45193,17 @@
           "area_critica_pct": 7.14,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3055,
+          "ndvi_p10": 0.2831,
+          "ndvi_p90": 0.3284,
+          "savi_med": 0.2551,
+          "ndmi_med": 0.1581,
+          "cv_pct": 6.62,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 92.9,
+          "suelo_rf_pct": 7.1
         }
       },
       "variedad": "MOSTAZA CALIENTE",
@@ -42841,6 +45379,17 @@
           "ndmi_med": 0.2571,
           "cv_pct": 11.98,
           "area_critica_pct": 14.29,
+          "cobertura_rf_pct": 100.0,
+          "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3359,
+          "ndvi_p10": 0.3326,
+          "ndvi_p90": 0.3394,
+          "savi_med": 0.2761,
+          "ndmi_med": 0.185,
+          "cv_pct": 0.86,
+          "area_critica_pct": 100.0,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
         }
@@ -43020,6 +45569,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2709,
+          "ndvi_p10": 0.2457,
+          "ndvi_p90": 0.2995,
+          "savi_med": 0.2165,
+          "ndmi_med": 0.1093,
+          "cv_pct": 9.68,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 33.3,
+          "suelo_rf_pct": 66.7
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -43193,6 +45753,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2541,
+          "ndvi_p10": 0.2176,
+          "ndvi_p90": 0.2812,
+          "savi_med": 0.2028,
+          "ndmi_med": 0.0747,
+          "cv_pct": 11.19,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 18.2,
+          "suelo_rf_pct": 81.8
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -43366,6 +45937,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2529,
+          "ndvi_p10": 0.2309,
+          "ndvi_p90": 0.2737,
+          "savi_med": 0.2005,
+          "ndmi_med": 0.0677,
+          "cv_pct": 7.96,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 7.7,
+          "suelo_rf_pct": 92.3
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -43539,6 +46121,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2459,
+          "ndvi_p10": 0.2193,
+          "ndvi_p90": 0.2636,
+          "savi_med": 0.1965,
+          "ndmi_med": 0.0494,
+          "cv_pct": 8.68,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 6.2,
+          "suelo_rf_pct": 93.8
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -43709,6 +46302,17 @@
           "savi_med": 0.0699,
           "ndmi_med": -0.0361,
           "cv_pct": 30.84,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2477,
+          "ndvi_p10": 0.2184,
+          "ndvi_p90": 0.2667,
+          "savi_med": 0.195,
+          "ndmi_med": 0.0308,
+          "cv_pct": 7.1,
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
@@ -43885,6 +46489,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2261,
+          "ndvi_p10": 0.1928,
+          "ndvi_p90": 0.2545,
+          "savi_med": 0.1741,
+          "ndmi_med": 0.0105,
+          "cv_pct": 10.38,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44058,6 +46673,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2304,
+          "ndvi_p10": 0.1781,
+          "ndvi_p90": 0.2804,
+          "savi_med": 0.1767,
+          "ndmi_med": 0.0088,
+          "cv_pct": 17.69,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 13.3,
+          "suelo_rf_pct": 86.7
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44235,6 +46861,17 @@
           "area_critica_pct": 66.67,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2721,
+          "ndvi_p10": 0.2381,
+          "ndvi_p90": 0.3075,
+          "savi_med": 0.2264,
+          "ndmi_med": 0.0971,
+          "cv_pct": 11.64,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 40.0,
+          "suelo_rf_pct": 60.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44412,6 +47049,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2897,
+          "ndvi_p10": 0.2662,
+          "ndvi_p90": 0.3208,
+          "savi_med": 0.251,
+          "ndmi_med": 0.1234,
+          "cv_pct": 7.73,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 66.7,
+          "suelo_rf_pct": 33.3
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44589,6 +47237,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.3265,
+          "ndvi_p10": 0.2822,
+          "ndvi_p90": 0.3605,
+          "savi_med": 0.2858,
+          "ndmi_med": 0.1414,
+          "cv_pct": 8.76,
+          "area_critica_pct": 75.0,
+          "cobertura_rf_pct": 91.7,
+          "suelo_rf_pct": 8.3
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44790,6 +47449,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2883,
+          "ndvi_p10": 0.2773,
+          "ndvi_p90": 0.3029,
+          "savi_med": 0.2488,
+          "ndmi_med": 0.1134,
+          "cv_pct": 5.3,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 83.3,
+          "suelo_rf_pct": 16.7
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -44979,6 +47649,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 90.5,
           "suelo_rf_pct": 9.5
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2453,
+          "ndvi_p10": 0.2141,
+          "ndvi_p90": 0.2702,
+          "savi_med": 0.2022,
+          "ndmi_med": 0.0503,
+          "cv_pct": 9.45,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 4.8,
+          "suelo_rf_pct": 95.2
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -45172,6 +47853,17 @@
           "area_critica_pct": 11.11,
           "cobertura_rf_pct": 100.0,
           "suelo_rf_pct": 0.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2391,
+          "ndvi_p10": 0.1831,
+          "ndvi_p90": 0.2867,
+          "savi_med": 0.2,
+          "ndmi_med": 0.0534,
+          "cv_pct": 16.43,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 22.2,
+          "suelo_rf_pct": 77.8
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -45345,6 +48037,17 @@
           "area_critica_pct": 75.0,
           "cobertura_rf_pct": 50.0,
           "suelo_rf_pct": 50.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2076,
+          "ndvi_p10": 0.189,
+          "ndvi_p90": 0.2254,
+          "savi_med": 0.1741,
+          "ndmi_med": 0.0334,
+          "cv_pct": 7.68,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -45518,6 +48221,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 50.0,
           "suelo_rf_pct": 50.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2053,
+          "ndvi_p10": 0.2,
+          "ndvi_p90": 0.213,
+          "savi_med": 0.1694,
+          "ndmi_med": 0.0302,
+          "cv_pct": 2.91,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -45715,6 +48429,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 50.0,
           "suelo_rf_pct": 50.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1965,
+          "ndvi_p10": 0.1752,
+          "ndvi_p90": 0.2155,
+          "savi_med": 0.1637,
+          "ndmi_med": 0.0439,
+          "cv_pct": 8.19,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -45936,6 +48661,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 15.0,
           "suelo_rf_pct": 85.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.1908,
+          "ndvi_p10": 0.1786,
+          "ndvi_p90": 0.1999,
+          "savi_med": 0.1647,
+          "ndmi_med": 0.0636,
+          "cv_pct": 4.93,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -46109,6 +48845,17 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 71.4,
           "suelo_rf_pct": 28.6
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2064,
+          "ndvi_p10": 0.1842,
+          "ndvi_p90": 0.2247,
+          "savi_med": 0.1806,
+          "ndmi_med": 0.0707,
+          "cv_pct": 9.1,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 0.0,
+          "suelo_rf_pct": 100.0
         }
       },
       "variedad": "VACIO / TUMBA",
@@ -46286,27 +49033,38 @@
           "area_critica_pct": 100.0,
           "cobertura_rf_pct": 0.0,
           "suelo_rf_pct": 100.0
+        },
+        "2026-11-26": {
+          "ndvi_med": 0.2582,
+          "ndvi_p10": 0.2458,
+          "ndvi_p90": 0.2705,
+          "savi_med": 0.2047,
+          "ndmi_med": 0.1264,
+          "cv_pct": 4.76,
+          "area_critica_pct": 100.0,
+          "cobertura_rf_pct": 16.7,
+          "suelo_rf_pct": 83.3
         }
       },
       "variedad": "MAGICAL RENATA GREEN",
-      "variedad_resumen": "MAGICAL RENATA GREEN (26), 150010-0016 (7), 150010-003 (7), SUNSET SEWET (6), 150020-008 (6), 150020-026 (6), RED SEWEL (6)",
+      "variedad_resumen": "MAGICAL RENATA GREEN (26), 150010-0016 (7), 150010-003 (7), SUNSET SEWET (6), 150020-026 (6), RED SEWEL (6), 150020-008 (6)",
       "variedades": {
         "MAGICAL RENATA GREEN": 26,
         "SUNSET SEWET": 6,
-        "150010-0016": 7,
-        "150010-003": 7,
-        "150020-008": 6,
         "150020-026": 6,
-        "RED SEWEL": 6
+        "150010-0016": 7,
+        "RED SEWEL": 6,
+        "150010-003": 7,
+        "150020-008": 6
       },
       "variedades_lista": [
         "MAGICAL RENATA GREEN",
         "SUNSET SEWET",
-        "150010-0016",
-        "150010-003",
-        "150020-008",
         "150020-026",
-        "RED SEWEL"
+        "150010-0016",
+        "RED SEWEL",
+        "150010-003",
+        "150020-008"
       ],
       "num_variedades": 7,
       "es_monovarietal": false,

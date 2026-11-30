@@ -478,6 +478,13 @@ Antes de descargar cualquier dato satelital, verifique si la pasada del satélit
 * 🔴 **DESCARTAR (Nubes Finca > 35%):** **NO procesar.** Las nubes o sombras densas cubren gran parte de los bloques e introducirán valores distorsionados. Esperar a la siguiente pasada (Sentinel-2 pasa cada 2 a 3 días alternando satélites 2A, 2B y 2C).
 * ⚪ **YA PROCESADA:** La fecha ya fue descargada e integrada en el sistema previamente.
 
+> [!TIP]
+> **🚀 Procesamiento en 1 Clic desde el Frontend (Sin abrir la terminal):**  
+> ¡Ya no es obligatorio abrir una terminal para descargar nuevas fechas satelitales! En el mismo modal del **Radar de Pasadas**, las fechas disponibles muestran un botón azul **⚡ Procesar**. Al hacer clic:
+> 1. El navegador llama al endpoint `POST /api/satelite/procesar-fecha`.
+> 2. El servidor descarga las bandas COG en segundo plano y ejecuta la IA Random Forest (~40 segundos).
+> 3. El mapa y el selector de fechas se actualizan automáticamente sin recargar la página.
+
 ---
 
 ### 📥 Paso 1: Reemplazar el Archivo Agronómico Semanal (`bq_sentinel.csv`)

@@ -544,23 +544,39 @@
 
   <!-- MODAL: RADAR DE PASADAS SATELITALES Y NUBES (ÚLTIMOS 60 DÍAS) -->
   <div class="modal fade" id="modalRadar" tabindex="-1" aria-labelledby="modalRadarLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable" style="max-width: 94vw;">
       <div class="modal-content bg-dark border-secondary">
-        <div class="modal-header border-secondary">
-          <h5 class="modal-title text-info fw-bold" id="modalRadarLabel">
-            <i class="fa-solid fa-satellite-dish me-2"></i> Radar de Pasadas Sentinel-2 (Últimos 60 Días)
+        <div class="modal-header border-secondary bg-dark-subtle">
+          <h5 class="modal-title text-info fw-bold d-flex align-items-center" id="modalRadarLabel">
+            <i class="fa-solid fa-satellite-dish me-2 fs-5"></i>
+            <span>Radar de Pasadas Sentinel-2 (Últimos 60 Días) & Procesamiento en 1 Clic</span>
           </h5>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
-        <div class="modal-body">
-          <p class="small text-muted mb-3">
-            Consulta en vivo del catálogo satelital de la ESA sobre la finca PyGan (Tile MGRS: <code>17NQA</code>). 
-            Recuerda que si el valor regional es alto, pero la finca está en un claro de sol, la imagen puede ser 100% útil.
+        <div class="modal-body p-4">
+          <p class="small text-muted mb-2">
+            Consulta en vivo del catálogo satelital de la ESA sobre Finca PyGan (Tile MGRS: <code>17NQA</code>). 
+            La nubosidad de la finca se calcula píxel a píxel sobre nuestros 250 bloques (36.5 ha) con la banda <strong>SCL</strong>.
           </p>
-          <div class="alert alert-info py-2 px-3 small mb-3">
-            <i class="fa-solid fa-circle-info me-1"></i> <strong>Guía del Radar:</strong> 
-            Revisa la columna <strong>🌾 Nubes Finca</strong> y la <strong>💡 Recomendación</strong> antes de correr el backend. Si la finca tiene &lt; 20% de nubes, es una fecha óptima para descargar aunque la región esté nublada.
+          <div class="alert alert-info py-2 px-3 small mb-3 d-flex align-items-center justify-content-between">
+            <div>
+              <i class="fa-solid fa-circle-info me-1"></i> <strong>Guía del Radar:</strong> 
+              Si <strong>🌾 Nubes Finca &lt; 20%</strong> (🟢 APTA), puedes procesar la fecha directamente haciendo clic en el botón <strong>⚡ Procesar</strong> sin necesidad de abrir la terminal.
+            </div>
+            <button class="btn btn-sm btn-outline-info ms-2 text-nowrap" onclick="loadRadarData()">
+              <i class="fa-solid fa-rotate me-1"></i> Refrescar
+            </button>
           </div>
+
+          <!-- Banner de Notificación de Procesamiento en Vivo -->
+          <div id="radar-process-alert" class="alert alert-primary d-none py-3 px-3 small mb-3 align-items-center shadow">
+            <div class="spinner-border spinner-border-sm text-light me-2" role="status"></div>
+            <div class="flex-grow-1">
+              <strong id="radar-process-title">Procesando pasada satelital...</strong>
+              <div class="small opacity-75" id="radar-process-subtitle">Descargando bandas B04, B08, B11, SCL desde Microsoft Planetary y ejecutando Random Forest. Toma aprox. 40 segundos.</div>
+            </div>
+          </div>
+
           <div id="radar-loading" class="text-center py-4">
             <div class="spinner-border text-info" role="status"></div>
             <div class="small text-muted mt-2">Consultando catálogo satelital europeo y evaluando nubes locales...</div>
@@ -569,12 +585,13 @@
             <table class="table table-dark table-hover table-sm align-middle">
               <thead class="table-secondary small text-uppercase">
                 <tr>
-                  <th>Fecha y Hora</th>
+                  <th style="min-width: 130px;">Fecha y Hora</th>
                   <th>Satélite</th>
-                  <th>🌾 Nubes Finca (SCL)</th>
-                  <th>🗺️ Nubes Región</th>
-                  <th>💡 Recomendación Backend</th>
-                  <th>📌 En Sistema</th>
+                  <th style="min-width: 160px;">🌾 Nubes Finca (SCL)</th>
+                  <th style="min-width: 120px;">🗺️ Nubes Región</th>
+                  <th style="min-width: 180px;">💡 Recomendación</th>
+                  <th>📌 Estado</th>
+                  <th class="text-center" style="min-width: 140px;">⚡ Acción</th>
                 </tr>
               </thead>
               <tbody id="radar-table-body" class="small">
@@ -584,7 +601,7 @@
           </div>
         </div>
         <div class="modal-footer border-secondary">
-          <small class="text-muted me-auto"><i class="fa-solid fa-circle-check text-success me-1"></i> Datos 100% gratuitos y abiertos (Copernicus)</small>
+          <small class="text-muted me-auto"><i class="fa-solid fa-circle-check text-success me-1"></i> Datos 100% abiertos y calibrados para Finca PyGan</small>
           <button type="button" class="btn btn-sm btn-secondary" data-bs-dismiss="modal">Cerrar</button>
         </div>
       </div>
@@ -2360,8 +2377,14 @@
           json.pasadas.forEach(p => {
             const tr = document.createElement("tr");
             const estadoBadge = p.ya_procesada 
-              ? `<span class="badge bg-success"><i class="fa-solid fa-check me-1"></i>Ya Integrada</span>` 
-              : `<span class="badge bg-secondary"><i class="fa-solid fa-clock me-1"></i>Disponible</span>`;
+              ? `<span class="badge bg-success-subtle text-success border border-success"><i class="fa-solid fa-check me-1"></i>Ya Integrada</span>` 
+              : `<span class="badge bg-secondary-subtle text-light border border-secondary"><i class="fa-solid fa-clock me-1"></i>Disponible</span>`;
+
+            const accionBtn = p.ya_procesada
+              ? `<span class="text-success small fw-semibold"><i class="fa-solid fa-circle-check me-1"></i>Al Día</span>`
+              : `<button class="btn btn-sm btn-primary py-0 px-2 fw-semibold btn-procesar-fecha shadow-sm" onclick="procesarFechaDesdeModal('${p.fecha}', this)">
+                   <i class="fa-solid fa-bolt me-1"></i> Procesar
+                 </button>`;
 
             tr.innerHTML = `
               <td>
@@ -2369,9 +2392,9 @@
                 <span class="text-muted d-block small">${p.hora}</span>
               </td>
               <td><span class="badge bg-secondary">${p.satelite}</span></td>
-              <td style="min-width: 130px;">
+              <td style="min-width: 140px;">
                 <div class="d-flex align-items-center gap-2">
-                  <div class="progress flex-grow-1" style="height: 7px; background: rgba(255,255,255,0.1);">
+                  <div class="progress flex-grow-1" style="height: 8px; background: rgba(255,255,255,0.1);">
                     <div class="progress-bar bg-${p.color_rec}" style="width: ${p.nubes_finca}%"></div>
                   </div>
                   <span class="fw-bold text-${p.color_rec}">${p.nubes_finca}%</span>
@@ -2384,6 +2407,7 @@
                 </span>
               </td>
               <td>${estadoBadge}</td>
+              <td class="text-center">${accionBtn}</td>
             `;
             tbody.appendChild(tr);
           });
@@ -2391,14 +2415,72 @@
           loadingDiv.classList.add("d-none");
           contentDiv.classList.remove("d-none");
         } else {
-          tbody.innerHTML = `<tr><td colspan="4" class="text-danger text-center">Error: ${json.message}</td></tr>`;
+          tbody.innerHTML = `<tr><td colspan="7" class="text-danger text-center">Error: ${json.message}</td></tr>`;
           loadingDiv.classList.add("d-none");
           contentDiv.classList.remove("d-none");
         }
       } catch (err) {
-        tbody.innerHTML = `<tr><td colspan="4" class="text-danger text-center">Error de conexión al catálogo STAC</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="7" class="text-danger text-center">Error de conexión al catálogo STAC</td></tr>`;
         loadingDiv.classList.add("d-none");
         contentDiv.classList.remove("d-none");
+      }
+    }
+
+    async function procesarFechaDesdeModal(fecha, btn) {
+      if (!confirm(`¿Deseas descargar y procesar la pasada satelital del ${fecha}?\n\nEl sistema descargará automáticamente las bandas de Sentinel-2 para la finca y ejecutará la IA Random Forest para estimar vigor, humedad y cobertura foliar.\n\nEste proceso toma aprox. 40 segundos.`)) {
+        return;
+      }
+
+      // Deshabilitar todos los botones de procesar mientras trabaja
+      document.querySelectorAll(".btn-procesar-fecha").forEach(b => b.disabled = true);
+      const originalHtml = btn.innerHTML;
+      btn.innerHTML = `<span class="spinner-border spinner-border-sm me-1" role="status"></span> Procesando...`;
+
+      const alertBox = document.getElementById("radar-process-alert");
+      const alertTitle = document.getElementById("radar-process-title");
+      const alertSub = document.getElementById("radar-process-subtitle");
+      alertTitle.innerText = `⏳ Procesando pasada del ${fecha}...`;
+      alertSub.innerText = "Conectando con Microsoft Planetary Computer, extrayendo bandas B04, B08, B11, SCL y ejecutando Random Forest. Por favor no cierres esta ventana...";
+      alertBox.className = "alert alert-primary d-flex py-3 px-3 small mb-3 align-items-center shadow";
+      alertBox.classList.remove("d-none");
+
+      try {
+        const response = await fetch('/api/satelite/procesar-fecha', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fecha: fecha })
+        });
+        const data = await response.json();
+
+        if (response.ok && data.status === "success") {
+          alertBox.className = "alert alert-success d-flex py-3 px-3 small mb-3 align-items-center shadow";
+          alertTitle.innerHTML = `<i class="fa-solid fa-circle-check me-2 fs-5"></i> ¡Pasada del ${fecha} procesada con éxito!`;
+          alertSub.innerText = "La nueva fecha ya fue integrada en el sistema. Actualizando mapa y selector de fechas...";
+
+          // Recargar datos principales del dashboard (GeoJSON y selector de fechas)
+          await fetchDatos();
+
+          // Refrescar la tabla del radar
+          await loadRadarData();
+
+          setTimeout(() => {
+            alertBox.classList.add("d-none");
+            alertBox.classList.remove("d-flex");
+            alertBox.className = "alert alert-primary d-none py-3 px-3 small mb-3 align-items-center shadow";
+          }, 8000);
+        } else {
+          alertBox.className = "alert alert-danger d-flex py-3 px-3 small mb-3 align-items-center shadow";
+          alertTitle.innerHTML = `<i class="fa-solid fa-triangle-exclamation me-2 fs-5"></i> Error al procesar fecha`;
+          alertSub.innerText = data.message || "Ocurrió un error inesperado al procesar la pasada satelital.";
+          btn.innerHTML = originalHtml;
+          document.querySelectorAll(".btn-procesar-fecha").forEach(b => b.disabled = false);
+        }
+      } catch (err) {
+        alertBox.className = "alert alert-danger d-flex py-3 px-3 small mb-3 align-items-center shadow";
+        alertTitle.innerHTML = `<i class="fa-solid fa-triangle-exclamation me-2 fs-5"></i> Error de conexión`;
+        alertSub.innerText = err.message || "No se pudo comunicar con el backend.";
+        btn.innerHTML = originalHtml;
+        document.querySelectorAll(".btn-procesar-fecha").forEach(b => b.disabled = false);
       }
     }
   </script>
