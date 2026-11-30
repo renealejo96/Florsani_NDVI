@@ -237,51 +237,137 @@
       font-weight: 600 !important;
     }
     .leaflet-popup-content .text-muted {
-      color: #cbd5e1 !important;
+      color: #94a3b8 !important;
     }
     .leaflet-popup-content hr {
-      border-color: rgba(255, 255, 255, 0.22) !important;
-      opacity: 0.85 !important;
+      border-color: rgba(255, 255, 255, 0.15) !important;
+      opacity: 0.75 !important;
       margin: 6px 0 !important;
     }
     .popup-box-suelo {
-      background: #0f1f38 !important;
-      border: 1.5px solid #38bdf8 !important;
+      background: rgba(15, 23, 42, 0.95) !important;
+      border: 1px solid rgba(56, 189, 248, 0.3) !important;
       border-radius: 8px !important;
-      padding: 9px 11px !important;
-      color: #ffffff !important;
+      padding: 8px 10px !important;
+      color: #f8fafc !important;
     }
     .popup-box-suelo span, .popup-box-suelo strong, .popup-box-suelo div {
-      color: #ffffff !important;
+      color: #f8fafc !important;
     }
     .popup-box-suelo .text-info {
       color: #38bdf8 !important;
     }
     .popup-box-suelo .text-white-50 {
-      color: #cbd5e1 !important;
+      color: #94a3b8 !important;
     }
     .popup-box-tumba {
-      background: #2e1503 !important;
-      border: 1.5px solid #f59e0b !important;
+      background: rgba(28, 19, 12, 0.95) !important;
+      border: 1px solid rgba(245, 158, 11, 0.35) !important;
       border-radius: 8px !important;
-      padding: 9px 11px !important;
-      color: #ffffff !important;
+      padding: 8px 10px !important;
+      color: #f8fafc !important;
     }
     .popup-box-tumba span, .popup-box-tumba strong {
-      color: #ffffff !important;
+      color: #f8fafc !important;
     }
     .popup-box-tumba .text-warning {
       color: #fbbf24 !important;
     }
     .popup-box-calicata {
-      background: #082f49 !important;
-      border: 1.5px solid #7dd3fc !important;
+      background: rgba(12, 28, 44, 0.95) !important;
+      border: 1px solid rgba(125, 211, 252, 0.35) !important;
       border-radius: 8px !important;
-      padding: 9px 11px !important;
-      color: #ffffff !important;
+      padding: 8px 10px !important;
+      color: #f8fafc !important;
     }
     .popup-box-calicata span, .popup-box-calicata strong {
-      color: #ffffff !important;
+      color: #f8fafc !important;
+    }
+
+    /* Barra de Filtros y Controles - Impeccable Craft */
+    .filter-bar-card {
+      background: rgba(15, 23, 42, 0.8) !important;
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+    }
+    .control-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 0.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .chip-nubes {
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 1px 7px;
+      border-radius: 9999px;
+      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      line-height: 1.4;
+      cursor: help;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .chip-nubes.status-clear {
+      background: rgba(16, 185, 129, 0.12);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.28);
+    }
+    .chip-nubes.status-warning {
+      background: rgba(245, 158, 11, 0.12);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.28);
+    }
+    .chip-nubes.status-danger {
+      background: rgba(244, 63, 94, 0.12);
+      color: #fb7185;
+      border: 1px solid rgba(244, 63, 94, 0.28);
+    }
+    .dot-nubes {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+    .form-select-custom {
+      background-color: #0b1120 !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+      color: #f1f5f9 !important;
+      border-radius: 8px !important;
+      font-size: 0.82rem !important;
+      padding: 0.42rem 0.75rem !important;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .form-select-custom:focus {
+      border-color: #38bdf8 !important;
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2) !important;
+      outline: none;
+    }
+    /* Micro-barras agronómicas de dosel vs suelo */
+    .canopy-bar-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      vertical-align: middle;
+    }
+    .canopy-track {
+      width: 52px;
+      height: 6px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+      display: inline-flex;
     }
   </style>
 </head>
@@ -312,26 +398,29 @@
 
   <div class="container-fluid p-3">
     
-    <!-- Barra de Controles -->
-    <div class="card p-3 mb-3 border-secondary bg-dark-subtle shadow-sm">
-      <div class="row g-3 align-items-center">
+    <!-- Barra de Controles - Impeccable Grid Layout -->
+    <div class="card p-3 mb-3 filter-bar-card shadow-sm">
+      <div class="row g-2 align-items-end">
         <!-- Selector de Fecha con % de Nubes Local vs Regional -->
-        <div class="col-md-3">
-          <label class="form-label small fw-bold text-uppercase mb-1 d-flex justify-content-between">
-            <span><i class="fa-regular fa-calendar text-info me-1"></i> Fecha Satelital:</span>
-            <span id="badge-nubes-fecha" class="badge bg-secondary">Cargando...</span>
+        <div class="col-xl-3 col-lg-3 col-md-6 col-12">
+          <label class="control-label">
+            <span><i class="fa-regular fa-calendar text-info me-1"></i> Pasada Satelital</span>
+            <span id="badge-nubes-fecha" class="chip-nubes status-clear" title="Nubosidad calculada sobre la finca">
+              <span class="dot-nubes"></span>
+              <span id="txt-nubes-finca">Finca: 0%</span>
+            </span>
           </label>
-          <select id="select-fecha" class="form-select form-select-sm bg-dark text-light border-secondary">
+          <select id="select-fecha" class="form-select form-select-sm form-select-custom w-100">
             <!-- Se llena dinámicamente con % de nubes local y regional -->
           </select>
         </div>
 
         <!-- Selector de Índice y Modo -->
-        <div class="col-md-2">
-          <label class="form-label small fw-bold text-uppercase mb-1">
-            <i class="fa-solid fa-layer-group text-warning me-1"></i> Modo / Índice
+        <div class="col-xl-3 col-lg-3 col-md-6 col-12">
+          <label class="control-label">
+            <span><i class="fa-solid fa-layer-group text-warning me-1"></i> Modo / Índice</span>
           </label>
-          <select id="select-indice" class="form-select form-select-sm bg-dark text-light border-secondary">
+          <select id="select-indice" class="form-select form-select-sm form-select-custom w-100">
             <optgroup label="Valores Absolutos de Finca">
               <option value="ndvi_med" selected>🌿 NDVI (Vigor Vegetativo)</option>
               <option value="savi_med">🌾 SAVI (Ajustado a Suelo Arenoso)</option>
@@ -346,11 +435,11 @@
         </div>
 
         <!-- Selector de Cultivo / Estado -->
-        <div class="col-md-3">
-          <label class="form-label small fw-bold text-uppercase mb-1">
-            <i class="fa-solid fa-seedling text-success me-1"></i> Flor / Estado
+        <div class="col-xl-3 col-lg-3 col-md-6 col-12">
+          <label class="control-label">
+            <span><i class="fa-solid fa-seedling text-success me-1"></i> Flor / Estado</span>
           </label>
-          <select id="select-cultivo" class="form-select form-select-sm bg-dark text-light border-secondary">
+          <select id="select-cultivo" class="form-select form-select-sm form-select-custom w-100">
             <option value="TODOS" selected>Todos los Bloques (250)</option>
             <option value="ESTRELLA">⭐ Solo Candidatos Estrella (63)</option>
             <option value="GYPSOPHILA">Gypsophila</option>
@@ -364,18 +453,20 @@
         </div>
 
         <!-- Slider de Umbral Crítico Adaptativo -->
-        <div class="col-md-3">
-          <label class="form-label small fw-bold text-uppercase mb-1 d-flex justify-content-between">
-            <span id="slider-title-wrap"><i class="fa-solid fa-triangle-exclamation text-danger me-1"></i> <span id="slider-title">Umbral Vigor (NDVI):</span></span>
-            <span id="label-umbral" class="text-warning fw-bold">0.35</span>
+        <div class="col-xl-2 col-lg-2 col-md-4 col-8">
+          <label class="control-label">
+            <span id="slider-title-wrap"><span id="slider-title">Umbral Vigor:</span></span>
+            <span id="label-umbral" class="text-warning fw-bold font-mono-num">0.35</span>
           </label>
-          <input type="range" class="form-range" id="slider-umbral" min="0.15" max="0.60" step="0.05" value="0.35">
+          <div class="py-1">
+            <input type="range" class="form-range" id="slider-umbral" min="0.15" max="0.60" step="0.05" value="0.35">
+          </div>
         </div>
 
         <!-- Botón Recargar -->
-        <div class="col-md-1 text-end d-flex align-items-end justify-content-end">
-          <button id="btn-refresh" class="btn btn-sm btn-outline-success" title="Recargar datos">
-            <i class="fa-solid fa-rotate"></i>
+        <div class="col-xl-1 col-lg-1 col-md-2 col-4 text-end">
+          <button id="btn-refresh" class="btn btn-sm btn-outline-secondary text-light w-100 py-1 border-secondary" title="Recargar datos">
+            <i class="fa-solid fa-rotate me-1"></i> <span class="d-md-none">Refrescar</span>
           </button>
         </div>
       </div>
@@ -1215,22 +1306,25 @@
         }
       }
 
-      // Actualizar insignia de nubes con énfasis en la finca
+      // Actualizar insignia de nubes con énfasis en la finca (Impeccable & Clean)
       const c = cloudMap[fecha] || { local: 0, region: 0 };
       const badgeNubes = document.getElementById("badge-nubes-fecha");
       
-      let badgeColor = "bg-success";
-      let estadoTxt = "Despejado";
+      let statusClass = "status-clear";
+      let estadoTxt = "Cielo despejado";
       if (c.local > 40) {
-        badgeColor = "bg-danger";
-        estadoTxt = "Nublado en Finca";
+        statusClass = "status-danger";
+        estadoTxt = "Nubosidad densa en finca";
       } else if (c.local >= 15) {
-        badgeColor = "bg-warning text-dark";
-        estadoTxt = "Nubes Ligeras";
+        statusClass = "status-warning";
+        estadoTxt = "Nubes ligeras / sombras";
       }
       
-      badgeNubes.className = `badge ${badgeColor}`;
-      badgeNubes.innerHTML = `<i class="fa-solid fa-sun me-1"></i> Finca: ${c.local}% nubes (${estadoTxt}) | Región: ${c.region}%`;
+      if (badgeNubes) {
+        badgeNubes.className = `chip-nubes ${statusClass}`;
+        badgeNubes.title = `Nubosidad en Finca: ${c.local}% (${estadoTxt}) · Región: ${c.region}%`;
+        badgeNubes.innerHTML = `<span class="dot-nubes"></span> Finca: ${c.local}%`;
+      }
 
       document.getElementById("map-indicator-title").innerText = indiceKey.toUpperCase().replace("_MED", "").replace("DELTA_", "Δ ");
       updateLegend(indiceKey);
@@ -1424,36 +1518,24 @@
 
     function getCoberturaIABadge(coberturaPct, sueloPct, esTumba) {
       if (esTumba || coberturaPct === undefined || coberturaPct === null) return '';
-      const c = Number(coberturaPct);
-      const s = (sueloPct !== undefined && sueloPct !== null) ? Number(sueloPct) : Math.max(0, 100 - c);
+      const c = Math.round(Number(coberturaPct));
+      const s = Math.round((sueloPct !== undefined && sueloPct !== null) ? Number(sueloPct) : Math.max(0, 100 - c));
 
-      let badgeClass = "bg-success text-light";
-      let icon = "🌿";
-      let label = "Dosel Pleno";
+      let badgeColor = "#10b981";
+      if (c < 20) badgeColor = "#f43f5e";
+      else if (c < 45) badgeColor = "#f59e0b";
+      else if (c < 70) badgeColor = "#38bdf8";
 
-      if (c >= 75) {
-        badgeClass = "bg-success text-light";
-        icon = "🌿";
-        label = "Dosel Pleno";
-      } else if (c >= 40) {
-        badgeClass = "bg-info text-dark";
-        icon = "🌱";
-        label = "Dosel Medio";
-      } else if (c >= 20) {
-        badgeClass = "bg-warning text-dark";
-        icon = "⚠️";
-        label = "Poco Follaje";
-      } else if (c > 0) {
-        badgeClass = "bg-danger text-light";
-        icon = "🚨";
-        label = "Follaje Mínimo";
-      } else {
-        badgeClass = "bg-secondary text-light";
-        icon = "🟫";
-        label = "Suelo Puro";
-      }
-
-      return `<span class="badge ${badgeClass} font-mono-num fw-bold">${icon} ${c.toFixed(1)}% ${label}</span> <span class="text-white-50 small">(${s.toFixed(1)}% suelo)</span>`;
+      return `
+        <span class="canopy-bar-wrap" title="Cobertura de Dosel: ${c}% | Suelo Expuesto: ${s}%">
+          <span class="canopy-track">
+            <span style="width: ${c}%; background: ${badgeColor};"></span>
+            <span style="width: ${s}%; background: rgba(148, 163, 184, 0.35);"></span>
+          </span>
+          <span class="font-mono-num fw-semibold" style="color: ${badgeColor}; font-size: 0.78rem;">${c}% dosel</span>
+          <span class="text-muted" style="font-size: 0.72rem;">(${s}% suelo)</span>
+        </span>
+      `;
     }
 
     function estimateTDR(ndmiVal) {
@@ -1621,7 +1703,7 @@
               </div>
             `;
           } else {
-            const rfShort = (h.cobertura_rf_pct !== undefined && !esTumba) ? ` | IA: <strong>${h.cobertura_rf_pct}%</strong>` : '';
+            const rfShort = (h.cobertura_rf_pct !== undefined && !esTumba) ? ` | Dosel: <strong>${h.cobertura_rf_pct}%</strong>` : '';
             tooltipHtml = `
               <div class="small">
                 <strong>Bloque ${p.bloque_nombre}</strong> ${p.candidato_estrella ? '⭐' : ''} (${p.cultivo})<br>
@@ -1663,7 +1745,7 @@
               <strong>NDVI Promedio:</strong> ${h.ndvi_med} (P10: ${h.ndvi_p10} | P90: ${h.ndvi_p90 !== undefined ? h.ndvi_p90 : '--'})<br>
               <strong>SAVI:</strong> ${h.savi_med} | <strong>NDMI:</strong> ${h.ndmi_med}<br>
               <strong>Uniformidad (CV):</strong> ${formatCVBadge(h.cv_pct, h.ndvi_med)}<br>
-              ${coberturaHtml ? `<strong>Cobertura Foliar (IA):</strong> ${coberturaHtml}<br>` : ''}
+              ${coberturaHtml ? `<strong>Cobertura de Dosel:</strong> ${coberturaHtml}<br>` : ''}
               <strong>Diagnóstico Vigor:</strong> ${getDiagnosticoBadge(p, h, indiceKey, umbralCritico)}
               <hr class="my-1">
               <div class="popup-box-suelo mt-2">
